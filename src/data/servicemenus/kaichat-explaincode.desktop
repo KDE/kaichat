@@ -4,6 +4,7 @@ MimeType=text/x-csrc;text/x-chdr;text/x-c++src;text/x-c++hdr;text/x-python;text/
 Actions=explainCodeKAIChat;
 X-KDE-Submenu=KAIChat
 X-KDE-Submenu[ca]=KAIChat
+X-KDE-Submenu[cs]=KAIChat
 X-KDE-Submenu[es]=KAIChat
 X-KDE-Submenu[he]=KAIChat
 X-KDE-Submenu[ka]=KAIChat
@@ -18,6 +19,7 @@ Icon=kaichat
 [Desktop Action explainCodeKAIChat]
 Name=Explain Code
 Name[ca]=Explica un codi
+Name[cs]=Vysvětlit kód
 Name[es]=Explicar código
 Name[he]=להסביר את הקוד
 Name[ka]=კოდის ახსნა

@@ -4,6 +4,7 @@ MimeType=text/plain;
 Actions=summarizeKAIChat;
 X-KDE-Submenu=KAIChat
 X-KDE-Submenu[ca]=KAIChat
+X-KDE-Submenu[cs]=KAIChat
 X-KDE-Submenu[es]=KAIChat
 X-KDE-Submenu[he]=KAIChat
 X-KDE-Submenu[ka]=KAIChat
@@ -18,6 +19,7 @@ Icon=kaichat
 [Desktop Action summarizeKAIChat]
 Name=Summarize Document
 Name[ca]=Resumeix un document
+Name[cs]=Shrnout dokument
 Name[es]=Resumir documento
 Name[he]=סיכום מסמך
 Name[ka]=დოკუმენტის შეჯამება
