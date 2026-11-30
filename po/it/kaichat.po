@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: kaichat\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-26 01:08+0000\n"
-"PO-Revision-Date: 2026-11-21 08:29+0100\n"
+"PO-Revision-Date: 2026-11-27 09:55+0100\n"
 "Last-Translator: Vincenzo Reale <smart2128vr@gmail.com>\n"
 "Language-Team: Italian <kde-i18n-it@kde.org>\n"
 "Language: it\n"
@@ -132,12 +132,13 @@ msgid ""
 "Ask a predefined question (summarize, explain-code). Ignored when a message "
 "is given"
 msgstr ""
+"Poni una domanda predefinita (riassumi, spiega il codice). Ignorata se viene "
+"fornito un messaggio."
 
 #: core/kaichatcommandlineparser.cpp:40
-#, fuzzy, kde-format
-#| msgid "Chat Name"
+#, kde-format
 msgid "Prompt Name"
-msgstr "Nome chat"
+msgstr "Nome del prompt"
 
 #: core/kaichatcommandlineparser.cpp:44
 #, kde-format
@@ -212,13 +213,13 @@ msgstr "File di chat da importare"
 #, kde-format
 msgctxt "@info Question sent to the AI model"
 msgid "Summarize this document."
-msgstr ""
+msgstr "Riassumi il documento."
 
 #: core/kaichatcommandlineparser.cpp:113
 #, kde-format
 msgctxt "@info Question sent to the AI model"
 msgid "Explain what this code does."
-msgstr ""
+msgstr "Spiega cosa fa questo codice."
 
 #: core/kaichatexportchatasmarkdownjob.cpp:23
 #, kde-format

@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: kaichat\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-26 01:08+0000\n"
-"PO-Revision-Date: 2026-10-13 07:25+0200\n"
+"PO-Revision-Date: 2026-11-29 10:19+0100\n"
 "Last-Translator: Matjaž Jeran <matjaz.jeran@amis.net>\n"
 "Language-Team: Slovenian <lugos-slo@lugos.si>\n"
 "Language: sl\n"
@@ -16,7 +16,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=4; plural=(n%100==1 ? 1 : n%100==2 ? 2 : n%100==3 || n"
 "%100==4 ? 3 : 0);\n"
-"X-Generator: Poedit 3.9\n"
+"X-Generator: Poedit 3.10\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -133,12 +133,13 @@ msgid ""
 "Ask a predefined question (summarize, explain-code). Ignored when a message "
 "is given"
 msgstr ""
+"Postavite vnaprej določeno vprašanje (povzemi, razloži kodo). Se prezre, če "
+"je podano sporočilo"
 
 #: core/kaichatcommandlineparser.cpp:40
-#, fuzzy, kde-format
-#| msgid "Chat Name"
+#, kde-format
 msgid "Prompt Name"
-msgstr "Ime klepeta"
+msgstr "Ime poziva"
 
 #: core/kaichatcommandlineparser.cpp:44
 #, kde-format
@@ -213,13 +214,13 @@ msgstr "Datoteka klepeta za uvoz"
 #, kde-format
 msgctxt "@info Question sent to the AI model"
 msgid "Summarize this document."
-msgstr ""
+msgstr "Povzemi dokument"
 
 #: core/kaichatcommandlineparser.cpp:113
 #, kde-format
 msgctxt "@info Question sent to the AI model"
 msgid "Explain what this code does."
-msgstr ""
+msgstr "Razloži, kaj počne ta koda."
 
 #: core/kaichatexportchatasmarkdownjob.cpp:23
 #, kde-format
@@ -254,7 +255,7 @@ msgstr "Orodje"
 #: core/kaichatexportchataspdfjob.cpp:81 core/kaichatexportchatastextjob.cpp:62
 #, kde-format
 msgid "Failed to open file for writing: %1"
-msgstr ""
+msgstr "Datoteke ni bilo mogoče odpreti za pisanje: %1"
 
 #: core/kaichatexportchataspdfjob.cpp:27
 #, kde-format
@@ -433,7 +434,7 @@ msgstr "Strežniki MCP"
 #, kde-format
 msgctxt "@title Prompts and agents page name"
 msgid "Prompts & Agents"
-msgstr ""
+msgstr "Pozivi in ​​agenti"
 
 #: widgets/configure/kaichatconfiguresettingsdialog.cpp:84
 #, kde-format
@@ -635,12 +636,10 @@ msgid "Open Quick Ask…"
 msgstr "Odpri hitro vprašanje…"
 
 #: widgets/kaichatmainwindow.cpp:258
-#, fuzzy, kde-format
-#| msgctxt "@title:window"
-#| msgid "Export Chats"
+#, kde-format
 msgctxt "@title:window"
 msgid "Export Failed"
-msgstr "Izvozi klepete"
+msgstr "Izvoz ni uspel"
 
 #: widgets/kaichatmainwindow.cpp:339
 #, kde-format
@@ -680,12 +679,10 @@ msgid "Model %1 was downloaded."
 msgstr "Model %1 je bil prenesen."
 
 #: widgets/kaichatmainwindow.cpp:509
-#, fuzzy, kde-format
-#| msgctxt "@info:shell"
-#| msgid "Import Chat"
+#, kde-format
 msgctxt "@title:window"
 msgid "Import Failed"
-msgstr "Uvozi klepet"
+msgstr "Uvoz ni uspel"
 
 #: widgets/kaichatnotificatifieritem.cpp:21
 #, kde-format
@@ -734,10 +731,9 @@ msgid "Account information"
 msgstr "Podatki o računu"
 
 #: widgets/userfeedback/accountinfosource.cpp:30
-#, fuzzy, kde-format
-#| msgid "Return the number of account."
+#, kde-format
 msgid "Returns the number of AI instances."
-msgstr "Vrni številko računa."
+msgstr "Vrne število pojavkov umetne inteligence."
 
 #~ msgid "Days"
 #~ msgstr "Dni"

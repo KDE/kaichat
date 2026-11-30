@@ -49,7 +49,7 @@
 >&FDLNotice;</legalnotice>
 
 <date
->2026-10-12</date>
+>2026-11-07</date>
 <releaseinfo
 ></releaseinfo>
 
@@ -158,6 +158,13 @@
 <para
 >Maak een exemplaar van het bijbehorende type aan en plak de API-sleutel die u van de dienst hebt ontvangen. Houd er rekening mee dat bij een online dienst uw vragen en eventuele bijgevoegde bestanden naar die aanbieder worden verzonden en onderhevig zijn aan diens eigen privacybeleid.</para>
 
+<para
+>Sommige servers, in het bijzonder OpenAI-compatibele servers die via een <guilabel
+>Aangepaste URL</guilabel
+> worden benaderd, geven niet aan welke modellen ze aanbieden. Voer in dat geval de namen van de modellen die u wilt gebruiken in het veld <guilabel
+>Modellen</guilabel
+> van het exemplaar in, gescheiden door komma's. Deze lijst wordt alleen gebruikt wanneer de server zelf geen lijst aanlevert.</para>
+
 </sect1>
 
 </chapter>
@@ -202,6 +209,9 @@
 
 <para
 >U kunt bestanden aan een vraag toevoegen en de hulpmiddelen inschakelen die het model mag aanroepen bij het beantwoorden ervan, waaronder de hulpmiddelen die door uw MCP-servers worden aangeboden (zie <xref linkend="mcp-servers"/>). Elke chat behoudt zijn eigen geschiedenis, die samen met uw nieuwe vraag wordt meegestuurd zodat het model op de hoogte is van de context.</para>
+
+<para
+>In plaats van te typen, kunt u uw vraag dicteren wanneer spraak-naar-tekst is ingeschakeld (zie <xref linkend="speech-to-text"/>): er verschijnt dan een microfoonknop naast het invoerveld en de herkende tekst wordt daarin geplaatst, zodat u deze kunt controleren voordat u het bericht verstuurt.</para>
 
 </sect1>
 
@@ -401,7 +411,7 @@
 >&Meta;<keycap
 >Spatie</keycap
 ></keycombo
->, of met <userinput
+>, uit het contextmenu van het systeemvakpictogram of met <userinput
 ><command
 >kaichat</command
 > <option
@@ -600,7 +610,7 @@
 ></term>
 <listitem
 ><para
->Instellingen voor tekst-naar-spraak, wanneer de toepassing is gebouwd met ondersteuning voor tekst-naar-spraak.</para
+>Instellingen voor tekst-naar-spraak en spraak-naar-tekst, voor zover de toepassing is ontwikkeld met de bijbehorende ondersteuning. Zie <xref linkend="speech-to-text"/>.</para
 ></listitem>
 </varlistentry>
 <varlistentry>
@@ -680,11 +690,15 @@
 >MCP-servers</guilabel
 > van het configuratievenster. Gebruik de knop <guibutton
 >Server toevoegen…</guibutton
-> of het contextmenu van de lijst om een ​​server toe te voegen; dubbelklik op een server of gebruik <guimenuitem
+> of het contextmenu van de lijst om een ​​server toe te voegen: kies <guimenuitem
+>Server</guimenuitem
+> om de instellingen handmatig in te voeren, of <guimenuitem
+>Uit MCP-register…</guimenuitem
+> om een ​​server uit het openbare register te selecteren (zie <xref linkend="mcp-registry"/>). Dubbelklik op een server of gebruik <guimenuitem
 >Bewerken…</guimenuitem
-> om deze te wijzigen en <guimenuitem
+> om de instellingen aan te passen, en <guimenuitem
 >Server verwijderen</guimenuitem
-> om deze te verwijderen. Met het selectievakje voor elke server kunt u deze in- of uitschakelen zonder de configuratie te verliezen.</para>
+> om de server te wissen. Met het selectievakje vóór elke server kunt u deze in- of uitschakelen, zonder dat de configuratie verloren gaat.</para>
 
 <para
 >Elke server heeft een <guilabel
@@ -755,6 +769,34 @@
 >. MCP-servers kunnen ook worden geconfigureerd via de module <guilabel
 >AI</guilabel
 > van &systemsettings;; de lijst wordt gedeeld met andere toepassingen die er gebruik van maken.</para>
+
+</sect2>
+
+<sect2 id="mcp-registry">
+<title
+>Een server toevoegen vanuit het MCP-register</title>
+
+<para
+>Het <ulink url="https://registry.modelcontextprotocol.io"
+>MCP-register</ulink
+> is een openbare catalogus van MCP-servers. <guimenuitem
+>Vanuit MCP-register…</guimenuitem
+> opent het dialoogvenster <guilabel
+>Server toevoegen vanuit MCP-register</guilabel
+>, waarin deze worden weergegeven. Typ in het zoekveld om een ​​server te vinden en gebruik <guibutton
+>Meer laden</guibutton
+> om de volgende resultaten op te halen.</para>
+
+<para
+>Wanneer een server wordt geselecteerd, worden de beschrijving, versie, repository en website ervan getoond, evenals de externe adressen waarop deze bereikbaar is en de pakketten die ervan kunnen worden geïnstalleerd, inclusief de omgevingsvariabelen die daarbij worden gebruikt. Variabelen die als verplicht zijn gemarkeerd, moeten worden ingesteld om de server te laten werken.</para>
+
+<para
+>Wanneer u het dialoogvenster bevestigt, wordt de server aan de lijst toegevoegd, waarbij de instellingen al zijn ingevuld: een externe server die via HTTP wordt benaderd, waarbij een pakket wordt gestart als een <guilabel
+>Standard IO</guilabel
+>-server. De omgevingsvariabelen worden zonder waarde toegevoegd; bewerk de server om deze in te vullen, bijvoorbeeld met een API-sleutel. Een server waarvoor noch een extern adres, noch een ondersteund pakket is opgegeven, kan niet worden toegevoegd.</para>
+
+<para
+>Een server die in het register wordt gevonden, wordt niet gecontroleerd door de toepassing: lees de documentatie voordat u deze inschakelt.</para>
 
 </sect2>
 
@@ -849,6 +891,67 @@
 >-server is een programma dat met uw eigen rechten wordt uitgevoerd; de uitvoer van het hulpmiddel wordt door het model gelezen en – bij een onlinedienst – samen met uw chat naar de aanbieder ervan gestuurd.</para>
 
 </sect2>
+
+</sect1>
+
+<sect1 id="speech-to-text">
+<title
+>Spraak naar tekst</title>
+
+<para
+>Met spraak-naar-tekst kunt u uw vragen dicteren in plaats van ze te typen. Deze functie is geconfigureerd in het tabblad <guilabel
+>Spraak-naar-tekst</guilabel
+> van de pagina <guilabel
+>Toegankelijkheid</guilabel
+>, die alleen beschikbaar is wanneer de toepassing is gebouwd met spraak-naar-tekstondersteuning.</para>
+
+<para
+>Schakel <guilabel
+>Spraak-naar-tekst inschakelen</guilabel
+> in om de microfoonknop naast het invoerveld weer te geven, en kies vervolgens:</para>
+
+<variablelist>
+<varlistentry>
+<term
+><guilabel
+>Engine</guilabel
+></term>
+<listitem
+><para
+>Het programma dat uw stem herkent. Afhankelijk van de geïnstalleerde plug-ins werken <application
+>Vosk</application
+> en <application
+>Whisper</application
+> lokaal op uw computer, terwijl <application
+>Google</application
+> de opname naar een onlinedienst verstuurt. De engine vereist mogelijk specifieke instellingen; zo moeten er voor <application
+>Vosk</application
+> bijvoorbeeld taalmodellen worden gedownload of moet het pakket <application
+>Whisper</application
+> worden geïnstalleerd — iets waar &i18n-kapplication; u bij kan helpen.</para
+></listitem>
+</varlistentry>
+<varlistentry>
+<term
+><guilabel
+>Invoer</guilabel
+></term>
+<listitem
+><para
+>De microfoon om mee op te nemen.</para
+></listitem>
+</varlistentry>
+<varlistentry>
+<term
+><guilabel
+>Test</guilabel
+></term>
+<listitem
+><para
+>Probeer de instellingen alvorens ze in de chat te gebruiken.</para
+></listitem>
+</varlistentry>
+</variablelist>
 
 </sect1>
 
