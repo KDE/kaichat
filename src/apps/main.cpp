@@ -105,12 +105,13 @@ int main(int argc, char *argv[])
     if (parser.isSet(KAIChatCommandLineParser::optionParserFromEnum(KAIChatCommandLineParser::OptionParser::ListInstances))) {
         const KSharedConfig::Ptr config = KSharedConfig::openConfig(TextAutoGenerateText::TextAutoGenerateTextUtils::instanceConfigFileName());
         const QStringList lst = TextAutoGenerateText::TextAutoGenerateTextUtils::instancesList(config);
-        std::cout << qPrintable(i18n("The following instances are available:")) << '\n';
+        QTextStream out(stdout);
+        out << i18n("The following instances are available:") << '\n';
         for (const QString &instanceName : lst) {
             const KConfigGroup grp = config->group(instanceName);
             const QString name = grp.readEntry("Name");
             const QString pluginIdentifier = grp.readEntry("pluginIdentifier");
-            std::cout << "   " << name.toLocal8Bit().data() << " (" << pluginIdentifier.toLocal8Bit().data() << ")" << '\n';
+            out << "   " << name << " (" << pluginIdentifier << ")" << '\n';
         }
         return 0;
     }
@@ -118,9 +119,10 @@ int main(int argc, char *argv[])
     if (parser.isSet(KAIChatCommandLineParser::optionParserFromEnum(KAIChatCommandLineParser::OptionParser::ListChats))) {
         const TextAutoGenerateText::TextAutoGenerateManager manager;
         const QStringList lst = manager.chatsList();
-        std::cout << qPrintable(i18n("List of Chats:")) << '\n';
+        QTextStream out(stdout);
+        out << i18n("List of Chats:") << '\n';
         for (const QString &chatTitle : lst) {
-            std::cout << "   " << chatTitle.toLocal8Bit().data() << '\n';
+            out << "   " << chatTitle << '\n';
         }
         return 0;
     }
@@ -131,9 +133,10 @@ int main(int argc, char *argv[])
     }
 
     if (parser.isSet(KAIChatCommandLineParser::optionParserFromEnum(KAIChatCommandLineParser::OptionParser::PluginInfo))) {
-        std::cout << qPrintable(i18n("Plugins:")) << '\n';
-        std::cout << qPrintable(TextAutoGenerateText::TextAutoGeneratePluginTextManager::self()->generatePluginsInformation()) << '\n';
-        std::cout << qPrintable(TextAutoGenerateText::TextAutoGenerateTextToolPluginManager::self()->generatePluginsInformation()) << '\n';
+        QTextStream out(stdout);
+        out << i18n("Plugins:") << "\n\n";
+        out << TextAutoGenerateText::TextAutoGeneratePluginTextManager::self()->generatePluginsInformation() << '\n';
+        out << TextAutoGenerateText::TextAutoGenerateTextToolPluginManager::self()->generatePluginsInformation() << '\n';
         return 0;
     }
 
