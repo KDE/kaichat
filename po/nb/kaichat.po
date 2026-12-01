@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kaichat\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-26 01:08+0000\n"
+"POT-Creation-Date: 2026-12-01 01:04+0000\n"
 "PO-Revision-Date: 2026-11-06 21:42+0100\n"
 "Last-Translator: Daniel Dybing <daniel.dybing@gmail.com>\n"
 "Language-Team: Norwegian Bokmål <l10n-no@nuug.no>\n"
@@ -46,17 +46,17 @@ msgstr "Laurent Montel"
 msgid "Maintainer"
 msgstr "Vedlikeholder"
 
-#: apps/main.cpp:108
+#: apps/main.cpp:109
 #, kde-format
 msgid "The following instances are available:"
 msgstr ""
 
-#: apps/main.cpp:121
+#: apps/main.cpp:123
 #, kde-format
 msgid "List of Chats:"
 msgstr "Samtaleliste:"
 
-#: apps/main.cpp:134
+#: apps/main.cpp:137
 #, kde-format
 msgid "Plugins:"
 msgstr "Tillegg:"

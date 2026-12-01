@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kaichat\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-26 01:08+0000\n"
+"POT-Creation-Date: 2026-12-01 01:04+0000\n"
 "PO-Revision-Date: 2026-11-26 08:45+0200\n"
 "Last-Translator: Yuri Chornoivan <yurchor@ukr.net>\n"
 "Language-Team: Ukrainian <trans-uk@lists.fedoraproject.org>\n"
@@ -44,17 +44,17 @@ msgstr "Laurent Montel"
 msgid "Maintainer"
 msgstr "Супровідник"
 
-#: apps/main.cpp:108
+#: apps/main.cpp:109
 #, kde-format
 msgid "The following instances are available:"
 msgstr "Доступні такі екземпляри:"
 
-#: apps/main.cpp:121
+#: apps/main.cpp:123
 #, kde-format
 msgid "List of Chats:"
 msgstr "Список спілкувань:"
 
-#: apps/main.cpp:134
+#: apps/main.cpp:137
 #, kde-format
 msgid "Plugins:"
 msgstr "Додатки:"

@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kaichat\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-26 01:08+0000\n"
+"POT-Creation-Date: 2026-12-01 01:04+0000\n"
 "PO-Revision-Date: 2026-11-19 16:56+0400\n"
 "Last-Translator: Zayed Al-Saidi <zayed.alsaidi@gmail.com>\n"
 "Language-Team: ar\n"
@@ -44,17 +44,17 @@ msgstr "لوران مونتيل"
 msgid "Maintainer"
 msgstr "المُحافظ"
 
-#: apps/main.cpp:108
+#: apps/main.cpp:109
 #, kde-format
 msgid "The following instances are available:"
 msgstr "النُسخ التالية متوفِّرة:"
 
-#: apps/main.cpp:121
+#: apps/main.cpp:123
 #, kde-format
 msgid "List of Chats:"
 msgstr "قائمة الدردشات:"
 
-#: apps/main.cpp:134
+#: apps/main.cpp:137
 #, kde-format
 msgid "Plugins:"
 msgstr "الملحقات:"

@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kaichat\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-26 01:08+0000\n"
+"POT-Creation-Date: 2026-12-01 01:04+0000\n"
 "PO-Revision-Date: 2026-11-26 05:10-0300\n"
 "Last-Translator: Marcus Gama <marcus.gama@kde.org>\n"
 "Language-Team: Brazilian Portuguese <kde-i18n-pt_BR@kde.org>\n"
@@ -44,17 +44,17 @@ msgstr "Laurent Montel"
 msgid "Maintainer"
 msgstr "Mantenedor"
 
-#: apps/main.cpp:108
+#: apps/main.cpp:109
 #, kde-format
 msgid "The following instances are available:"
 msgstr "As seguintes instâncias estão disponíveis:"
 
-#: apps/main.cpp:121
+#: apps/main.cpp:123
 #, kde-format
 msgid "List of Chats:"
 msgstr "Lista de bate-papos:"
 
-#: apps/main.cpp:134
+#: apps/main.cpp:137
 #, kde-format
 msgid "Plugins:"
 msgstr "Plugins:"
