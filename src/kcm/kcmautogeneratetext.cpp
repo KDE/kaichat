@@ -35,6 +35,7 @@ KCMAutoGenerateText::KCMAutoGenerateText(QObject *parent, const KPluginMetaData 
 
 void KCMAutoGenerateText::load()
 {
+    // Nothing
 }
 
 void KCMAutoGenerateText::save()
@@ -45,6 +46,7 @@ void KCMAutoGenerateText::save()
 
 void KCMAutoGenerateText::defaults()
 {
+    // Nothing
 }
 
 #include "kcmautogeneratetext.moc"
