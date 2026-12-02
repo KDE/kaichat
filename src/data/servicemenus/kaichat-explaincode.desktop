@@ -15,6 +15,7 @@ X-KDE-Submenu[ru]=KAIChat
 X-KDE-Submenu[sl]=KAIChat
 X-KDE-Submenu[tr]=KAIChat
 X-KDE-Submenu[uk]=KAIChat
+X-KDE-Submenu[zh_CN]=KAIChat AI 对话工具
 X-KDE-MaxNumberOfUrls=1
 Icon=kaichat
 
@@ -32,5 +33,6 @@ Name[ru]=Объяснить код
 Name[sl]=Razloži kodo
 Name[tr]=Kodu Açıkla
 Name[uk]=Пояснення коду
+Name[zh_CN]=解释代码
 Icon=kaichat
 Exec=kaichat --quick-ask --attach %f --prompt explain-code
