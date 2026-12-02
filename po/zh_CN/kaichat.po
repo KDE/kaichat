@@ -133,12 +133,12 @@ msgctxt "@info:shell"
 msgid ""
 "Ask a predefined question (summarize, explain-code). Ignored when a message "
 "is given"
-msgstr ""
+msgstr "询问预设问题 (总结、解释代码)。当提供消息时将被忽略"
 
 #: core/kaichatcommandlineparser.cpp:40
 #, kde-format
 msgid "Prompt Name"
-msgstr ""
+msgstr "提示词名称"
 
 #: core/kaichatcommandlineparser.cpp:44
 #, kde-format
@@ -213,13 +213,13 @@ msgstr "要导入的对话文件"
 #, kde-format
 msgctxt "@info Question sent to the AI model"
 msgid "Summarize this document."
-msgstr ""
+msgstr "总结此文档的摘要。"
 
 #: core/kaichatcommandlineparser.cpp:113
 #, kde-format
 msgctxt "@info Question sent to the AI model"
 msgid "Explain what this code does."
-msgstr ""
+msgstr "解释这段代码的作用。"
 
 #: core/kaichatexportchatasmarkdownjob.cpp:23
 #, kde-format
