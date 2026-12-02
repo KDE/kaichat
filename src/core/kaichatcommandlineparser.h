@@ -33,6 +33,9 @@ public:
         SelfTest,
         EphemeralChat,
         Prompt,
+#if WITH_DBUS
+        Replace,
+#endif
     };
     explicit KAIChatCommandLineParser(QCommandLineParser *parser);
     ~KAIChatCommandLineParser();

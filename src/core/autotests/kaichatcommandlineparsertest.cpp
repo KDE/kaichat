@@ -37,6 +37,9 @@ void KAIChatCommandLineParserTest::shouldVerifyOptionParserFromEnumValues()
     QCOMPARE(KAIChatCommandLineParser::optionParserFromEnum(KAIChatCommandLineParser::OptionParser::SelfTest), u"self-test"_s);
     QCOMPARE(KAIChatCommandLineParser::optionParserFromEnum(KAIChatCommandLineParser::OptionParser::EphemeralChat), u"ephemeral-chat"_s);
     QCOMPARE(KAIChatCommandLineParser::optionParserFromEnum(KAIChatCommandLineParser::OptionParser::Prompt), u"prompt"_s);
+#if WITH_DBUS
+    QCOMPARE(KAIChatCommandLineParser::optionParserFromEnum(KAIChatCommandLineParser::OptionParser::Replace), u"replace"_s);
+#endif
 }
 
 void KAIChatCommandLineParserTest::shouldReturnPromptMessage()

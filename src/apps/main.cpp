@@ -145,7 +145,8 @@ int main(int argc, char *argv[])
     }
 
 #if WITH_DBUS
-    KDBusService service(KDBusService::Unique);
+    const bool replace = parser.isSet(KAIChatCommandLineParser::optionParserFromEnum(KAIChatCommandLineParser::OptionParser::Replace));
+    KDBusService service(KDBusService::Unique | (replace ? KDBusService::Replace : KDBusService::StartupOptions{}));
 #else
     if (!sapp.isPrimaryInstance()) {
         QJsonDocument doc;
