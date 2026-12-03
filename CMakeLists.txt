@@ -103,6 +103,7 @@ include(ECMQtDeclareLoggingCategory)
 include(GenerateExportHeader)
 include(ECMDeprecationSettings)
 include(ECMCheckOutboundLicense)
+include(CMakeDependentOption)
 find_package(KF6DocTools ${KF_MIN_VERSION})
 set_package_properties(
     KF6DocTools
@@ -112,6 +113,18 @@ set_package_properties(
         TYPE
             OPTIONAL
 )
+
+cmake_dependent_option(
+    KAICHAT_KRUNNER_RUNNER
+    "Build KRunner runner to kaichat"
+    ON
+    "NOT WIN32;NOT APPLE"
+    OFF
+)
+
+if(KAICHAT_KRUNNER_RUNNER)
+    find_package(KF6Runner ${KF_MIN_VERSION} REQUIRED)
+endif()
 
 set(KTEXTADDONS_MIN_VERSION "2.3.0")
 find_package(
