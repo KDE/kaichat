@@ -9,7 +9,12 @@ ecm_qt_declare_logging_category(krunner_kaichat HEADER kaichat_runner_debug.h
     DESCRIPTION "kaichat plugin krunner"
     EXPORT KAICHAT
 )
-target_sources(krunner_kaichat PRIVATE)
+target_sources(
+    krunner_kaichat
+    PRIVATE
+        kaichatrunner.h
+        kaichatrunner.cpp
+)
 
 target_link_libraries(
     krunner_kaichat
