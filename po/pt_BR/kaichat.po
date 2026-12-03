@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kaichat\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-01 01:04+0000\n"
+"POT-Creation-Date: 2026-12-03 01:06+0000\n"
 "PO-Revision-Date: 2026-11-26 05:10-0300\n"
 "Last-Translator: Marcus Gama <marcus.gama@kde.org>\n"
 "Language-Team: Brazilian Portuguese <kde-i18n-pt_BR@kde.org>\n"
@@ -204,19 +204,25 @@ msgctxt "@info:shell"
 msgid "Start Ollama program"
 msgstr "Iniciar programa do Ollama"
 
-#: core/kaichatcommandlineparser.cpp:62
+#: core/kaichatcommandlineparser.cpp:63
+#, kde-format
+msgctxt "@info:shell"
+msgid "Replace an existing instance."
+msgstr ""
+
+#: core/kaichatcommandlineparser.cpp:65
 #, kde-format
 msgctxt "@info:shell"
 msgid "Chat file to import"
 msgstr "Arquivo de bate-papo a importar"
 
-#: core/kaichatcommandlineparser.cpp:111
+#: core/kaichatcommandlineparser.cpp:118
 #, kde-format
 msgctxt "@info Question sent to the AI model"
 msgid "Summarize this document."
 msgstr "Resumir este documento."
 
-#: core/kaichatcommandlineparser.cpp:113
+#: core/kaichatcommandlineparser.cpp:120
 #, kde-format
 msgctxt "@info Question sent to the AI model"
 msgid "Explain what this code does."
