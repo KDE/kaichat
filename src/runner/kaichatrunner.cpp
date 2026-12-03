@@ -6,6 +6,8 @@
 
 #include "kaichatrunner.h"
 
+K_PLUGIN_CLASS_WITH_JSON(KAIChatRunner, "plasma-krunner-kaichat.json")
+
 KAIChatRunner::KAIChatRunner(QObject *parent, const KPluginMetaData &metaData)
     : AbstractRunner(parent, metaData)
 {
@@ -26,4 +28,5 @@ void KAIChatRunner::run(const KRunner::RunnerContext &context, const KRunner::Qu
     // TODO
 }
 
+#include "kaichatrunner.moc"
 #include "moc_kaichatrunner.cpp"

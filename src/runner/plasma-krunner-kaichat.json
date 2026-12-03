@@ -1,0 +1,16 @@
+{
+    "KPlugin": {
+        "Authors": [
+            {
+                "Email": "montel@kde.org",
+                "Name": "Laurent Montel"
+            }
+        ],
+        "Description": "Runner which use AI",
+        "EnabledByDefault": true,
+        "Icon": "kaichat",
+        "License": "LGPL",
+        "Name": "KAichat",
+        "Version": "1.0"
+    }
+}
