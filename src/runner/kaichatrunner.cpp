@@ -25,3 +25,5 @@ void KAIChatRunner::run(const KRunner::RunnerContext &context, const KRunner::Qu
     Q_UNUSED(match)
     // TODO
 }
+
+#include "moc_kaichatrunner.cpp"
