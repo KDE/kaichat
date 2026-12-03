@@ -16,6 +16,7 @@ X-KDE-Submenu[sl]=KAIChat
 X-KDE-Submenu[tr]=KAIChat
 X-KDE-Submenu[uk]=KAIChat
 X-KDE-Submenu[zh_CN]=KAIChat AI 对话工具
+X-KDE-Submenu[zh_TW]=KAIChat
 X-KDE-MaxNumberOfUrls=1
 Icon=kaichat
 
@@ -34,5 +35,6 @@ Name[sl]=Povzemi dokument
 Name[tr]=Belgeyi Özetle
 Name[uk]=Резюме документа
 Name[zh_CN]=总结文档摘要
+Name[zh_TW]=文件摘要
 Icon=kaichat
 Exec=kaichat --quick-ask --attach %f --prompt summarize
