@@ -6,6 +6,9 @@ add_subdirectory(widgets)
 add_subdirectory(apps)
 add_subdirectory(plugins)
 add_subdirectory(kcm)
+if(KAICHAT_KRUNNER_RUNNER)
+    add_subdirectory(runner)
+endif()
 
 if(APPLE)
     set_target_properties(
