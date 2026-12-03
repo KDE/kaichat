@@ -103,7 +103,6 @@ include(ECMQtDeclareLoggingCategory)
 include(GenerateExportHeader)
 include(ECMDeprecationSettings)
 include(ECMCheckOutboundLicense)
-add_compile_definitions(QT_ENABLE_STRICT_MODE_UP_TO=0x060B00)
 find_package(KF6DocTools ${KF_MIN_VERSION})
 set_package_properties(
     KF6DocTools
@@ -245,11 +244,13 @@ if(TARGET KF6::TextEditTextToSpeech)
 endif()
 
 add_definitions(-DTRANSLATION_DOMAIN="kaichat")
-add_definitions(-DQT_NO_CONTEXTLESS_CONNECT)
-add_definitions(-DQT_NO_JAVA_STYLE_ITERATORS)
-if(ECM_VERSION VERSION_GREATER_EQUAL "6.33.0")
-    add_definitions(-DQT_LEAN_HEADERS=2)
+if(KF6_VERSION VERSION_GREATER_EQUAL "6.33.0")
+    add_compile_definitions(QT_ENABLE_STRICT_MODE_UP_TO=0x060C00)
+else()
+    add_definitions(-DQT_NO_JAVA_STYLE_ITERATORS)
+    add_definitions(-DQT_NO_CONTEXTLESS_CONNECT)
 endif()
+
 include_directories(${CMAKE_CURRENT_BINARY_DIR})
 ecm_set_disabled_deprecation_versions(QT 6.13.0
     KF 6.32.0
