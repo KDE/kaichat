@@ -123,7 +123,15 @@ cmake_dependent_option(
 )
 
 if(KAICHAT_KRUNNER_RUNNER)
-    find_package(KF6Runner ${KF_MIN_VERSION} REQUIRED)
+    find_package(KF6Runner ${KF_MIN_VERSION} CONFIG)
+    set_package_properties(
+        KF6Runner
+        PROPERTIES
+            DESCRIPTION
+                "KRunner plugin support"
+            TYPE
+                OPTIONAL
+    )
 endif()
 
 set(KTEXTADDONS_MIN_VERSION "2.3.0")

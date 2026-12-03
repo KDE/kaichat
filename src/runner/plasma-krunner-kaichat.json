@@ -6,11 +6,19 @@
                 "Name": "Laurent Montel"
             }
         ],
-        "Description": "Runner which use AI",
+        "Description": "Ask a question to KAIChat",
         "EnabledByDefault": true,
         "Icon": "kaichat",
         "License": "LGPL",
-        "Name": "KAichat",
+        "Name": "KAIChat",
         "Version": "1.0"
-    }
+    },
+    "X-Plasma-Runner-Syntax-Descriptions": [
+        "Ask KAIChat a question",
+        "Ask KAIChat a question"
+    ],
+    "X-Plasma-Runner-Syntaxes": [
+        "ai :q:",
+        "ask :q:"
+    ]
 }

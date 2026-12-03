@@ -1,0 +1,72 @@
+/*
+ * SPDX-FileCopyrightText: 2026 Laurent Montel <montel@kde.org>
+ *
+ * SPDX-License-Identifier: LGPL-2.0-or-later
+ */
+
+#include <KLocalizedString>
+#include <KRunner/AbstractRunnerTest>
+#include <QTest>
+#include <QVariantMap>
+
+using namespace Qt::Literals::StringLiterals;
+
+class KAIChatRunnerTest : public KRunner::AbstractRunnerTest
+{
+    Q_OBJECT
+private Q_SLOTS:
+    void initTestCase();
+    void shouldMatch_data();
+    void shouldMatch();
+    void shouldNotMatch_data();
+    void shouldNotMatch();
+};
+
+void KAIChatRunnerTest::initTestCase()
+{
+    // Initialize KI18n in the main thread, as krunner/plasmashell do, before match() runs in the runner thread.
+    KLocalizedString::setApplicationDomain("kaichat");
+    initProperties();
+}
+
+void KAIChatRunnerTest::shouldMatch_data()
+{
+    QTest::addColumn<QString>("query");
+    QTest::addColumn<QString>("question");
+    QTest::newRow("ai") << u"ai hello"_s << u"hello"_s;
+    QTest::newRow("ask") << u"ask what is KDE?"_s << u"what is KDE?"_s;
+    QTest::newRow("uppercase") << u"AI hello"_s << u"hello"_s;
+    QTest::newRow("several-spaces") << u"ai    hello world  "_s << u"hello world"_s;
+}
+
+void KAIChatRunnerTest::shouldMatch()
+{
+    QFETCH(QString, query);
+    QFETCH(QString, question);
+    const QList<KRunner::QueryMatch> matches = launchQuery(query);
+    QCOMPARE(matches.count(), 2);
+    for (const auto &m : matches) {
+        QCOMPARE(m.data().toMap().value(u"question"_s).toString(), question);
+    }
+}
+
+void KAIChatRunnerTest::shouldNotMatch_data()
+{
+    QTest::addColumn<QString>("query");
+    QTest::newRow("trigger-only") << u"ai"_s;
+    QTest::newRow("trigger-space") << u"ask   "_s;
+    QTest::newRow("prefix-of-word") << u"airbus"_s;
+    QTest::newRow("prefix-of-word-2") << u"aide moi"_s;
+    QTest::newRow("ask-inside") << u"task list"_s;
+    QTest::newRow("ask-suffix") << u"basket"_s;
+    QTest::newRow("not-at-start") << u"foo ai bar"_s;
+}
+
+void KAIChatRunnerTest::shouldNotMatch()
+{
+    QFETCH(QString, query);
+    QVERIFY(launchQuery(query).isEmpty());
+}
+
+QTEST_MAIN(KAIChatRunnerTest)
+#include "kaichatrunnertest.moc"

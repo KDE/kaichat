@@ -7,6 +7,7 @@
 #pragma once
 
 #include <KRunner/AbstractRunner>
+#include <QRegularExpression>
 
 class KAIChatRunner : public KRunner::AbstractRunner
 {
@@ -17,4 +18,7 @@ public:
 
     void match(KRunner::RunnerContext &context) override;
     void run(const KRunner::RunnerContext &context, const KRunner::QueryMatch &match) override;
+
+private:
+    const QRegularExpression mQueryRegularExpression;
 };

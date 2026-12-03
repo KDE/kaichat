@@ -6,7 +6,7 @@ add_subdirectory(widgets)
 add_subdirectory(apps)
 add_subdirectory(plugins)
 add_subdirectory(kcm)
-if(KAICHAT_KRUNNER_RUNNER)
+if(KAICHAT_KRUNNER_RUNNER AND KF6Runner_FOUND)
     add_subdirectory(runner)
 endif()
 
