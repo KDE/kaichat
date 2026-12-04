@@ -6,7 +6,9 @@
 
 #include <KLocalizedString>
 #include <KRunner/AbstractRunnerTest>
+#include <QPointer>
 #include <QTest>
+#include <QThread>
 #include <QVariantMap>
 
 using namespace Qt::Literals::StringLiterals;
@@ -16,6 +18,7 @@ class KAIChatRunnerTest : public KRunner::AbstractRunnerTest
     Q_OBJECT
 private Q_SLOTS:
     void initTestCase();
+    void cleanupTestCase();
     void shouldMatch_data();
     void shouldMatch();
     void shouldMatchPrompt_data();
@@ -29,6 +32,17 @@ void KAIChatRunnerTest::initTestCase()
     // Initialize KI18n in the main thread, as krunner/plasmashell do, before match() runs in the runner thread.
     KLocalizedString::setApplicationDomain("kaichat");
     initProperties();
+}
+
+void KAIChatRunnerTest::cleanupTestCase()
+{
+    // RunnerManager deletes the runner and its thread with deleteLater(): destroy it while the event loop can still run.
+    const QPointer<KRunner::AbstractRunner> runnerPtr(runner);
+    const QPointer<QThread> threadPtr(runner->thread());
+    runner = nullptr;
+    manager.reset();
+    QTRY_VERIFY(runnerPtr.isNull());
+    QTRY_VERIFY(threadPtr.isNull());
 }
 
 void KAIChatRunnerTest::shouldMatch_data()
