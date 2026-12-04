@@ -8,8 +8,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kaichat\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-03 01:06+0000\n"
-"PO-Revision-Date: 2026-11-26 23:56+0100\n"
+"POT-Creation-Date: 2026-12-04 01:06+0000\n"
+"PO-Revision-Date: 2026-12-04 00:25+0100\n"
 "Last-Translator: Eloy Cuadra <ecuadra@eloihr.net>\n"
 "Language-Team: Spanish <kde-l10n-es@kde.org>\n"
 "Language: es\n"
@@ -209,7 +209,7 @@ msgstr "Iniciar el programa Ollama"
 #, kde-format
 msgctxt "@info:shell"
 msgid "Replace an existing instance."
-msgstr ""
+msgstr "Sustituir una instancia existente."
 
 #: core/kaichatcommandlineparser.cpp:65
 #, kde-format
@@ -343,6 +343,33 @@ msgstr "La fecha actual es %1"
 #, kde-format
 msgid "Current date time is %1"
 msgstr "La fecha y hora actual es %1"
+
+#: runner/kaichatrunner.cpp:51
+#, fuzzy, kde-format
+#| msgid "KAIChat"
+msgctxt "@info"
+msgid "Ask KAIChat: %1"
+msgstr "KAIChat"
+
+#: runner/kaichatrunner.cpp:52
+#, fuzzy, kde-format
+#| msgctxt "@info:shell"
+#| msgid "Open Quick Ask"
+msgctxt "@info"
+msgid "Open the answer in Quick Ask"
+msgstr "Abrir pregunta rápida"
+
+#: runner/kaichatrunner.cpp:59
+#, kde-format
+msgctxt "@info"
+msgid "Ask in a new KAIChat chat: %1"
+msgstr ""
+
+#: runner/kaichatrunner.cpp:60
+#, kde-format
+msgctxt "@info"
+msgid "Open KAIChat main window"
+msgstr ""
 
 #: widgets/configure/kaichatconfigureaccessibilitytabwidget.cpp:24
 #, kde-format

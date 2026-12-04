@@ -6,8 +6,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kaichat\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-03 01:06+0000\n"
-"PO-Revision-Date: 2026-11-27 07:58+0200\n"
+"POT-Creation-Date: 2026-12-04 01:06+0000\n"
+"PO-Revision-Date: 2026-12-03 07:53+0200\n"
 "Last-Translator: Alexander Yavorsky <kekcuha@gmail.com>\n"
 "Language-Team: Russian <kde-russian@lists.kde.ru>\n"
 "Language: ru\n"
@@ -207,7 +207,7 @@ msgstr "Запустить программу Ollama"
 #, kde-format
 msgctxt "@info:shell"
 msgid "Replace an existing instance."
-msgstr ""
+msgstr "Заменить существующий запущенный процесс."
 
 #: core/kaichatcommandlineparser.cpp:65
 #, kde-format
@@ -340,6 +340,33 @@ msgstr "Текущая дата — %1"
 #, kde-format
 msgid "Current date time is %1"
 msgstr "Текущие дата и время: %1"
+
+#: runner/kaichatrunner.cpp:51
+#, fuzzy, kde-format
+#| msgid "KAIChat"
+msgctxt "@info"
+msgid "Ask KAIChat: %1"
+msgstr "KAIChat"
+
+#: runner/kaichatrunner.cpp:52
+#, fuzzy, kde-format
+#| msgctxt "@info:shell"
+#| msgid "Open Quick Ask"
+msgctxt "@info"
+msgid "Open the answer in Quick Ask"
+msgstr "Открыть «Быстрый запрос»"
+
+#: runner/kaichatrunner.cpp:59
+#, kde-format
+msgctxt "@info"
+msgid "Ask in a new KAIChat chat: %1"
+msgstr ""
+
+#: runner/kaichatrunner.cpp:60
+#, kde-format
+msgctxt "@info"
+msgid "Open KAIChat main window"
+msgstr ""
 
 #: widgets/configure/kaichatconfigureaccessibilitytabwidget.cpp:24
 #, kde-format

@@ -7,8 +7,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kaichat\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-03 01:06+0000\n"
-"PO-Revision-Date: 2026-11-26 06:45+0100\n"
+"POT-Creation-Date: 2026-12-04 01:06+0000\n"
+"PO-Revision-Date: 2026-12-03 05:40+0100\n"
 "Last-Translator: Temuri Doghonadze <temuri.doghonadze@gmail.com>\n"
 "Language-Team: Georgian <kde-i18n-doc@kde.org>\n"
 "Language: ka\n"
@@ -208,7 +208,7 @@ msgstr "Ollama-ის გაშვება"
 #, kde-format
 msgctxt "@info:shell"
 msgid "Replace an existing instance."
-msgstr ""
+msgstr "არსებული გაშვებული ასლის ჩანაცვლება."
 
 #: core/kaichatcommandlineparser.cpp:65
 #, kde-format
@@ -343,6 +343,33 @@ msgstr "მიმდინარე თარიღია %1"
 #, kde-format
 msgid "Current date time is %1"
 msgstr "მიმდინარე დრო და თარიღია: %1"
+
+#: runner/kaichatrunner.cpp:51
+#, fuzzy, kde-format
+#| msgid "KAIChat"
+msgctxt "@info"
+msgid "Ask KAIChat: %1"
+msgstr "KAIChat"
+
+#: runner/kaichatrunner.cpp:52
+#, fuzzy, kde-format
+#| msgctxt "@info:shell"
+#| msgid "Open Quick Ask"
+msgctxt "@info"
+msgid "Open the answer in Quick Ask"
+msgstr "სწრაფი კითხვის გახსნა"
+
+#: runner/kaichatrunner.cpp:59
+#, kde-format
+msgctxt "@info"
+msgid "Ask in a new KAIChat chat: %1"
+msgstr ""
+
+#: runner/kaichatrunner.cpp:60
+#, kde-format
+msgctxt "@info"
+msgid "Open KAIChat main window"
+msgstr ""
 
 #: widgets/configure/kaichatconfigureaccessibilitytabwidget.cpp:24
 #, kde-format

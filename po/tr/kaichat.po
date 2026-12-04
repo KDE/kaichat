@@ -6,8 +6,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kaichat\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-03 01:06+0000\n"
-"PO-Revision-Date: 2026-11-26 18:14+0300\n"
+"POT-Creation-Date: 2026-12-04 01:06+0000\n"
+"PO-Revision-Date: 2026-12-03 20:52+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -207,7 +207,7 @@ msgstr "Ollama programını göster"
 #, kde-format
 msgctxt "@info:shell"
 msgid "Replace an existing instance."
-msgstr ""
+msgstr "Var olan bir örneği başkasıyla değiştir."
 
 #: core/kaichatcommandlineparser.cpp:65
 #, kde-format
@@ -340,6 +340,33 @@ msgstr "Geçerli tarih %1"
 #, kde-format
 msgid "Current date time is %1"
 msgstr "Geçerli tarih ve zaman %1"
+
+#: runner/kaichatrunner.cpp:51
+#, fuzzy, kde-format
+#| msgid "KAIChat"
+msgctxt "@info"
+msgid "Ask KAIChat: %1"
+msgstr "KAIChat"
+
+#: runner/kaichatrunner.cpp:52
+#, fuzzy, kde-format
+#| msgctxt "@info:shell"
+#| msgid "Open Quick Ask"
+msgctxt "@info"
+msgid "Open the answer in Quick Ask"
+msgstr "Tez sorguyu aç"
+
+#: runner/kaichatrunner.cpp:59
+#, kde-format
+msgctxt "@info"
+msgid "Ask in a new KAIChat chat: %1"
+msgstr ""
+
+#: runner/kaichatrunner.cpp:60
+#, kde-format
+msgctxt "@info"
+msgid "Open KAIChat main window"
+msgstr ""
 
 #: widgets/configure/kaichatconfigureaccessibilitytabwidget.cpp:24
 #, kde-format
@@ -598,8 +625,8 @@ msgstr "JSON Olarak İçe Aktar…"
 #, kde-format
 msgid "%1 string found."
 msgid_plural "%1 strings found."
-msgstr[0] "%1 dizi bulundu."
-msgstr[1] "%1 dizi bulundu."
+msgstr[0] "%1 dizge bulundu."
+msgstr[1] "%1 dizge bulundu."
 
 #: widgets/kaichatmainwindow.cpp:147
 #, kde-format

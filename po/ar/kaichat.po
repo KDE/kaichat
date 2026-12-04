@@ -6,8 +6,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kaichat\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-03 01:06+0000\n"
-"PO-Revision-Date: 2026-11-19 16:56+0400\n"
+"POT-Creation-Date: 2026-12-04 01:06+0000\n"
+"PO-Revision-Date: 2026-12-03 14:30+0400\n"
 "Last-Translator: Zayed Al-Saidi <zayed.alsaidi@gmail.com>\n"
 "Language-Team: ar\n"
 "Language: ar\n"
@@ -132,13 +132,12 @@ msgctxt "@info:shell"
 msgid ""
 "Ask a predefined question (summarize, explain-code). Ignored when a message "
 "is given"
-msgstr ""
+msgstr "اطرح سؤالًا محددًا مسبقًا (تلخيص، شرح الشيفرة). يُتجاهل عند إعطاء رسالة"
 
 #: core/kaichatcommandlineparser.cpp:40
-#, fuzzy, kde-format
-#| msgid "Chat Name"
+#, kde-format
 msgid "Prompt Name"
-msgstr "اسم الدردشة"
+msgstr "اسم المطالبة"
 
 #: core/kaichatcommandlineparser.cpp:44
 #, kde-format
@@ -219,13 +218,13 @@ msgstr "ملف الدردشة لاستيراده"
 #, kde-format
 msgctxt "@info Question sent to the AI model"
 msgid "Summarize this document."
-msgstr ""
+msgstr "لخّص هذا المستند."
 
 #: core/kaichatcommandlineparser.cpp:120
 #, kde-format
 msgctxt "@info Question sent to the AI model"
 msgid "Explain what this code does."
-msgstr ""
+msgstr "اشرح ما تفعله هذه الشيفرة."
 
 #: core/kaichatexportchatasmarkdownjob.cpp:23
 #, kde-format
@@ -341,6 +340,33 @@ msgstr "التاريخ الحالي هو %1"
 msgid "Current date time is %1"
 msgstr "الوقت والتاريخ الحالي هو %1"
 
+#: runner/kaichatrunner.cpp:51
+#, fuzzy, kde-format
+#| msgid "KAIChat"
+msgctxt "@info"
+msgid "Ask KAIChat: %1"
+msgstr "كتشات"
+
+#: runner/kaichatrunner.cpp:52
+#, fuzzy, kde-format
+#| msgctxt "@info:shell"
+#| msgid "Open Quick Ask"
+msgctxt "@info"
+msgid "Open the answer in Quick Ask"
+msgstr "اِفتح السؤال السريع"
+
+#: runner/kaichatrunner.cpp:59
+#, kde-format
+msgctxt "@info"
+msgid "Ask in a new KAIChat chat: %1"
+msgstr ""
+
+#: runner/kaichatrunner.cpp:60
+#, kde-format
+msgctxt "@info"
+msgid "Open KAIChat main window"
+msgstr ""
+
 #: widgets/configure/kaichatconfigureaccessibilitytabwidget.cpp:24
 #, kde-format
 msgid "Text to Speech"
@@ -441,7 +467,7 @@ msgstr "خوادم MCP"
 #, kde-format
 msgctxt "@title Prompts and agents page name"
 msgid "Prompts & Agents"
-msgstr ""
+msgstr "المطالبات والوكلاء"
 
 #: widgets/configure/kaichatconfiguresettingsdialog.cpp:84
 #, kde-format
