@@ -157,6 +157,7 @@
       <description>
         <ul>
           <li>Allow to define MCP server from registry.modelcontextprotocol.io</li>
+          <li xml:lang="ar">السماح بتعريف خادوم MCP من registry.modelcontextprotocol.io</li>
           <li xml:lang="ca">Permet definir un servidor MCP des de «registry.modelcontextprotocol.io»</li>
           <li xml:lang="ca-valencia">Permet definir un servidor MCP des de «registry.modelcontextprotocol.io»</li>
           <li xml:lang="cs">Umožněno definovat server MCP pomocí registru registry.modelcontextprotocol.io</li>
@@ -170,6 +171,7 @@
           <li xml:lang="uk">Уможливлено визначення сервера MCP з registry.modelcontextprotocol.io</li>
           <li xml:lang="zh-CN">允许从 registry.modelcontextprotocol.io 定义 MCP 服务器</li>
           <li>Allow to define list of model when instance doesn't provide them.</li>
+          <li xml:lang="ar">السماح بتعريف قائمة النماذج عندما لا يوفرها النُسخ.</li>
           <li xml:lang="ca">Permet definir una llista de models si la instància no els proporciona.</li>
           <li xml:lang="ca-valencia">Permet definir una llista de models si la instància no els proporciona.</li>
           <li xml:lang="cs">Povoleno definovat seznam modelů, pokud je instance neposkytuje.</li>
@@ -183,6 +185,7 @@
           <li xml:lang="uk">Дозволити визначати список моделей, якщо екземпляр не надає його.</li>
           <li xml:lang="zh-CN">允许在实例未提供模型时定义模型列表。</li>
           <li>Add MCP server support</li>
+          <li xml:lang="ar">إضافة دعم خادوم MCP</li>
           <li xml:lang="ca">Afegeix la implementació de servidors MCP</li>
           <li xml:lang="ca-valencia">Afig la implementació de servidors MCP</li>
           <li xml:lang="cs">Přidána podpora serveru MCP.</li>
@@ -196,6 +199,7 @@
           <li xml:lang="uk">Додано підтримку сервера MCP</li>
           <li xml:lang="zh-CN">添加 MCP 服务器支持</li>
           <li>Add Speech to Text support</li>
+          <li xml:lang="ar">إضافة دعم تحويل الكلام إلى نص</li>
           <li xml:lang="ca">Afegeix la implementació de veu a text</li>
           <li xml:lang="ca-valencia">Afig la implementació de veu a text</li>
           <li xml:lang="cs">Přidána podpora převodu řeči na text</li>
@@ -949,7 +953,7 @@
           <li xml:lang="sk">Zobrazenie počtu nájdených reťazcov v stavovom riadku.</li>
           <li xml:lang="sl">Prikazuje število najdenih nizov v statusni vrstici.</li>
           <li xml:lang="sv">Visa antal hittade strängar på statusraden.</li>
-          <li xml:lang="tr">Bulunan dizi sayısını durum çubuğunda gösterme desteği</li>
+          <li xml:lang="tr">Bulunan dizge sayısını durum çubuğunda gösterme desteği</li>
           <li xml:lang="uk">Реалізовано показ кількості знайдених рядків на смужці стану.</li>
           <li xml:lang="zh-CN">显示找到的字符串数量到状态栏。</li>
           <li xml:lang="zh-TW">在狀態列顯示找到的字串數量。</li>
