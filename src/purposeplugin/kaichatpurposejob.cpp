@@ -66,7 +66,7 @@ void KAIChatPurposeJob::start()
         args << u"--ask-message"_s << messageParts.join(u'\n');
     }
 
-    auto *job = new KIO::CommandLauncherJob(u"kaichat"_s, args, this);
+    auto job = new KIO::CommandLauncherJob(u"kaichat"_s, args, this);
     job->setDesktopName(u"org.kde.kaichat"_s);
     connect(job, &KJob::result, this, [this](KJob *job) {
         if (job->error()) {
