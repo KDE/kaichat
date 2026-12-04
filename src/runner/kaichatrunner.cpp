@@ -22,6 +22,8 @@ const auto quickAskMode = u"quickask"_s;
 const auto newChatMode = u"newchat"_s;
 constexpr QStringView summarizePrefix = u"summarize";
 constexpr QStringView explainPrefix = u"explain";
+constexpr QStringView translatePrefix = u"translate";
+constexpr QStringView fixitPrefix = u"fixit";
 
 // Return the text following "prefix " (case insensitive), or an empty string when the query does not start with it
 [[nodiscard]] QString textAfterPrefix(const QString &question, QStringView prefix)
@@ -76,6 +78,19 @@ void KAIChatRunner::match(KRunner::RunnerContext &context)
         context.addMatch(createQuickAskMatch(i18nc("@info", "Explain: %1", text),
                                              i18nc("@info", "Explain the code in Quick Ask"),
                                              i18nc("@info Question sent to the AI model", "Explain what this code does:\n\n%1", text)));
+        return;
+    }
+    if (const QString text = textAfterPrefix(question, translatePrefix); !text.isEmpty()) {
+        const QString language = QLocale::languageToString(QLocale().language());
+        context.addMatch(createQuickAskMatch(i18nc("@info", "Translate this text into %2: %1", text, language),
+                                             i18nc("@info", "Translate this text in Quick Ask"),
+                                             i18nc("@info Question sent to the AI model", "Translate this text into %2:\n\n %1", text, language)));
+        return;
+    }
+    if (const QString text = textAfterPrefix(question, fixitPrefix); !text.isEmpty()) {
+        context.addMatch(createQuickAskMatch(i18nc("@info", "Fix: %1", text),
+                                             i18nc("@info", "Correct the spelling and grammar of this text"),
+                                             i18nc("@info Question sent to the AI model", "Correct the spelling and grammar of this text:\n\n%1", text)));
         return;
     }
 
