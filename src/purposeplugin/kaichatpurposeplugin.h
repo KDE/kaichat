@@ -3,6 +3,7 @@
  *
  * SPDX-License-Identifier: LGPL-2.0-or-later
  */
+#pragma once
 #include <Purpose/PluginBase>
 
 class Q_DECL_EXPORT KAIChatPurposePlugin : public Purpose::PluginBase
