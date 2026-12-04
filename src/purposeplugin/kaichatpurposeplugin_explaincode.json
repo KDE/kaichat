@@ -1,0 +1,23 @@
+{
+    "KPlugin": {
+        "Authors": [
+            {
+                "Name": "Laurent Montel"
+            }
+        ],
+        "Category": "Utilities",
+        "Description": "Explain code with KAIChat",
+        "Icon": "kaichat",
+        "License": "LGPL",
+        "Name": "KAIChat Explain Code"
+    },
+    "X-Purpose-ActionDisplay": "Explain Code with KAIChat",
+    "X-Purpose-Configuration": [],
+    "X-Purpose-Constraints": [
+        "mimeType:text/*"
+    ],
+    "X-Purpose-PluginTypes": [
+        "ShareUrl",
+        "Export"
+    ]
+}

@@ -8,6 +8,7 @@
 #include "kaichat_core_debug.h"
 #include <KLocalizedString>
 #include <QCommandLineParser>
+#include <QLocale>
 
 using namespace Qt::Literals::StringLiterals;
 KAIChatCommandLineParser::KAIChatCommandLineParser(QCommandLineParser *parser)
@@ -35,9 +36,10 @@ void KAIChatCommandLineParser::initializeCommandLine(QCommandLineParser *parser)
     parser->addOption(
         QCommandLineOption(QStringList() << optionParserFromEnum(OptionParser::AskMessage), i18nc("@info:shell", "Ask Message"), i18n("Message")));
 
-    QCommandLineOption promptOption(QStringList() << optionParserFromEnum(OptionParser::Prompt),
-                                    i18nc("@info:shell", "Ask a predefined question (summarize, explain-code). Ignored when a message is given"),
-                                    i18n("Prompt Name"));
+    QCommandLineOption promptOption(
+        QStringList() << optionParserFromEnum(OptionParser::Prompt),
+        i18nc("@info:shell", "Ask a predefined question (summarize, explain-code, translate, fix-text). Placed before the message when one is given"),
+        i18n("Prompt Name"));
     promptOption.setFlags(QCommandLineOption::HiddenFromHelp);
 
     parser->addOption(promptOption);
@@ -118,6 +120,12 @@ QString KAIChatCommandLineParser::promptMessage(const QString &promptName)
         return i18nc("@info Question sent to the AI model", "Summarize this document.");
     } else if (promptName == "explain-code"_L1) {
         return i18nc("@info Question sent to the AI model", "Explain what this code does.");
+    } else if (promptName == "translate"_L1) {
+        return i18nc("@info Question sent to the AI model, %1 is a language name",
+                     "Translate this text into %1.",
+                     QLocale::languageToString(QLocale().language()));
+    } else if (promptName == "fix-text"_L1) {
+        return i18nc("@info Question sent to the AI model", "Correct the spelling and grammar of this text.");
     }
     return {};
 }
@@ -128,11 +136,14 @@ TextAutoGenerateText::TextAutoGenerateManager::AskMessageInfo KAIChatCommandLine
     if (parser->isSet(optionParserFromEnum(OptionParser::AskMessage))) {
         message = parser->value(optionParserFromEnum(OptionParser::AskMessage));
     }
-    if (message.isEmpty() && parser->isSet(optionParserFromEnum(OptionParser::Prompt))) {
+    if (parser->isSet(optionParserFromEnum(OptionParser::Prompt))) {
         const QString promptName = parser->value(optionParserFromEnum(OptionParser::Prompt));
-        message = promptMessage(promptName);
-        if (message.isEmpty()) {
+        if (const QString prompt = promptMessage(promptName); prompt.isEmpty()) {
             qCWarning(KAICHAT_CORE_LOG) << "Unknown prompt name:" << promptName;
+        } else if (message.isEmpty()) {
+            message = prompt;
+        } else {
+            message = prompt + u"\n\n"_s + message;
         }
     }
     QStringList lstAttachments;

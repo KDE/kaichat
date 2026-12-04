@@ -46,6 +46,8 @@ void KAIChatCommandLineParserTest::shouldReturnPromptMessage()
 {
     QVERIFY(!KAIChatCommandLineParser::promptMessage(u"summarize"_s).isEmpty());
     QVERIFY(!KAIChatCommandLineParser::promptMessage(u"explain-code"_s).isEmpty());
+    QVERIFY(!KAIChatCommandLineParser::promptMessage(u"translate"_s).isEmpty());
+    QVERIFY(!KAIChatCommandLineParser::promptMessage(u"fix-text"_s).isEmpty());
     QVERIFY(KAIChatCommandLineParser::promptMessage(u"unknown"_s).isEmpty());
     QVERIFY(KAIChatCommandLineParser::promptMessage({}).isEmpty());
 }
@@ -60,7 +62,9 @@ void KAIChatCommandLineParserTest::shouldUsePromptInAskMessageInfo_data()
     QTest::newRow("attachment-only") << QStringList{u"--quick-ask"_s, u"--attach"_s, u"/tmp/a.txt"_s} << QString() << QStringList{u"/tmp/a.txt"_s};
     QTest::newRow("prompt") << QStringList{u"--quick-ask"_s, u"--attach"_s, u"/tmp/a.txt"_s, u"--prompt"_s, u"summarize"_s} << summarize
                             << QStringList{u"/tmp/a.txt"_s};
-    QTest::newRow("message-wins") << QStringList{u"--ask-message"_s, u"Hello"_s, u"--prompt"_s, u"summarize"_s} << u"Hello"_s << QStringList();
+    QTest::newRow("prompt-and-message") << QStringList{u"--ask-message"_s, u"Hello"_s, u"--prompt"_s, u"summarize"_s} << summarize + u"\n\nHello"_s
+                                        << QStringList();
+    QTest::newRow("message-and-unknown-prompt") << QStringList{u"--ask-message"_s, u"Hello"_s, u"--prompt"_s, u"foo"_s} << u"Hello"_s << QStringList();
     QTest::newRow("unknown-prompt") << QStringList{u"--attach"_s, u"/tmp/a.txt"_s, u"--prompt"_s, u"foo"_s} << QString() << QStringList{u"/tmp/a.txt"_s};
 }
 

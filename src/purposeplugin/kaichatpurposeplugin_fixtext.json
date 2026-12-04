@@ -1,0 +1,23 @@
+{
+    "KPlugin": {
+        "Authors": [
+            {
+                "Name": "Laurent Montel"
+            }
+        ],
+        "Category": "Utilities",
+        "Description": "Correct spelling and grammar with KAIChat",
+        "Icon": "kaichat",
+        "License": "LGPL",
+        "Name": "KAIChat Fix Text"
+    },
+    "X-Purpose-ActionDisplay": "Fix Text with KAIChat",
+    "X-Purpose-Configuration": [],
+    "X-Purpose-Constraints": [
+        "mimeType:text/*"
+    ],
+    "X-Purpose-PluginTypes": [
+        "ShareUrl",
+        "Export"
+    ]
+}

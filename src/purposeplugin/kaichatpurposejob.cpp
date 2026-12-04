@@ -30,8 +30,9 @@ constexpr qint64 maximumInlineTextSize = 64 * 1024;
 }
 }
 
-KAIChatPurposeJob::KAIChatPurposeJob(QObject *parent)
+KAIChatPurposeJob::KAIChatPurposeJob(const QString &prompt, QObject *parent)
     : Purpose::Job(parent)
+    , mPrompt(prompt)
 {
 }
 
@@ -40,6 +41,9 @@ KAIChatPurposeJob::~KAIChatPurposeJob() = default;
 void KAIChatPurposeJob::start()
 {
     QStringList args{u"--quick-ask"_s};
+    if (!mPrompt.isEmpty()) {
+        args << u"--prompt"_s << mPrompt;
+    }
     QStringList messageParts;
     if (const QString title = data().value("title"_L1).toString(); !title.isEmpty()) {
         messageParts.append(title);

@@ -1,0 +1,21 @@
+{
+    "KPlugin": {
+        "Authors": [
+            {
+                "Name": "Laurent Montel"
+            }
+        ],
+        "Category": "Utilities",
+        "Description": "Summarize with KAIChat",
+        "Icon": "kaichat",
+        "License": "LGPL",
+        "Name": "KAIChat Summarize"
+    },
+    "X-Purpose-ActionDisplay": "Summarize with KAIChat",
+    "X-Purpose-Configuration": [],
+    "X-Purpose-Constraints": [],
+    "X-Purpose-PluginTypes": [
+        "ShareUrl",
+        "Export"
+    ]
+}

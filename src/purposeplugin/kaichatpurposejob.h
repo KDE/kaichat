@@ -11,8 +11,12 @@ class KAIChatPurposeJob : public Purpose::Job
 {
     Q_OBJECT
 public:
-    explicit KAIChatPurposeJob(QObject *parent = nullptr);
+    // prompt is a predefined prompt name understood by "kaichat --prompt" (empty for none)
+    explicit KAIChatPurposeJob(const QString &prompt, QObject *parent = nullptr);
     ~KAIChatPurposeJob() override;
 
     void start() override;
+
+private:
+    const QString mPrompt;
 };

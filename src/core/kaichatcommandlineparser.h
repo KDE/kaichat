@@ -42,7 +42,7 @@ public:
 
     [[nodiscard]] static QString optionParserFromEnum(OptionParser e);
     [[nodiscard]] static TextAutoGenerateText::TextAutoGenerateManager::AskMessageInfo askMessageInfo(const QCommandLineParser *parser);
-    // Returns the translated question for a predefined prompt name ("summarize", "explain-code"), or an empty string
+    // Returns the translated question for a predefined prompt name ("summarize", "explain-code", "translate", "fix-text"), or an empty string
     [[nodiscard]] static QString promptMessage(const QString &promptName);
 
 private:
