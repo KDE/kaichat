@@ -3,6 +3,7 @@ Type=Service
 MimeType=text/plain;
 Actions=summarizeKAIChat;
 X-KDE-Submenu=KAIChat
+X-KDE-Submenu[ar]=كتشات
 X-KDE-Submenu[ca]=KAIChat
 X-KDE-Submenu[cs]=KAIChat
 X-KDE-Submenu[es]=KAIChat
@@ -22,6 +23,7 @@ Icon=kaichat
 
 [Desktop Action summarizeKAIChat]
 Name=Summarize Document
+Name[ar]=لخّص المستند
 Name[ca]=Resumeix un document
 Name[cs]=Shrnout dokument
 Name[es]=Resumir documento

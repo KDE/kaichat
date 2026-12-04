@@ -3,6 +3,7 @@ Type=Service
 MimeType=text/x-csrc;text/x-chdr;text/x-c++src;text/x-c++hdr;text/x-python;text/x-python3;text/x-java;text/x-go;text/rust;text/x-cmake;text/x-qml;text/javascript;application/javascript;application/x-shellscript;application/x-perl;application/x-php;text/x-ruby;
 Actions=explainCodeKAIChat;
 X-KDE-Submenu=KAIChat
+X-KDE-Submenu[ar]=كتشات
 X-KDE-Submenu[ca]=KAIChat
 X-KDE-Submenu[cs]=KAIChat
 X-KDE-Submenu[es]=KAIChat
@@ -22,6 +23,7 @@ Icon=kaichat
 
 [Desktop Action explainCodeKAIChat]
 Name=Explain Code
+Name[ar]=اشرح الشيفرة
 Name[ca]=Explica un codi
 Name[cs]=Vysvětlit kód
 Name[es]=Explicar código
