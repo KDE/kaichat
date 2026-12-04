@@ -8,10 +8,10 @@
         "Category": "Utilities",
         "Description": "Share via KAIChat",
         "Icon": "kaichat",
-        "License": "GPL",
-        "Name": "KAIChat",
-        "X-Purpose-ActionDisplay": "KAIChat"
+        "License": "LGPL",
+        "Name": "KAIChat"
     },
+    "X-Purpose-ActionDisplay": "Ask KAIChat…",
     "X-Purpose-Configuration": [],
     "X-Purpose-Constraints": [],
     "X-Purpose-PluginTypes": [

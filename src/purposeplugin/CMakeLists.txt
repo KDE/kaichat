@@ -11,7 +11,6 @@ target_sources(
 )
 target_link_libraries(
     kaichatpurposeplugin
-    Qt::DBus
     KF6::Purpose
     KF6::KIOGui
 )

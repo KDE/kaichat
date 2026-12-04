@@ -6,11 +6,11 @@
 #pragma once
 #include <Purpose/PluginBase>
 
-class Q_DECL_EXPORT KAIChatPurposePlugin : public Purpose::PluginBase
+class KAIChatPurposePlugin : public Purpose::PluginBase
 {
     Q_OBJECT
 public:
-    KAIChatPurposePlugin(QObject *p, const QVariantList &);
+    using Purpose::PluginBase::PluginBase;
 
     [[nodiscard]] Purpose::Job *createJob() const override;
 };

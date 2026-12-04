@@ -9,11 +9,6 @@
 
 K_PLUGIN_CLASS_WITH_JSON(KAIChatPurposePlugin, "kaichatpurposeplugin.json")
 
-KAIChatPurposePlugin::KAIChatPurposePlugin(QObject *p, const QVariantList &)
-    : Purpose::PluginBase(p)
-{
-}
-
 Purpose::Job *KAIChatPurposePlugin::createJob() const
 {
     return new KAIChatPurposeJob(nullptr);
