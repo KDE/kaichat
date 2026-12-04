@@ -5,10 +5,30 @@
  */
 #include "kaichatpurposejob.h"
 #include <KIO/CommandLauncherJob>
+#include <QFile>
 #include <QJsonArray>
+#include <QMimeDatabase>
 #include <QUrl>
 
 using namespace Qt::StringLiterals;
+
+namespace
+{
+// A command line argument is limited to 128 KiB on Linux (MAX_ARG_STRLEN)
+constexpr qint64 maximumInlineTextSize = 64 * 1024;
+
+[[nodiscard]] QString readTextFile(const QString &fileName)
+{
+    if (!QMimeDatabase().mimeTypeForFile(fileName).inherits(u"text/plain"_s)) {
+        return {};
+    }
+    QFile file(fileName);
+    if (file.size() > maximumInlineTextSize || !file.open(QIODevice::ReadOnly)) {
+        return {};
+    }
+    return QString::fromUtf8(file.readAll());
+}
+}
 
 KAIChatPurposeJob::KAIChatPurposeJob(QObject *parent)
     : Purpose::Job(parent)
@@ -28,13 +48,18 @@ void KAIChatPurposeJob::start()
     for (const auto &val : urls) {
         const QUrl url(val.toString());
         if (url.isLocalFile()) {
-            args << u"--attach"_s << url.toLocalFile();
+            const QString fileName = url.toLocalFile();
+            if (const QString text = readTextFile(fileName); !text.trimmed().isEmpty()) {
+                messageParts.append(text);
+            } else {
+                args << u"--attach"_s << fileName;
+            }
         } else if (!url.isEmpty()) {
             messageParts.append(url.toString());
         }
     }
     if (!messageParts.isEmpty()) {
-        args << u"--ask-message"_s << messageParts.join(u' ');
+        args << u"--ask-message"_s << messageParts.join(u'\n');
     }
 
     auto *job = new KIO::CommandLauncherJob(u"kaichat"_s, args, this);
