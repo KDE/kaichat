@@ -157,7 +157,17 @@
       <description>
         <ul>
           <li>Allow to define MCP server from installed packages on system</li>
+          <li xml:lang="ca">Permet definir un servidor MCP a partir de paquets instal·lats en el sistema</li>
+          <li xml:lang="es">Permitir definición de servidor MCP desde los paquetes instalados en el sistema</li>
+          <li xml:lang="ka">სისტემაში დაყენებული პაკეტებიდან MCP სერვერების გამოცხადების დაშვება</li>
+          <li xml:lang="nl">Maakt het mogelijk om een ​​MCP-server te definiëren vanuit geïnstalleerde pakketten op het systeem</li>
+          <li xml:lang="pt-BR">Permite definir um servidor MCP a partir de pacotes instalados no sistema</li>
+          <li xml:lang="ru">Добавлена возможность задать сервер MCP из пакетов, установленных в системе</li>
+          <li xml:lang="sl">Omogoči določanje strežnika MCP na podlagi paketov, nameščenih v sistemu</li>
+          <li xml:lang="tr">Sistemdeki kurulu paketlerden MCP sunucusu tanımlama desteği</li>
+          <li xml:lang="uk">Уможливлено визначення сервера MCP за встановленими у системі пакунками</li>
           <li>Add Dolphin menu actions.</li>
+          <li xml:lang="ar">إضافة إجراءات قائمة دولفين.</li>
           <li xml:lang="ca">Afegeix accions de menú del Dolphin.</li>
           <li xml:lang="cs">Přidány akce v nabídce Dolphin.</li>
           <li xml:lang="es">Añadir acciones al menú de Dolphin.</li>
@@ -990,7 +1000,7 @@
           <li xml:lang="sk">Zobrazenie počtu nájdených reťazcov v stavovom riadku.</li>
           <li xml:lang="sl">Prikazuje število najdenih nizov v statusni vrstici.</li>
           <li xml:lang="sv">Visa antal hittade strängar på statusraden.</li>
-          <li xml:lang="tr">Bulunan dizi sayısını durum çubuğunda gösterme desteği</li>
+          <li xml:lang="tr">Bulunan dizge sayısını durum çubuğunda gösterme desteği</li>
           <li xml:lang="uk">Реалізовано показ кількості знайдених рядків на смужці стану.</li>
           <li xml:lang="zh-CN">显示找到的字符串数量到状态栏。</li>
           <li xml:lang="zh-TW">在狀態列顯示找到的字串數量。</li>
