@@ -9,6 +9,9 @@ add_subdirectory(kcm)
 if(KAICHAT_KRUNNER_RUNNER AND KF6Runner_FOUND)
     add_subdirectory(runner)
 endif()
+if(TARGET KF6::Purpose)
+    add_subdirectory(purposeplugin)
+endif()
 
 if(APPLE)
     set_target_properties(
