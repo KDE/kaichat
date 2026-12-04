@@ -38,7 +38,7 @@
 
 <legalnotice>&FDLNotice;</legalnotice>
 
-<date>2026-11-07</date>
+<date>2026-12-04</date>
 <releaseinfo></releaseinfo>
 
 <abstract>
@@ -55,6 +55,7 @@
 <keyword>LLM</keyword>
 <keyword>MCP</keyword>
 <keyword>privacy</keyword>
+<keyword>KRunner</keyword>
 </keywordset>
 </bookinfo>
 
@@ -291,6 +292,121 @@ with <userinput><command>kaichat</command> <option>--quick-ask</option></userinp
 Questions asked this way are not added to your chats, unless you keep the discussion
 with the <guibutton>Save Discussion in Database</guibutton> button.</para>
 
+<para>Files can be attached and tools enabled in Quick Ask as in a normal chat. When it
+is opened with a file but without a question, for instance from the file manager (see
+<xref linkend="desktop-integration"/>), the file is attached and you can type your
+question before sending it.</para>
+
+</sect1>
+
+<sect1 id="desktop-integration">
+<title>Asking from other applications</title>
+
+<para>&i18n-kapplication; is not only reached from its own window. Depending on how it
+was built and installed, the following entry points open Quick Ask, or a new chat,
+with your question already filled in.</para>
+
+<sect2 id="krunner">
+<title>&krunner;</title>
+
+<para>In &krunner; or the &plasma; search, type <userinput>ai</userinput> or
+<userinput>ask</userinput> followed by your question, for instance
+<userinput>ask what is the capital of Peru</userinput>. Two results are offered:
+<guilabel>Ask KAIChat</guilabel> shows the answer in Quick Ask, while <guilabel>Ask in
+a new KAIChat chat</guilabel> opens the main window and creates a chat for the
+question, titled after its beginning.</para>
+
+<para>A few keywords placed right after <userinput>ai</userinput> or
+<userinput>ask</userinput> turn the rest of the query into a predefined request,
+answered in Quick Ask:</para>
+
+<variablelist>
+<varlistentry>
+<term><userinput>summarize</userinput> <replaceable>text</replaceable></term>
+<listitem><para>Summarize the text.</para></listitem>
+</varlistentry>
+<varlistentry>
+<term><userinput>explain</userinput> <replaceable>code</replaceable></term>
+<listitem><para>Explain what the code does.</para></listitem>
+</varlistentry>
+<varlistentry>
+<term><userinput>translate</userinput> <replaceable>text</replaceable></term>
+<listitem><para>Translate the text into the language of your
+desktop.</para></listitem>
+</varlistentry>
+<varlistentry>
+<term><userinput>fixit</userinput> <replaceable>text</replaceable></term>
+<listitem><para>Correct the spelling and grammar of the text.</para></listitem>
+</varlistentry>
+</variablelist>
+
+<para>The plugin can be disabled in the &krunner; settings, like any other search
+plugin.</para>
+
+</sect2>
+
+<sect2 id="file-manager">
+<title>File manager</title>
+
+<para>The context menu of &dolphin; and of the other &kde; file managers has a
+<guisubmenu>KAIChat</guisubmenu> submenu for a single selected file:</para>
+
+<variablelist>
+<varlistentry>
+<term><guimenuitem>Ask KAIChat…</guimenuitem></term>
+<listitem><para>For text files and images: open Quick Ask with the file attached, so
+that you can type your question about it.</para></listitem>
+</varlistentry>
+<varlistentry>
+<term><guimenuitem>Summarize Document</guimenuitem></term>
+<listitem><para>For text files: ask for a summary of the file.</para></listitem>
+</varlistentry>
+<varlistentry>
+<term><guimenuitem>Explain Code</guimenuitem></term>
+<listitem><para>For source files (C, C++, Python, Rust, &Java;, QML, shell scripts and
+others): ask what the code does.</para></listitem>
+</varlistentry>
+</variablelist>
+
+</sect2>
+
+<sect2 id="share-menu">
+<title>Share menu</title>
+
+<para>Applications offering a <guimenu>Share</guimenu> menu, such as &kate;,
+&spectacle; or &dolphin;, list &i18n-kapplication; among its actions:</para>
+
+<variablelist>
+<varlistentry>
+<term><guimenuitem>Ask KAIChat…</guimenuitem></term>
+<listitem><para>Open Quick Ask with what is being shared.</para></listitem>
+</varlistentry>
+<varlistentry>
+<term><guimenuitem>Summarize with KAIChat</guimenuitem></term>
+<listitem><para>Ask for a summary.</para></listitem>
+</varlistentry>
+<varlistentry>
+<term><guimenuitem>Explain Code with KAIChat</guimenuitem></term>
+<listitem><para>Ask what the code does. Only offered for text.</para></listitem>
+</varlistentry>
+<varlistentry>
+<term><guimenuitem>Translate with KAIChat</guimenuitem></term>
+<listitem><para>Translate into the language of your desktop. Only offered for
+text.</para></listitem>
+</varlistentry>
+<varlistentry>
+<term><guimenuitem>Fix Text with KAIChat</guimenuitem></term>
+<listitem><para>Correct the spelling and grammar. Only offered for
+text.</para></listitem>
+</varlistentry>
+</variablelist>
+
+<para>A small text file is put directly in the question; a larger one, or a file
+which is not text, is attached to it instead. A link which does not point to a local
+file is added to the question as it is.</para>
+
+</sect2>
+
 </sect1>
 
 <sect1 id="import-export">
@@ -377,6 +493,11 @@ and manage the models available on them.</para></listitem>
 <term><guilabel>MCP Servers</guilabel></term>
 <listitem><para>Model Context Protocol servers, which give the model access to
 external data and actions. See <xref linkend="mcp-servers"/>.</para></listitem>
+</varlistentry>
+<varlistentry>
+<term><guilabel>Prompts &amp; Agents</guilabel></term>
+<listitem><para>Your library of reusable prompts, skills and agents. See
+<xref linkend="prompts-agents"/>.</para></listitem>
 </varlistentry>
 <varlistentry>
 <term><guilabel>Spell Checking</guilabel></term>
@@ -568,6 +689,43 @@ conversation.</para>
 
 </sect1>
 
+<sect1 id="prompts-agents">
+<title>Prompts, skills and agents</title>
+
+<para>The <guilabel>Prompts &amp; Agents</guilabel> page of the configuration dialog
+keeps a library of texts you want to reuse with the model. It has three tabs,
+<guilabel>Prompts</guilabel>, <guilabel>Skills</guilabel> and
+<guilabel>Agents</guilabel>, each with a search field to filter the list. Use the
+context menu of a list to add an entry, to edit it (a double-click does the same) or
+to remove it.</para>
+
+<variablelist>
+<varlistentry>
+<term><guilabel>Prompts</guilabel></term>
+<listitem><para>A prompt is a ready-made question. Besides its
+<guilabel>Name</guilabel>, <guilabel>Icon</guilabel> and
+<guilabel>Description</guilabel>, it has a <guilabel>Category</guilabel> (for
+instance <guilabel>Code</guilabel> or <guilabel>Travel</guilabel>), the text of the
+<guilabel>Prompt</guilabel> itself, and a <guilabel>Command Completion</guilabel>,
+the short command used to call it.</para></listitem>
+</varlistentry>
+<varlistentry>
+<term><guilabel>Skills</guilabel></term>
+<listitem><para>A skill holds <guilabel>Instructions</guilabel> telling the model how
+to carry out a given kind of task.</para></listitem>
+</varlistentry>
+<varlistentry>
+<term><guilabel>Agents</guilabel></term>
+<listitem><para>An agent is identified by its <guilabel>Name</guilabel>,
+<guilabel>Icon</guilabel> and <guilabel>Description</guilabel>.</para></listitem>
+</varlistentry>
+</variablelist>
+
+<para>This page is only present when &i18n-kapplication; was built with a recent
+enough version of the KTextAddons library.</para>
+
+</sect1>
+
 <sect1 id="speech-to-text">
 <title>Speech to text</title>
 
@@ -676,7 +834,19 @@ in the database.</para></listitem>
 </varlistentry>
 <varlistentry>
 <term><option>--quick-ask</option></term>
-<listitem><para>Open the Quick Ask dialog.</para></listitem>
+<listitem><para>Open the Quick Ask dialog. Combined with <option>--ask-message</option>,
+<option>--attach</option> or <option>--tool</option>, the question is asked in Quick
+Ask instead of the main window; with only <option>--attach</option>, the files are
+attached and you type the question yourself.</para></listitem>
+</varlistentry>
+<varlistentry>
+<term><option>--prompt</option> <replaceable>name</replaceable></term>
+<listitem><para>Ask a predefined question: <literal>summarize</literal>,
+<literal>explain-code</literal>, <literal>translate</literal> (into the language of
+your desktop) or <literal>fix-text</literal> (correct spelling and grammar). When
+<option>--ask-message</option> is also given, the predefined question is placed
+before the message. This option is used by the file manager and share menu actions
+and is not listed by <option>--help</option>.</para></listitem>
 </varlistentry>
 <varlistentry>
 <term><option>--import</option> <replaceable>file</replaceable></term>
@@ -685,6 +855,11 @@ in the database.</para></listitem>
 <varlistentry>
 <term><option>--start-ollama</option></term>
 <listitem><para>Start the local <application>Ollama</application> program.</para></listitem>
+</varlistentry>
+<varlistentry>
+<term><option>--replace</option></term>
+<listitem><para>Replace the running instance of &i18n-kapplication; instead of passing
+the options to it. Only available on systems with &DBus;.</para></listitem>
 </varlistentry>
 <varlistentry>
 <term><option>--debug</option></term>
@@ -704,7 +879,9 @@ showing the content of the database.</para></listitem>
 <para>On systems with &DBus;, a running &i18n-kapplication; also exposes the
 <interfacename>org.kde.kaichat.Application</interfacename> interface, which offers
 the same operations as the options above: listing chats, creating one, switching to
-one, showing archived chats and asking a question.</para>
+one, showing archived chats and asking a question. It can also archive a chat, given
+its identifier, and import a chat from a <filename class="extension">.kaichat</filename>
+file.</para>
 
 </chapter>
 
