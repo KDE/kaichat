@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: kaichat\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-24 03:46+0000\n"
-"PO-Revision-Date: 2026-11-15 20:06+0300\n"
+"PO-Revision-Date: 2026-12-03 20:52+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -559,8 +559,8 @@ msgstr "JSON Olarak İçe Aktar…"
 #, kde-format
 msgid "%1 string found."
 msgid_plural "%1 strings found."
-msgstr[0] "%1 dizi bulundu."
-msgstr[1] "%1 dizi bulundu."
+msgstr[0] "%1 dizge bulundu."
+msgstr[1] "%1 dizge bulundu."
 
 #: widgets/kaichatmainwindow.cpp:149
 #, kde-format
