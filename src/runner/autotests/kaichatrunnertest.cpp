@@ -18,6 +18,8 @@ private Q_SLOTS:
     void initTestCase();
     void shouldMatch_data();
     void shouldMatch();
+    void shouldMatchPrompt_data();
+    void shouldMatchPrompt();
     void shouldNotMatch_data();
     void shouldNotMatch();
 };
@@ -37,6 +39,8 @@ void KAIChatRunnerTest::shouldMatch_data()
     QTest::newRow("ask") << u"ask what is KDE?"_s << u"what is KDE?"_s;
     QTest::newRow("uppercase") << u"AI hello"_s << u"hello"_s;
     QTest::newRow("several-spaces") << u"ai    hello world  "_s << u"hello world"_s;
+    QTest::newRow("summarize-alone") << u"ai summarize"_s << u"summarize"_s;
+    QTest::newRow("summarize-word") << u"ai summarizer foo"_s << u"summarizer foo"_s;
 }
 
 void KAIChatRunnerTest::shouldMatch()
@@ -48,6 +52,28 @@ void KAIChatRunnerTest::shouldMatch()
     for (const auto &m : matches) {
         QCOMPARE(m.data().toMap().value(u"question"_s).toString(), question);
     }
+}
+
+void KAIChatRunnerTest::shouldMatchPrompt_data()
+{
+    QTest::addColumn<QString>("query");
+    QTest::addColumn<QString>("text");
+    QTest::newRow("summarize") << u"ai summarize some long text"_s << u"some long text"_s;
+    QTest::newRow("summarize-uppercase") << u"ask Summarize  some text "_s << u"some text"_s;
+    QTest::newRow("explain") << u"ai explain int i = 0;"_s << u"int i = 0;"_s;
+}
+
+void KAIChatRunnerTest::shouldMatchPrompt()
+{
+    QFETCH(QString, query);
+    QFETCH(QString, text);
+    const QList<KRunner::QueryMatch> matches = launchQuery(query);
+    QCOMPARE(matches.count(), 1);
+    const QVariantMap data = matches.first().data().toMap();
+    QCOMPARE(data.value(u"mode"_s).toString(), u"quickask"_s);
+    const QString question = data.value(u"question"_s).toString();
+    QVERIFY(question.endsWith(text));
+    QVERIFY(question.size() > text.size());
 }
 
 void KAIChatRunnerTest::shouldNotMatch_data()

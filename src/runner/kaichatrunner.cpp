@@ -20,6 +20,17 @@ namespace
 constexpr qsizetype maxChatTitleLength = 40;
 const auto quickAskMode = u"quickask"_s;
 const auto newChatMode = u"newchat"_s;
+constexpr QStringView summarizePrefix = u"summarize";
+constexpr QStringView explainPrefix = u"explain";
+
+// Return the text following "prefix " (case insensitive), or an empty string when the query does not start with it
+[[nodiscard]] QString textAfterPrefix(const QString &question, QStringView prefix)
+{
+    if (question.size() <= prefix.size() || !question.startsWith(prefix, Qt::CaseInsensitive) || !question.at(prefix.size()).isSpace()) {
+        return {};
+    }
+    return question.mid(prefix.size()).trimmed();
+}
 }
 
 KAIChatRunner::KAIChatRunner(QObject *parent, const KPluginMetaData &metaData)
@@ -44,13 +55,32 @@ void KAIChatRunner::match(KRunner::RunnerContext &context)
         return;
     }
 
-    KRunner::QueryMatch quickAskMatch(this);
-    quickAskMatch.setCategoryRelevance(KRunner::QueryMatch::CategoryRelevance::High);
-    quickAskMatch.setRelevance(1.0);
-    quickAskMatch.setIconName(u"kaichat"_s);
-    quickAskMatch.setText(i18nc("@info", "Ask KAIChat: %1", question));
-    quickAskMatch.setSubtext(i18nc("@info", "Open the answer in Quick Ask"));
-    quickAskMatch.setData(QVariantMap{{u"mode"_s, quickAskMode}, {u"question"_s, question}});
+    const auto createQuickAskMatch = [this](const QString &text, const QString &subText, const QString &message) {
+        KRunner::QueryMatch quickAskMatch(this);
+        quickAskMatch.setCategoryRelevance(KRunner::QueryMatch::CategoryRelevance::High);
+        quickAskMatch.setRelevance(1.0);
+        quickAskMatch.setIconName(u"kaichat"_s);
+        quickAskMatch.setText(text);
+        quickAskMatch.setSubtext(subText);
+        quickAskMatch.setData(QVariantMap{{u"mode"_s, quickAskMode}, {u"question"_s, message}});
+        return quickAskMatch;
+    };
+
+    if (const QString text = textAfterPrefix(question, summarizePrefix); !text.isEmpty()) {
+        context.addMatch(createQuickAskMatch(i18nc("@info", "Summarize: %1", text),
+                                             i18nc("@info", "Summarize the text in Quick Ask"),
+                                             i18nc("@info Question sent to the AI model", "Summarize this text:\n\n%1", text)));
+        return;
+    }
+    if (const QString text = textAfterPrefix(question, explainPrefix); !text.isEmpty()) {
+        context.addMatch(createQuickAskMatch(i18nc("@info", "Explain: %1", text),
+                                             i18nc("@info", "Explain the code in Quick Ask"),
+                                             i18nc("@info Question sent to the AI model", "Explain what this code does:\n\n%1", text)));
+        return;
+    }
+
+    const KRunner::QueryMatch quickAskMatch =
+        createQuickAskMatch(i18nc("@info", "Ask KAIChat: %1", question), i18nc("@info", "Open the answer in Quick Ask"), question);
 
     KRunner::QueryMatch newChatMatch(this);
     newChatMatch.setCategoryRelevance(KRunner::QueryMatch::CategoryRelevance::High);
