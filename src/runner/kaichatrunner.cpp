@@ -63,9 +63,8 @@ void KAIChatRunner::match(KRunner::RunnerContext &context)
     context.addMatches({quickAskMatch, newChatMatch});
 }
 
-void KAIChatRunner::run(const KRunner::RunnerContext &context, const KRunner::QueryMatch &match)
+void KAIChatRunner::run([[maybe_unused]] const KRunner::RunnerContext &context, const KRunner::QueryMatch &match)
 {
-    Q_UNUSED(context)
     const QVariantMap data = match.data().toMap();
     const QString question = data.value(u"question"_s).toString();
     if (question.isEmpty()) {
