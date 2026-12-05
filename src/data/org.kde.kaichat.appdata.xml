@@ -159,6 +159,7 @@
           <li>Add Purpose plugin</li>
           <li>Add runner plugin</li>
           <li>Allow to define MCP server from installed packages on system</li>
+          <li xml:lang="ar">السماح بتعريف خادوم MCP من الحزم المثبتة على النظام</li>
           <li xml:lang="ca">Permet definir un servidor MCP a partir de paquets instal·lats en el sistema</li>
           <li xml:lang="es">Permitir definición de servidor MCP desde los paquetes instalados en el sistema</li>
           <li xml:lang="ka">სისტემაში დაყენებული პაკეტებიდან MCP სერვერების გამოცხადების დაშვება</li>
