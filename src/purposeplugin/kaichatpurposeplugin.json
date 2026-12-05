@@ -2,14 +2,30 @@
     "KPlugin": {
         "Authors": [
             {
-                "Name": "Laurent Montel"
+                "Name": "Laurent Montel",
+                "Name[ca]": "Laurent Montel",
+                "Name[es]": "Laurent Montel",
+                "Name[nl]": "Laurent Montel",
+                "Name[pt_BR]": "Laurent Montel",
+                "Name[ru]": "Laurent Montel",
+                "Name[sl]": "Laurent Montel",
+                "Name[tr]": "Laurent Montel",
+                "Name[uk]": "Laurent Montel"
             }
         ],
         "Category": "Utilities",
         "Description": "Share via KAIChat",
         "Icon": "kaichat",
         "License": "LGPL",
-        "Name": "KAIChat"
+        "Name": "KAIChat",
+        "Name[ca]": "KAIChat",
+        "Name[es]": "KAIChat",
+        "Name[nl]": "KAIChat",
+        "Name[pt_BR]": "KAIChat",
+        "Name[ru]": "KAIChat",
+        "Name[sl]": "KAIChat",
+        "Name[tr]": "KAIChat",
+        "Name[uk]": "KAIChat"
     },
     "X-Purpose-ActionDisplay": "Ask KAIChat…",
     "X-Purpose-Configuration": [],

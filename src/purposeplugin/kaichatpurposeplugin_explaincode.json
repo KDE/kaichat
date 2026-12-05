@@ -2,7 +2,15 @@
     "KPlugin": {
         "Authors": [
             {
-                "Name": "Laurent Montel"
+                "Name": "Laurent Montel",
+                "Name[ca]": "Laurent Montel",
+                "Name[es]": "Laurent Montel",
+                "Name[nl]": "Laurent Montel",
+                "Name[pt_BR]": "Laurent Montel",
+                "Name[ru]": "Laurent Montel",
+                "Name[sl]": "Laurent Montel",
+                "Name[tr]": "Laurent Montel",
+                "Name[uk]": "Laurent Montel"
             }
         ],
         "Category": "Utilities",

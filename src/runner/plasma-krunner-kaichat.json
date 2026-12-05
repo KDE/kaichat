@@ -3,14 +3,38 @@
         "Authors": [
             {
                 "Email": "montel@kde.org",
-                "Name": "Laurent Montel"
+                "Name": "Laurent Montel",
+                "Name[ca]": "Laurent Montel",
+                "Name[es]": "Laurent Montel",
+                "Name[nl]": "Laurent Montel",
+                "Name[pt_BR]": "Laurent Montel",
+                "Name[ru]": "Laurent Montel",
+                "Name[sl]": "Laurent Montel",
+                "Name[tr]": "Laurent Montel",
+                "Name[uk]": "Laurent Montel"
             }
         ],
         "Description": "Ask a question to KAIChat",
+        "Description[ca]": "Pregunta una qüestió al KAIChat",
+        "Description[es]": "Hacer una pregunta a KAIChat",
+        "Description[nl]": "Stel een vraag aan KAIChat",
+        "Description[pt_BR]": "Faça uma pergunta ao KAIChat",
+        "Description[ru]": "Задать вопрос KAIChat",
+        "Description[sl]": "Zastavite vprašanje KAIChatu",
+        "Description[tr]": "KAIChat’e bir soru sor",
+        "Description[uk]": "Поставте питання KAIChat",
         "EnabledByDefault": true,
         "Icon": "kaichat",
         "License": "LGPL",
         "Name": "KAIChat",
+        "Name[ca]": "KAIChat",
+        "Name[es]": "KAIChat",
+        "Name[nl]": "KAIChat",
+        "Name[pt_BR]": "KAIChat",
+        "Name[ru]": "KAIChat",
+        "Name[sl]": "KAIChat",
+        "Name[tr]": "KAIChat",
+        "Name[uk]": "KAIChat",
         "Version": "1.0"
     },
     "X-Plasma-Runner-Syntax-Descriptions": [
