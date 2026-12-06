@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: kaichat\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-24 03:46+0000\n"
-"PO-Revision-Date: 2026-11-24 10:15+0100\n"
+"PO-Revision-Date: 2026-12-05 12:55+0100\n"
 "Last-Translator: Josep M. Ferrer <txemaq@gmail.com>\n"
 "Language-Team: Catalan <kde-i18n-ca@kde.org>\n"
 "Language: ca\n"
@@ -92,7 +92,7 @@ msgstr "Xat efímer nou"
 #, kde-format
 msgctxt "@info:shell"
 msgid "Open Quick Ask"
-msgstr "Obre una pregunta ràpida"
+msgstr "Obre una Pregunta ràpida"
 
 #: core/kaichatcommandlineparser.cpp:30
 #, kde-format
@@ -591,7 +591,7 @@ msgstr "Cerca a la base de dades…"
 #, kde-format
 msgctxt "@action"
 msgid "Open Quick Ask…"
-msgstr "Obre una pregunta ràpida…"
+msgstr "Obre una Pregunta ràpida…"
 
 #: widgets/kaichatmainwindow.cpp:334
 #, kde-format

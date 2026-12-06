@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: kaichat\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-24 03:46+0000\n"
-"PO-Revision-Date: 2026-12-03 20:52+0300\n"
+"PO-Revision-Date: 2026-12-05 20:34+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -303,16 +303,14 @@ msgid "Current date time is %1"
 msgstr "Geçerli tarih ve zaman %1"
 
 #: widgets/configure/kaichatconfigureaccessibilitytabwidget.cpp:24
-#, fuzzy, kde-format
-#| msgctxt "@option:check"
-#| msgid "Enable Text To Speech"
+#, kde-format
 msgid "Text to Speech"
-msgstr "Konuşmayı etkinleştir"
+msgstr "Konuşma"
 
 #: widgets/configure/kaichatconfigureaccessibilitytabwidget.cpp:27
 #, kde-format
 msgid "Speech to Text"
-msgstr ""
+msgstr "Dikte"
 
 #: widgets/configure/kaichatconfigureaccessibilitywidget.cpp:23
 #, kde-format
@@ -353,20 +351,18 @@ msgstr "Asla"
 msgctxt "Expire messages after %1"
 msgid "%v day"
 msgid_plural "%v days"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%v gün"
+msgstr[1] "%v gün"
 
 #: widgets/configure/kaichatconfigureretentionwidget.cpp:26
-#, fuzzy, kde-format
-#| msgid "Exclude Favorite Chats"
+#, kde-format
 msgid "Exclude Favorite Chats:"
-msgstr "Sık Kullanılan Sohbetleri Dışla"
+msgstr "Sık kullanılan sohbetleri dışla:"
 
 #: widgets/configure/kaichatconfigureretentionwidget.cpp:27
-#, fuzzy, kde-format
-#| msgid "Retention Days"
+#, kde-format
 msgid "Retention Days:"
-msgstr "Tutma Süresi"
+msgstr "Tutma süresi:"
 
 #: widgets/configure/kaichatconfiguresettingsdialog.cpp:52
 #, kde-format
@@ -435,12 +431,10 @@ msgid "Privacy"
 msgstr "Gizlilik"
 
 #: widgets/configure/kaichatconfigurespeechtotextwidget.cpp:21
-#, fuzzy, kde-format
-#| msgctxt "@option:check"
-#| msgid "Enable Text To Speech"
+#, kde-format
 msgctxt "@option:check"
 msgid "Enable Speech To Text"
-msgstr "Konuşmayı etkinleştir"
+msgstr "Dikteyi etkinleştir"
 
 #: widgets/databasedialog/exploredatabasebasestoragewidget.cpp:53
 #, kde-format
@@ -494,19 +488,19 @@ msgstr "Bekleyen Girilmiş Bilgi"
 #: widgets/kaichatchangefontsizemenu.cpp:19
 #, kde-format
 msgid "Font Size"
-msgstr "Yazıtipi Puntosu"
+msgstr "Yazı Tipi Puntosu"
 
 #: widgets/kaichatchangefontsizemenu.cpp:21
 #, kde-format
 msgctxt "@action"
 msgid "Increase Font"
-msgstr "Yazıtipi Puntosunu Artır"
+msgstr "Yazı Tipi Puntosunu Artır"
 
 #: widgets/kaichatchangefontsizemenu.cpp:27
 #, kde-format
 msgctxt "@action"
 msgid "Decrease Font"
-msgstr "Yazıtipi Puntosunu Azalt"
+msgstr "Yazı Tipi Puntosunu Azalt"
 
 #: widgets/kaichatexportmenu.cpp:18
 #, kde-format
@@ -681,9 +675,158 @@ msgid "Account information"
 msgstr "Hesap Bilgisi"
 
 #: widgets/userfeedback/accountinfosource.cpp:29
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Returns the number of AI instances."
 msgid "Return the number of account."
-msgstr "Hesap sayısını döndürün."
+msgstr "Yapay zekâ örneklerinin sayısını döndürür."
+
+#~| msgctxt "@info:shell"
+#~| msgid ""
+#~| "Ask a predefined question (summarize, explain-code). Ignored when a "
+#~| "message is given"
+#~ msgctxt "@info:shell"
+#~ msgid ""
+#~ "Ask a predefined question (summarize, explain-code, translate, fix-text). "
+#~ "Placed before the message when one is given"
+#~ msgstr ""
+#~ "Önceden tanımlı bir soru sor (özetle, kodu açıkla, metni çevir, metni "
+#~ "düzelt). Bir ileti verildiğinde yok sayılır."
+
+#~ msgid "Prompt Name"
+#~ msgstr "İstem Adı"
+
+#~ msgctxt "@info:shell"
+#~ msgid "Replace an existing instance."
+#~ msgstr "Var olan bir örneği başkasıyla değiştir."
+
+#~ msgctxt "@info Question sent to the AI model"
+#~ msgid "Summarize this document."
+#~ msgstr "Bu belgeyi özetle."
+
+#~ msgctxt "@info Question sent to the AI model"
+#~ msgid "Explain what this code does."
+#~ msgstr "Bu kodun ne yaptığını açıkla."
+
+#~ msgctxt "@info Question sent to the AI model, %1 is a language name"
+#~ msgid "Translate this text into %1."
+#~ msgstr "Bu metni %1 diline çevir."
+
+#~ msgctxt "@info Question sent to the AI model"
+#~ msgid "Correct the spelling and grammar of this text."
+#~ msgstr "Bu metnin yazımını/imlâsını ve dil bilgisini/gramerini düzelt."
+
+#~ msgid "Failed to open file for writing: %1"
+#~ msgstr "Dosya, yazma için açılamadı: %1"
+
+#~ msgctxt "@info"
+#~ msgid "Summarize: %1"
+#~ msgstr "Özetle: %1"
+
+#~| msgctxt "@info"
+#~| msgid "Open the answer in Quick Ask"
+#~ msgctxt "@info"
+#~ msgid "Summarize the text in Quick Ask"
+#~ msgstr "Tez Sor’daki metni özetle"
+
+#~| msgctxt "@info Question sent to the AI model"
+#~| msgid "Summarize this document."
+#~ msgctxt "@info Question sent to the AI model"
+#~ msgid ""
+#~ "Summarize this text:\n"
+#~ "\n"
+#~ "%1"
+#~ msgstr ""
+#~ "Bu metni özetle:\n"
+#~ "\n"
+#~ "%1"
+
+#~ msgctxt "@info"
+#~ msgid "Explain: %1"
+#~ msgstr "Açıkla: %1"
+
+#~| msgctxt "@info"
+#~| msgid "Open the answer in Quick Ask"
+#~ msgctxt "@info"
+#~ msgid "Explain the code in Quick Ask"
+#~ msgstr "Tez Sor’daki kodu açıkla"
+
+#~| msgctxt "@info Question sent to the AI model"
+#~| msgid "Explain what this code does."
+#~ msgctxt "@info Question sent to the AI model"
+#~ msgid ""
+#~ "Explain what this code does:\n"
+#~ "\n"
+#~ "%1"
+#~ msgstr ""
+#~ "Bu kodun ne yaptığını açıkla:\n"
+#~ "\n"
+#~ "%1"
+
+#~ msgctxt "@info"
+#~ msgid "Translate this text into %2: %1"
+#~ msgstr "Bu metni, %2 diline çevir: %1"
+
+#~| msgctxt "@info"
+#~| msgid "Open the answer in Quick Ask"
+#~ msgctxt "@info"
+#~ msgid "Translate this text in Quick Ask"
+#~ msgstr "Tez Sor’daki metni çevir"
+
+#~ msgctxt "@info Question sent to the AI model"
+#~ msgid ""
+#~ "Translate this text into %2:\n"
+#~ "\n"
+#~ " %1"
+#~ msgstr ""
+#~ "Bu metni, %2 diline çevir:\n"
+#~ "\n"
+#~ "%1"
+
+#~ msgctxt "@info"
+#~ msgid "Fix: %1"
+#~ msgstr "Düzelt: %1"
+
+#~ msgctxt "@info"
+#~ msgid "Correct the spelling and grammar of this text"
+#~ msgstr "Bu metnin yazımını/imlâsını ve dil bilgisini/gramerini düzelt"
+
+#~ msgctxt "@info Question sent to the AI model"
+#~ msgid ""
+#~ "Correct the spelling and grammar of this text:\n"
+#~ "\n"
+#~ "%1"
+#~ msgstr ""
+#~ "Bu metnin yazımını/imlâsını ve dil bilgisini/gramerini düzelt:\n"
+#~ "\n"
+#~ "%1"
+
+#~ msgctxt "@info"
+#~ msgid "Ask KAIChat: %1"
+#~ msgstr "KAIChat’e sor: %1"
+
+#~ msgctxt "@info"
+#~ msgid "Open the answer in Quick Ask"
+#~ msgstr "Yanıtı Tez Sor’da aç"
+
+#~ msgctxt "@info"
+#~ msgid "Ask in a new KAIChat chat: %1"
+#~ msgstr "Yeni bir KAIChat sohbetinde sorun: %1"
+
+#~ msgctxt "@info"
+#~ msgid "Open KAIChat main window"
+#~ msgstr "KAIChat ana penceresini aç"
+
+#~ msgctxt "@title Prompts and agents page name"
+#~ msgid "Prompts & Agents"
+#~ msgstr "İstemler ve Aracılar"
+
+#~ msgctxt "@title:window"
+#~ msgid "Export Failed"
+#~ msgstr "Dışa Aktarılamadı"
+
+#~ msgctxt "@title:window"
+#~ msgid "Import Failed"
+#~ msgstr "İçe Aktarılamadı"
 
 #~ msgid "Days"
 #~ msgstr "Gün"
