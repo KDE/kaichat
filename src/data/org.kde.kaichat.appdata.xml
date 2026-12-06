@@ -168,6 +168,7 @@
           <li xml:lang="pt-BR">Permite definir um servidor MCP a partir de registry.modelcontextprotocol.io</li>
           <li xml:lang="ru">Добавлена возможность задать сервер MCP из реестра registry.modelcontextprotocol.io</li>
           <li xml:lang="sl">Omogoči določanje strežnika MCP iz registry.modelcontextprotocol.io</li>
+          <li xml:lang="tr">registry.modelcontextprotocol.io ile MCP sunucusu tanımlama desteği</li>
           <li xml:lang="uk">Уможливлено визначення сервера MCP з registry.modelcontextprotocol.io</li>
           <li xml:lang="zh-CN">允许从 registry.modelcontextprotocol.io 定义 MCP 服务器</li>
           <li>Allow to define list of model when instance doesn't provide them.</li>
@@ -182,6 +183,7 @@
           <li xml:lang="pt-BR">Permite definir uma lista de modelos quando a instância não os fornece.</li>
           <li xml:lang="ru">Добавлена возможность задать список моделей, если сервер их не предоставляет.</li>
           <li xml:lang="sl">Omogoči določitev seznama modelov, kadar jih pojavek ne zagotavlja.</li>
+          <li xml:lang="tr">Örnek bir model listesi sağlamıyorsa model listesini tanımlamaya izin ver</li>
           <li xml:lang="uk">Дозволити визначати список моделей, якщо екземпляр не надає його.</li>
           <li xml:lang="zh-CN">允许在实例未提供模型时定义模型列表。</li>
           <li>Add MCP server support</li>
@@ -196,6 +198,7 @@
           <li xml:lang="pt-BR">Adiciona suporte ao servidor MCP</li>
           <li xml:lang="ru">Добавлена поддержка серверов MCP</li>
           <li xml:lang="sl">Doda podporo za strežnik MCP</li>
+          <li xml:lang="tr">MCP sunucusu desteği ekle</li>
           <li xml:lang="uk">Додано підтримку сервера MCP</li>
           <li xml:lang="zh-CN">添加 MCP 服务器支持</li>
           <li>Add Speech to Text support</li>
@@ -210,6 +213,7 @@
           <li xml:lang="pt-BR">Adicionado suporte a fala para texto</li>
           <li xml:lang="ru">Добавлена поддержка распознавания речи</li>
           <li xml:lang="sl">Doda podporo za pretvorbo govora v besedilo</li>
+          <li xml:lang="tr">Dikte desteği ekle</li>
           <li xml:lang="uk">Додано підтримку перетворення звуку на текст</li>
           <li xml:lang="zh-CN">添加语音转文本支持</li>
         </ul>
@@ -1443,7 +1447,7 @@
           <li xml:lang="sk">Umožnenie zmeny veľkosti písma.</li>
           <li xml:lang="sl">Dovoljuje spreminjanje velikosti pisave.</li>
           <li xml:lang="sv">Tillåt att ändra teckenstorlek.</li>
-          <li xml:lang="tr">Yazıtipi puntosunu değiştirme desteği</li>
+          <li xml:lang="tr">Yazı tipi puntosunu değiştirme desteği</li>
           <li xml:lang="uk">Уможливлено зміну розміру шрифту.</li>
           <li xml:lang="zh-CN">允许更改字体大小。</li>
           <li xml:lang="zh-TW">允許改變字型大小。</li>
