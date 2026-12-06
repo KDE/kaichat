@@ -157,10 +157,29 @@
       <description>
         <ul>
           <li>Add Purpose plugin</li>
+          <li xml:lang="ca">Afegeix el connector Purpose</li>
+          <li xml:lang="cs">Přidán modul Purpose</li>
+          <li xml:lang="ka">დაემატა დანიშნულების დამატება</li>
+          <li xml:lang="nl">Doel-plug-in toevoegen</li>
+          <li xml:lang="pt-BR">Adicionado o plugin de finalidade</li>
+          <li xml:lang="ru">Добавление модуля Purpose</li>
+          <li xml:lang="sl">Dodaj vtičnik Purpose</li>
+          <li xml:lang="tr">Purpose eklentisi ekle</li>
+          <li xml:lang="uk">Додано додаток Purpose</li>
           <li>Add runner plugin</li>
+          <li xml:lang="ca">Afegeix el connector «runner»</li>
+          <li xml:lang="cs">Přidán modul runner</li>
+          <li xml:lang="ka">დაემატა გამშვები დამატება</li>
+          <li xml:lang="nl">Runner-plug-in toevoegen</li>
+          <li xml:lang="pt-BR">Adicionado plugin de execução</li>
+          <li xml:lang="ru">Добавление модуля KRunner</li>
+          <li xml:lang="sl">Dodaj vtičnik za izvajalnik</li>
+          <li xml:lang="tr">Runner eklentisi ekle</li>
+          <li xml:lang="uk">Додано додаток запуску</li>
           <li>Allow to define MCP server from installed packages on system</li>
           <li xml:lang="ar">السماح بتعريف خادوم MCP من الحزم المثبتة على النظام</li>
           <li xml:lang="ca">Permet definir un servidor MCP a partir de paquets instal·lats en el sistema</li>
+          <li xml:lang="cs">Umožněno definovat server MCP z balíčků nainstalovaných v systému</li>
           <li xml:lang="es">Permitir definición de servidor MCP desde los paquetes instalados en el sistema</li>
           <li xml:lang="ka">სისტემაში დაყენებული პაკეტებიდან MCP სერვერების გამოცხადების დაშვება</li>
           <li xml:lang="nl">Maakt het mogelijk om een ​​MCP-server te definiëren vanuit geïnstalleerde pakketten op het systeem</li>
