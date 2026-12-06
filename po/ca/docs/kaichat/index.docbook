@@ -49,7 +49,7 @@
 >&FDLNotice;</legalnotice>
 
 <date
->7 de novembre de 2026</date>
+>4 de desembre de 2026</date>
 <releaseinfo
 ></releaseinfo>
 
@@ -73,6 +73,8 @@
 >MCP</keyword>
 <keyword
 >privadesa</keyword>
+<keyword
+>KRunner</keyword>
 </keywordset>
 </bookinfo>
 
@@ -405,7 +407,7 @@
 ><guimenu
 >Eines</guimenu
 ><guimenuitem
->Obre una pregunta ràpida…</guimenuitem
+>Obre una Pregunta ràpida…</guimenuitem
 ></menuchoice
 >, amb la drecera global <keycombo action="simul"
 >&Meta;<keycap
@@ -420,6 +422,209 @@
 >. Les preguntes formulades d'aquesta manera no s'afegeixen als xats, tret que mantingueu el debat amb el botó <guibutton
 >Desa el debat a la base de dades</guibutton
 >.</para>
+
+<para
+>Es poden adjuntar fitxers i habilitar eines a Pregunta ràpida com en un xat normal. Quan s'obre amb un fitxer però sense cap pregunta, per exemple des del gestor de fitxers (vegeu <xref linkend="desktop-integration"/>), el fitxer s'adjunta i podeu escriure la pregunta abans d'enviar-la.</para>
+
+</sect1>
+
+<sect1 id="desktop-integration">
+<title
+>Demanant des d'altres aplicacions</title>
+
+<para
+>Al &i18n-kapplication; no només s'hi arriba des de la seva pròpia finestra. Depenent de com s'ha construït i instal·lat, els punts d'entrada següents obren la Pregunta ràpida, o un xat nou, amb la pregunta ja plena.</para>
+
+<sect2 id="krunner">
+<title
+>&krunner;</title>
+
+<para
+>En el &krunner; o en la cerca del &plasma;, escriviu <userinput
+>ai</userinput
+> o <userinput
+>ask</userinput
+> seguit de la pregunta, per exemple, <userinput
+>ask quina és la capital del Perú</userinput
+>. S'ofereixen dos resultats: <guilabel
+>Pregunta al KAIChat</guilabel
+> mostra la resposta a la Pregunta ràpida, mentre que <guilabel
+>Pregunta en un xat nou del KAIChat</guilabel
+> obre la finestra principal i crea un xat amb la pregunta, titulat després del seu començament.</para>
+
+<para
+>Algunes paraules clau col·locades just després de <userinput
+>ai</userinput
+> o <userinput
+>ask</userinput
+> converteixen la resta de la consulta en una sol·licitud predefinida, contestada en una Pregunta ràpida:</para>
+
+<variablelist>
+<varlistentry>
+<term
+><userinput
+>resumeix</userinput
+> <replaceable
+>text</replaceable
+></term>
+<listitem
+><para
+>Resumeix el text.</para
+></listitem>
+</varlistentry>
+<varlistentry>
+<term
+><userinput
+>explica</userinput
+> <replaceable
+>code</replaceable
+></term>
+<listitem
+><para
+>Explica que fa el codi.</para
+></listitem>
+</varlistentry>
+<varlistentry>
+<term
+><userinput
+>tradueix</userinput
+> <replaceable
+>text</replaceable
+></term>
+<listitem
+><para
+>Tradueix el text a l'idioma de l'escriptori.</para
+></listitem>
+</varlistentry>
+<varlistentry>
+<term
+><userinput
+>corregeix</userinput
+> <replaceable
+>text</replaceable
+></term>
+<listitem
+><para
+>Corregeix l'ortografia i la gramàtica del text.</para
+></listitem>
+</varlistentry>
+</variablelist>
+
+<para
+>El connector es pot desactivar a la configuració del &krunner;, com qualsevol altre connector de cerca.</para>
+
+</sect2>
+
+<sect2 id="file-manager">
+<title
+>Gestor de fitxers</title>
+
+<para
+>El menú contextual del &dolphin; i dels altres gestors de fitxers de &kde; té un submenú <guisubmenu
+>KAIChat</guisubmenu
+> per a un fitxer individual seleccionat:</para>
+
+<variablelist>
+<varlistentry>
+<term
+><guimenuitem
+>Pregunta al KAIChat…</guimenuitem
+></term>
+<listitem
+><para
+>Per a fitxers de text i imatges: obre una Pregunta ràpida amb el fitxer adjuntat, de manera que pugueu escriure la vostra pregunta sobre ell.</para
+></listitem>
+</varlistentry>
+<varlistentry>
+<term
+><guimenuitem
+>Resumeix un document</guimenuitem
+></term>
+<listitem
+><para
+>Per als fitxers de text: demana un resum del fitxer.</para
+></listitem>
+</varlistentry>
+<varlistentry>
+<term
+><guimenuitem
+>Explica un codi</guimenuitem
+></term>
+<listitem
+><para
+>Per als fitxers de codi font (C, C++, Python, Rust, &Java;, QML, scripts d'intèrpret d'ordres i altres): demana què fa el codi.</para
+></listitem>
+</varlistentry>
+</variablelist>
+
+</sect2>
+
+<sect2 id="share-menu">
+<title
+>Menú de compartició</title>
+
+<para
+>Les aplicacions que ofereixen un menú <guimenu
+>Comparteix</guimenu
+>, com ara el &kate;, l'&spectacle; o el &dolphin;, llisten el &i18n-kapplication; entre les seves accions:</para>
+
+<variablelist>
+<varlistentry>
+<term
+><guimenuitem
+>Pregunta al KAIChat…</guimenuitem
+></term>
+<listitem
+><para
+>Obre la Pregunta ràpida amb el que es comparteix.</para
+></listitem>
+</varlistentry>
+<varlistentry>
+<term
+><guimenuitem
+>Resumeix amb el KAIChat</guimenuitem
+></term>
+<listitem
+><para
+>Demana un resum.</para
+></listitem>
+</varlistentry>
+<varlistentry>
+<term
+><guimenuitem
+>Explica codi amb el KAIChat</guimenuitem
+></term>
+<listitem
+><para
+>Pregunta què fa el codi. Només s'ofereix per a text.</para
+></listitem>
+</varlistentry>
+<varlistentry>
+<term
+><guimenuitem
+>Tradueix amb el KAIChat</guimenuitem
+></term>
+<listitem
+><para
+>Tradueix a l'idioma de l'escriptori. Només s'ofereix per a text.</para
+></listitem>
+</varlistentry>
+<varlistentry>
+<term
+><guimenuitem
+>Corregeix text amb el KAIChat</guimenuitem
+></term>
+<listitem
+><para
+>Corregeix l'ortografia i la gramàtica. Només s'ofereix per a text.</para
+></listitem>
+</varlistentry>
+</variablelist>
+
+<para
+>Un fitxer de text petit es posa directament a la pregunta; un més gran, o un fitxer que no és text, s'adjunta. Un enllaç que no apunta a un fitxer local s'afegeix a la pregunta tal com és.</para>
+
+</sect2>
 
 </sect1>
 
@@ -591,6 +796,16 @@
 <listitem
 ><para
 >Els servidors de Model Context Protocol, que donen al model accés a dades i accions externes. Vegeu <xref linkend="mcp-servers"/>.</para
+></listitem>
+</varlistentry>
+<varlistentry>
+<term
+><guilabel
+>Indicacions i agents</guilabel
+></term>
+<listitem
+><para
+>La vostra biblioteca d'indicacions, habilitats i agents reutilitzables. Vegeu <xref linkend="prompts-agents"/>.</para
 ></listitem>
 </varlistentry>
 <varlistentry>
@@ -892,6 +1107,83 @@
 
 </sect1>
 
+<sect1 id="prompts-agents">
+<title
+>Indicacions, habilitats i agents</title>
+
+<para
+>La pàgina <guilabel
+>Indicacions i agents</guilabel
+> del diàleg de configuració manté una biblioteca de textos que voldríeu reutilitzar amb el model. Té tres pestanyes, <guilabel
+>Indicacions</guilabel
+>, <guilabel
+>Habilitats</guilabel
+> i <guilabel
+>Agents</guilabel
+>, cadascuna amb un camp de cerca per filtrar la llista. Utilitzeu el menú contextual d'una llista per afegir una entrada, per editar-la (un doble clic fa el mateix) o per eliminar-la.</para>
+
+<variablelist>
+<varlistentry>
+<term
+><guilabel
+>Indicacions</guilabel
+></term>
+<listitem
+><para
+>Una indicació és una pregunta preparada. A més del seu <guilabel
+>Nom</guilabel
+>, <guilabel
+>Icona</guilabel
+> i <guilabel
+>Descripció</guilabel
+>, té una <guilabel
+>Categoria</guilabel
+> (per exemple, <guilabel
+>Codi</guilabel
+> o <guilabel
+>Viatges</guilabel
+>), el text de la <guilabel
+>Indicació</guilabel
+> en si, i una <guilabel
+>Compleció d'ordres</guilabel
+>, l'ordre curta utilitzada per cridar-lo.</para
+></listitem>
+</varlistentry>
+<varlistentry>
+<term
+><guilabel
+>Habilitats</guilabel
+></term>
+<listitem
+><para
+>Una habilitat conté <guilabel
+>Instruccions</guilabel
+> que diuen al model com dur a terme un tipus determinat de tasca.</para
+></listitem>
+</varlistentry>
+<varlistentry>
+<term
+><guilabel
+>Agents</guilabel
+></term>
+<listitem
+><para
+>Un agent s'identifica pel seu <guilabel
+>Nom</guilabel
+>, <guilabel
+>Icona</guilabel
+> i <guilabel
+>Descripció</guilabel
+>.</para
+></listitem>
+</varlistentry>
+</variablelist>
+
+<para
+>Aquesta pàgina només està present quan es va construir el &i18n-kapplication; amb una versió prou recent de la biblioteca KTextAddons.</para>
+
+</sect1>
+
 <sect1 id="speech-to-text">
 <title
 >Veu a text</title>
@@ -1118,7 +1410,39 @@
 ></term>
 <listitem
 ><para
->Obre el diàleg de pregunta ràpida.</para
+>Obre el diàleg Pregunta ràpida. Combinat amb <option
+>--ask-message</option
+>, <option
+>--attach</option
+> o <option
+>--tool</option
+>, la pregunta es fa a Pregunta ràpida en lloc de la finestra principal; amb només <option
+>--attach</option
+>, s'adjunten els fitxers i escriviu la pregunta.</para
+></listitem>
+</varlistentry>
+<varlistentry>
+<term
+><option
+>--prompt</option
+> <replaceable
+>nom</replaceable
+></term>
+<listitem
+><para
+>Feu una pregunta predefinida: <literal
+>resumeix</literal
+>, <literal
+>explica-codi</literal
+>, <literal
+>tradueix</literal
+> (a l'idioma del vostre escriptori) o <literal
+>corregeix-text</literal
+> (corregeix l'ortografia i la gramàtica). Quan també s'indica <option
+>--ask-message</option
+>, la pregunta predefinida es posa abans del missatge. Aquesta opció la utilitza el gestor de fitxers i les accions del menú de compartició i no està llistada a <option
+>--help</option
+>.</para
 ></listitem>
 </varlistentry>
 <varlistentry>
@@ -1143,6 +1467,16 @@
 >Inicia el programa <application
 >Ollama</application
 > local.</para
+></listitem>
+</varlistentry>
+<varlistentry>
+<term
+><option
+>--replace</option
+></term>
+<listitem
+><para
+>Reemplaça la instància en execució del &i18n-kapplication; en lloc de passar-hi les opcions. Només disponible en sistemes amb el &DBus;.</para
 ></listitem>
 </varlistentry>
 <varlistentry>
@@ -1182,7 +1516,9 @@
 <para
 >En sistemes amb &DBus;, un &i18n-kapplication; en execució també exposa la interfície <interfacename
 >org.kde.kaichat.Application</interfacename
->, que ofereix les mateixes operacions que les opcions anteriors: llistar xats, crear-ne un, canviar a un, mostrar xats arxivats i fer una pregunta.</para>
+>, que ofereix les mateixes operacions que les opcions anteriors: llistar xats, crear-ne un, canviar a un, mostrar xats arxivats i fer una pregunta. També pot arxivar un xat, donat el seu identificador i importar un xat des d'un fitxer <filename class="extension"
+>.kaichat</filename
+>.</para>
 
 </chapter>
 

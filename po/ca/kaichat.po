@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: kaichat\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-05 01:08+0000\n"
-"PO-Revision-Date: 2026-12-04 09:43+0100\n"
+"PO-Revision-Date: 2026-12-05 12:55+0100\n"
 "Last-Translator: Josep M. Ferrer <txemaq@gmail.com>\n"
 "Language-Team: Catalan <kde-i18n-ca@kde.org>\n"
 "Language: ca\n"
@@ -92,7 +92,7 @@ msgstr "Xat efímer nou"
 #, kde-format
 msgctxt "@info:shell"
 msgid "Open Quick Ask"
-msgstr "Obre una pregunta ràpida"
+msgstr "Obre una Pregunta ràpida"
 
 #: core/kaichatcommandlineparser.cpp:32
 #, kde-format
@@ -128,18 +128,14 @@ msgid "Message"
 msgstr "Missatge"
 
 #: core/kaichatcommandlineparser.cpp:41
-#, fuzzy, kde-format
-#| msgctxt "@info:shell"
-#| msgid ""
-#| "Ask a predefined question (summarize, explain-code). Ignored when a "
-#| "message is given"
+#, kde-format
 msgctxt "@info:shell"
 msgid ""
 "Ask a predefined question (summarize, explain-code, translate, fix-text). "
 "Placed before the message when one is given"
 msgstr ""
-"Fa una pregunta predefinida (resumeix, explica-codi). S'ignora quan s'indica "
-"un missatge"
+"Feu una pregunta predefinida (resumeix, explica-codi, tradueix, corregeix-"
+"text). Situat abans del missatge quan s'indica un"
 
 #: core/kaichatcommandlineparser.cpp:42
 #, kde-format
@@ -237,13 +233,13 @@ msgstr "Explica que fa aquest codi."
 #, kde-format
 msgctxt "@info Question sent to the AI model, %1 is a language name"
 msgid "Translate this text into %1."
-msgstr ""
+msgstr "Tradueix aquest text a %1."
 
 #: core/kaichatcommandlineparser.cpp:128
 #, kde-format
 msgctxt "@info Question sent to the AI model"
 msgid "Correct the spelling and grammar of this text."
-msgstr ""
+msgstr "Corregeix l'ortografia i la gramàtica d'aquest text."
 
 #: core/kaichatexportchatasmarkdownjob.cpp:23
 #, kde-format
@@ -363,65 +359,61 @@ msgstr "La data i hora actual és %1"
 #, kde-format
 msgctxt "@info"
 msgid "Summarize: %1"
-msgstr ""
+msgstr "Resumeix: %1"
 
 #: runner/kaichatrunner.cpp:73
-#, fuzzy, kde-format
-#| msgctxt "@info"
-#| msgid "Open the answer in Quick Ask"
+#, kde-format
 msgctxt "@info"
 msgid "Summarize the text in Quick Ask"
-msgstr "Obre la resposta en una pregunta ràpida"
+msgstr "Resumeix el text en una Pregunta ràpida"
 
 #: runner/kaichatrunner.cpp:74
-#, fuzzy, kde-format
-#| msgctxt "@info Question sent to the AI model"
-#| msgid "Summarize this document."
+#, kde-format
 msgctxt "@info Question sent to the AI model"
 msgid ""
 "Summarize this text:\n"
 "\n"
 "%1"
-msgstr "Resumeix aquest document."
+msgstr ""
+"Resumeix aquest document:\n"
+"\n"
+"%1"
 
 #: runner/kaichatrunner.cpp:78
 #, kde-format
 msgctxt "@info"
 msgid "Explain: %1"
-msgstr ""
+msgstr "Explica: %1"
 
 #: runner/kaichatrunner.cpp:79
-#, fuzzy, kde-format
-#| msgctxt "@info"
-#| msgid "Open the answer in Quick Ask"
+#, kde-format
 msgctxt "@info"
 msgid "Explain the code in Quick Ask"
-msgstr "Obre la resposta en una pregunta ràpida"
+msgstr "Explica el codi en una Pregunta ràpida"
 
 #: runner/kaichatrunner.cpp:80
-#, fuzzy, kde-format
-#| msgctxt "@info Question sent to the AI model"
-#| msgid "Explain what this code does."
+#, kde-format
 msgctxt "@info Question sent to the AI model"
 msgid ""
 "Explain what this code does:\n"
 "\n"
 "%1"
-msgstr "Explica que fa aquest codi."
+msgstr ""
+"Explica que fa aquest codi:\n"
+"\n"
+"%1"
 
 #: runner/kaichatrunner.cpp:85
 #, kde-format
 msgctxt "@info"
 msgid "Translate this text into %2: %1"
-msgstr ""
+msgstr "Tradueix aquest text a %2: %1"
 
 #: runner/kaichatrunner.cpp:86
-#, fuzzy, kde-format
-#| msgctxt "@info"
-#| msgid "Open the answer in Quick Ask"
+#, kde-format
 msgctxt "@info"
 msgid "Translate this text in Quick Ask"
-msgstr "Obre la resposta en una pregunta ràpida"
+msgstr "Tradueix aquest text en una Pregunta ràpida"
 
 #: runner/kaichatrunner.cpp:87
 #, kde-format
@@ -431,18 +423,21 @@ msgid ""
 "\n"
 " %1"
 msgstr ""
+"Tradueix aquest text a %2:\n"
+"\n"
+" %1"
 
 #: runner/kaichatrunner.cpp:91
 #, kde-format
 msgctxt "@info"
 msgid "Fix: %1"
-msgstr ""
+msgstr "Corregeix: %1"
 
 #: runner/kaichatrunner.cpp:92
 #, kde-format
 msgctxt "@info"
 msgid "Correct the spelling and grammar of this text"
-msgstr ""
+msgstr "Corregeix l'ortografia i la gramàtica d'aquest text"
 
 #: runner/kaichatrunner.cpp:93
 #, kde-format
@@ -452,6 +447,9 @@ msgid ""
 "\n"
 "%1"
 msgstr ""
+"Corregeix l'ortografia i la gramàtica d'aquest text:\n"
+"\n"
+"%1"
 
 #: runner/kaichatrunner.cpp:98
 #, kde-format
@@ -463,7 +461,7 @@ msgstr "Pregunta al KAIChat: %1"
 #, kde-format
 msgctxt "@info"
 msgid "Open the answer in Quick Ask"
-msgstr "Obre la resposta en una pregunta ràpida"
+msgstr "Obre la resposta en una Pregunta ràpida"
 
 #: runner/kaichatrunner.cpp:104
 #, kde-format
@@ -770,7 +768,7 @@ msgstr "Cerca a la base de dades…"
 #, kde-format
 msgctxt "@action"
 msgid "Open Quick Ask…"
-msgstr "Obre una pregunta ràpida…"
+msgstr "Obre una Pregunta ràpida…"
 
 #: widgets/kaichatmainwindow.cpp:258
 #, kde-format

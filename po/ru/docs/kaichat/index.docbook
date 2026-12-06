@@ -63,7 +63,7 @@
 >&FDLNotice;</legalnotice>
 
 <date
->7 ноября 2026 г.</date>
+>4 декабря 2026 г.</date>
 <releaseinfo
 ></releaseinfo>
 
@@ -87,6 +87,8 @@
 >MCP</keyword>
 <keyword
 >конфиденциальность</keyword>
+<keyword
+>KRunner</keyword>
 </keywordset>
 </bookinfo>
 
@@ -435,6 +437,209 @@
 >Сохранить беседу в базе данных</guibutton
 >.</para>
 
+<para
+>В окне «Быстрый запрос», как и в обычном чате, можно прикреплять файлы и включать инструменты. Если окно открыто с файлом, но без вопроса, например из диспетчера файлов (смотрите <xref linkend="desktop-integration"/>), файл прикрепляется, и перед отправкой можно ввести вопрос.</para>
+
+</sect1>
+
+<sect1 id="desktop-integration">
+<title
+>Вопросы из других приложений</title>
+
+<para
+>К &i18n-kapplication; можно обратиться не только из его собственного окна. В зависимости от того, как приложение собрано и установлено, перечисленные ниже способы открывают окно «Быстрый запрос» или новый чат с уже заполненным вопросом.</para>
+
+<sect2 id="krunner">
+<title
+>&krunner;</title>
+
+<para
+>В &krunner; или поиске &plasma; введите <userinput
+>ai</userinput
+> или <userinput
+>ask</userinput
+>, а затем вопрос, например <userinput
+>ask какая столица у Перу</userinput
+>. Будут предложены два результата: <guilabel
+>Спросить KAIChat</guilabel
+> показывает ответ в окне «Быстрый запрос», а <guilabel
+>Спросить в новом чате KAIChat</guilabel
+> открывает главное окно и создаёт для вопроса чат, названный по его началу.</para>
+
+<para
+>Несколько ключевых слов, стоящих сразу после <userinput
+>ai</userinput
+> или <userinput
+>ask</userinput
+>, превращают остальную часть запроса в предопределённый вопрос, ответ на который показывается в окне «Быстрый запрос»:</para>
+
+<variablelist>
+<varlistentry>
+<term
+><userinput
+>summarize</userinput
+> <replaceable
+>текст</replaceable
+></term>
+<listitem
+><para
+>Кратко изложить текст.</para
+></listitem>
+</varlistentry>
+<varlistentry>
+<term
+><userinput
+>explain</userinput
+> <replaceable
+>код</replaceable
+></term>
+<listitem
+><para
+>Объяснить, что делает код.</para
+></listitem>
+</varlistentry>
+<varlistentry>
+<term
+><userinput
+>translate</userinput
+> <replaceable
+>текст</replaceable
+></term>
+<listitem
+><para
+>Перевести текст на язык рабочего стола.</para
+></listitem>
+</varlistentry>
+<varlistentry>
+<term
+><userinput
+>fixit</userinput
+> <replaceable
+>текст</replaceable
+></term>
+<listitem
+><para
+>Исправить орфографию и грамматику текста.</para
+></listitem>
+</varlistentry>
+</variablelist>
+
+<para
+>Этот модуль, как и любой другой модуль поиска, можно отключить в параметрах &krunner;.</para>
+
+</sect2>
+
+<sect2 id="file-manager">
+<title
+>Диспетчер файлов</title>
+
+<para
+>Для одного выбранного файла в контекстном меню &dolphin; и других диспетчеров файлов &kde; есть подменю <guisubmenu
+>KAIChat</guisubmenu
+>:</para>
+
+<variablelist>
+<varlistentry>
+<term
+><guimenuitem
+>Спросить KAIChat…</guimenuitem
+></term>
+<listitem
+><para
+>Для текстовых файлов и изображений: открыть окно «Быстрый запрос» с прикреплённым файлом, чтобы ввести вопрос о нём.</para
+></listitem>
+</varlistentry>
+<varlistentry>
+<term
+><guimenuitem
+>Кратко изложить документ</guimenuitem
+></term>
+<listitem
+><para
+>Для текстовых файлов: запросить краткое изложение файла.</para
+></listitem>
+</varlistentry>
+<varlistentry>
+<term
+><guimenuitem
+>Объяснить код</guimenuitem
+></term>
+<listitem
+><para
+>Для файлов исходного кода (C, C++, Python, Rust, &Java;, QML, сценарии командной оболочки и другие): спросить, что делает код.</para
+></listitem>
+</varlistentry>
+</variablelist>
+
+</sect2>
+
+<sect2 id="share-menu">
+<title
+>Меню «Поделиться»</title>
+
+<para
+>Приложения с меню <guimenu
+>Поделиться</guimenu
+>, например &kate;, &spectacle; или &dolphin;, показывают в нём действия &i18n-kapplication;:</para>
+
+<variablelist>
+<varlistentry>
+<term
+><guimenuitem
+>Спросить KAIChat…</guimenuitem
+></term>
+<listitem
+><para
+>Открыть окно «Быстрый запрос» с тем, чем делятся.</para
+></listitem>
+</varlistentry>
+<varlistentry>
+<term
+><guimenuitem
+>Кратко изложить с помощью KAIChat</guimenuitem
+></term>
+<listitem
+><para
+>Запросить краткое изложение.</para
+></listitem>
+</varlistentry>
+<varlistentry>
+<term
+><guimenuitem
+>Объяснить код с помощью KAIChat</guimenuitem
+></term>
+<listitem
+><para
+>Спросить, что делает код. Предлагается только для текста.</para
+></listitem>
+</varlistentry>
+<varlistentry>
+<term
+><guimenuitem
+>Перевести с помощью KAIChat</guimenuitem
+></term>
+<listitem
+><para
+>Перевести на язык рабочего стола. Предлагается только для текста.</para
+></listitem>
+</varlistentry>
+<varlistentry>
+<term
+><guimenuitem
+>Исправить текст с помощью KAIChat</guimenuitem
+></term>
+<listitem
+><para
+>Исправить орфографию и грамматику. Предлагается только для текста.</para
+></listitem>
+</varlistentry>
+</variablelist>
+
+<para
+>Небольшой текстовый файл вставляется прямо в вопрос; файл большего размера или не текстовый файл прикрепляется к вопросу. Ссылка, которая указывает не на локальный файл, добавляется в вопрос как есть.</para>
+
+</sect2>
+
 </sect1>
 
 <sect1 id="import-export">
@@ -605,6 +810,16 @@
 <listitem
 ><para
 >Серверы Model Context Protocol, предоставляющие модели доступ к внешним данным и действиям. Смотрите <xref linkend="mcp-servers"/>.</para
+></listitem>
+</varlistentry>
+<varlistentry>
+<term
+><guilabel
+>Запросы и агенты</guilabel
+></term>
+<listitem
+><para
+>Библиотека многократно используемых запросов, навыков и агентов. Смотрите <xref linkend="prompts-agents"/>.</para
 ></listitem>
 </varlistentry>
 <varlistentry>
@@ -908,6 +1123,83 @@
 
 </sect1>
 
+<sect1 id="prompts-agents">
+<title
+>Запросы, навыки и агенты</title>
+
+<para
+>На странице <guilabel
+>Запросы и агенты</guilabel
+> диалога настройки хранится библиотека текстов, которые планируется многократно использовать с моделью. На странице три вкладки: <guilabel
+>Запросы</guilabel
+>, <guilabel
+>Навыки</guilabel
+> и <guilabel
+>Агенты</guilabel
+>, на каждой есть поле поиска для фильтрации списка. С помощью контекстного меню списка можно добавить запись, изменить её (то же делает двойной щелчок) или удалить.</para>
+
+<variablelist>
+<varlistentry>
+<term
+><guilabel
+>Запросы</guilabel
+></term>
+<listitem
+><para
+>Запрос — это готовый вопрос. Помимо полей <guilabel
+>Имя</guilabel
+>, <guilabel
+>Значок</guilabel
+> и <guilabel
+>Описание</guilabel
+>, у него есть <guilabel
+>Категория</guilabel
+> (например, <guilabel
+>Код</guilabel
+> или <guilabel
+>Путешествия</guilabel
+>), сам текст запроса (поле <guilabel
+>Системная подсказка</guilabel
+>) и <guilabel
+>Команда для автодополнения</guilabel
+> — короткая команда для его вызова.</para
+></listitem>
+</varlistentry>
+<varlistentry>
+<term
+><guilabel
+>Навыки</guilabel
+></term>
+<listitem
+><para
+>Навык содержит <guilabel
+>Инструкции</guilabel
+>, объясняющие модели, как выполнять задачи определённого вида.</para
+></listitem>
+</varlistentry>
+<varlistentry>
+<term
+><guilabel
+>Агенты</guilabel
+></term>
+<listitem
+><para
+>Агент определяется полями <guilabel
+>Имя</guilabel
+>, <guilabel
+>Значок</guilabel
+> и <guilabel
+>Описание</guilabel
+>.</para
+></listitem>
+</varlistentry>
+</variablelist>
+
+<para
+>Эта страница есть, только если &i18n-kapplication; собран с достаточно новой версией библиотеки KTextAddons.</para>
+
+</sect1>
+
 <sect1 id="speech-to-text">
 <title
 >Распознавание речи</title>
@@ -1134,7 +1426,39 @@
 ></term>
 <listitem
 ><para
->Открыть диалоговое окно «Быстрый запрос».</para
+>Открыть диалоговое окно «Быстрый запрос». Вместе с <option
+>--ask-message</option
+>, <option
+>--attach</option
+> или <option
+>--tool</option
+> вопрос задаётся в окне «Быстрый запрос», а не в главном окне; если указан только <option
+>--attach</option
+>, файлы прикрепляются, а вопрос вводится вручную.</para
+></listitem>
+</varlistentry>
+<varlistentry>
+<term
+><option
+>--prompt</option
+> <replaceable
+>имя</replaceable
+></term>
+<listitem
+><para
+>Задать предопределённый вопрос: <literal
+>summarize</literal
+> (краткое изложение), <literal
+>explain-code</literal
+> (объяснение кода), <literal
+>translate</literal
+> (перевод на язык рабочего стола) или <literal
+>fix-text</literal
+> (исправление орфографии и грамматики). Если указан также <option
+>--ask-message</option
+>, предопределённый вопрос ставится перед сообщением. Этот параметр используют действия диспетчера файлов и меню «Поделиться»; в выводе <option
+>--help</option
+> он не показывается.</para
 ></listitem>
 </varlistentry>
 <varlistentry>
@@ -1159,6 +1483,16 @@
 >Запустить локальную программу <application
 >Ollama</application
 >.</para
+></listitem>
+</varlistentry>
+<varlistentry>
+<term
+><option
+>--replace</option
+></term>
+<listitem
+><para
+>Заменить запущенный экземпляр &i18n-kapplication; вместо передачи ему параметров. Доступно только в системах с &DBus;.</para
 ></listitem>
 </varlistentry>
 <varlistentry>
@@ -1198,7 +1532,9 @@
 <para
 >В системах с &DBus; запущенный &i18n-kapplication; также предоставляет интерфейс <interfacename
 >org.kde.kaichat.Application</interfacename
->, который поддерживает те же операции, что и параметры выше: вывод списка чатов, создание чата, переключение на чат, показ архивных чатов и задание вопроса.</para>
+>, который поддерживает те же операции, что и параметры выше: вывод списка чатов, создание чата, переключение на чат, показ архивных чатов и задание вопроса. Кроме того, через него можно архивировать чат по идентификатору и импортировать чат из файла <filename class="extension"
+>.kaichat</filename
+>.</para>
 
 </chapter>
 

@@ -63,7 +63,7 @@
 >&FDLNotice;</legalnotice>
 
 <date
->7 листопада 2026 року</date>
+>4 грудня 2026 року</date>
 <releaseinfo
 ></releaseinfo>
 
@@ -87,6 +87,8 @@
 >MCP</keyword>
 <keyword
 >конфіденційність</keyword>
+<keyword
+>KRunner</keyword>
 </keywordset>
 </bookinfo>
 
@@ -435,6 +437,209 @@
 >Зберегти обговорення у базі даних</guibutton
 >.</para>
 
+<para
+>У «Швидкому питанні» можна долучати файли та вмикати інструменти — так само, як у звичайному спілкуванні. Якщо відкрити його разом із файлом, але без запитання (наприклад, із файлового менеджера — див. <xref linkend="desktop-integration"/>), файл буде долучено, і ви зможете ввести своє запитання перед надсиланням.</para>
+
+</sect1>
+
+<sect1 id="desktop-integration">
+<title
+>Запит від інших програм</title>
+
+<para
+>Доступ до програми &i18n-kapplication; можливий не лише через її власне вікно. Залежно від того, як програму було зібрано та встановлено, наведені нижче точки входу відкривають «Швидке питання» або нове спілкування — причому ваше запитання вже буде вписано у поле введення.</para>
+
+<sect2 id="krunner">
+<title
+>&krunner;</title>
+
+<para
+>У &krunner; або в пошуку &plasma; введіть <userinput
+>ai</userinput
+> чи <userinput
+>ask</userinput
+>, а після цього — ваше запитання; наприклад: <userinput
+>ask як називається столиця Перу</userinput
+>. Буде запропоновано два варіанти: <guilabel
+>Спитати KAIChat</guilabel
+> показує відповідь у режимі «швидкого питання», тоді як <guilabel
+>Спитайте у новому спілкуванні з KAIChat</guilabel
+> відкриває головне вікно та створює спілкування для цього запитання, назва якого відповідає його початку.</para>
+
+<para
+>Кілька ключових слів, розміщених одразу після <userinput
+>ai</userinput
+> або <userinput
+>ask</userinput
+>, перетворюють решту запиту на заздалегідь визначений запит, відповідь на який надається в розділі «Швидке питання»:</para>
+
+<variablelist>
+<varlistentry>
+<term
+><userinput
+>summarize</userinput
+> <replaceable
+>текст</replaceable
+></term>
+<listitem
+><para
+>Створити резюме тексту.</para
+></listitem>
+</varlistentry>
+<varlistentry>
+<term
+><userinput
+>explain</userinput
+> <replaceable
+>код</replaceable
+></term>
+<listitem
+><para
+>Пояснити призначення коду.</para
+></listitem>
+</varlistentry>
+<varlistentry>
+<term
+><userinput
+>translate</userinput
+> <replaceable
+>текст</replaceable
+></term>
+<listitem
+><para
+>Перекласти текст мовою вашого стільничного середовища.</para
+></listitem>
+</varlistentry>
+<varlistentry>
+<term
+><userinput
+>fixit</userinput
+> <replaceable
+>текст</replaceable
+></term>
+<listitem
+><para
+>Виправити правопис і граматику у тексті.</para
+></listitem>
+</varlistentry>
+</variablelist>
+
+<para
+>Додаток можна вимкнути у параметрах &krunner;, як і будь-який інший додаток для пошуку.</para>
+
+</sect2>
+
+<sect2 id="file-manager">
+<title
+>Програма для керування файлами</title>
+
+<para
+>Контекстне меню &dolphin; та інших програм для керування файлами &kde; містить підменю <guisubmenu
+>KAIChat</guisubmenu
+> для одного вибраного файла:</para>
+
+<variablelist>
+<varlistentry>
+<term
+><guimenuitem
+>Запитати KAIChat…</guimenuitem
+></term>
+<listitem
+><para
+>Для текстових файлів і зображень: відкрийте «Швидке питання» із долученим файлом, щоб мати змогу ввести своє питання щодо нього.</para
+></listitem>
+</varlistentry>
+<varlistentry>
+<term
+><guimenuitem
+>Резюме документа</guimenuitem
+></term>
+<listitem
+><para
+>Для текстових файлів: попросіть надати резюме вмісту файла.</para
+></listitem>
+</varlistentry>
+<varlistentry>
+<term
+><guimenuitem
+>Пояснення коду</guimenuitem
+></term>
+<listitem
+><para
+>Для файлів початкового програмного коду (C, C++, Python, Rust, Java, QML, скриптів оболонки та інших): запитати про призначення коду.</para
+></listitem>
+</varlistentry>
+</variablelist>
+
+</sect2>
+
+<sect2 id="share-menu">
+<title
+>Меню «Оприлюднити»</title>
+
+<para
+>У програмах, що пропонують меню <guimenu
+>Оприлюднити</guimenu
+> — таких як &kate;, &spectacle; або &dolphin; — серед доступних дій є &i18n-kapplication;:</para>
+
+<variablelist>
+<varlistentry>
+<term
+><guimenuitem
+>Запитати KAIChat…</guimenuitem
+></term>
+<listitem
+><para
+>Відкрити «Швидке питання» з тими даними, які оприлюднюються.</para
+></listitem>
+</varlistentry>
+<varlistentry>
+<term
+><guimenuitem
+>Створення резюме за допомогою KAIChat</guimenuitem
+></term>
+<listitem
+><para
+>Попросити надати резюме.</para
+></listitem>
+</varlistentry>
+<varlistentry>
+<term
+><guimenuitem
+>Пояснення коду за допомогою KAIChat</guimenuitem
+></term>
+<listitem
+><para
+>Попросити пояснити призначення коду. Буде запропоновано лише для тексту.</para
+></listitem>
+</varlistentry>
+<varlistentry>
+<term
+><guimenuitem
+>Переклад за допомогою KAIChat</guimenuitem
+></term>
+<listitem
+><para
+>Перекласти текст мовою вашого стільничного середовища. Буде запропоновано лише для тексту.</para
+></listitem>
+</varlistentry>
+<varlistentry>
+<term
+><guimenuitem
+>Виправити текст за допомогою KAIChat</guimenuitem
+></term>
+<listitem
+><para
+>Виправити правопис і граматику у тексті. Буде запропоновано лише для тексту.</para
+></listitem>
+</varlistentry>
+</variablelist>
+
+<para
+>Невеликий текстовий файл буде розміщено безпосередньо у питанні; натомість більший файл або файл, що не є текстовим, додається як долучення. Посилання, яке не вказує на локальний файл, додається до запитання у незмінному вигляді.</para>
+
+</sect2>
+
 </sect1>
 
 <sect1 id="import-export">
@@ -605,6 +810,16 @@
 <listitem
 ><para
 >Сервери Model Context Protocol, що надають моделі доступ до зовнішніх даних і дій. Див. <xref linkend="mcp-servers"/>.</para
+></listitem>
+</varlistentry>
+<varlistentry>
+<term
+><guilabel
+>Запити і агенти</guilabel
+></term>
+<listitem
+><para
+>Ваша бібліотека повторно використовуваних запитів, навичок та агентів. Див. <xref linkend="prompts-agents"/>.</para
 ></listitem>
 </varlistentry>
 <varlistentry>
@@ -906,6 +1121,79 @@
 
 </sect1>
 
+<sect1 id="prompts-agents">
+<title
+>Запити, навички і агенти</title>
+
+<para
+>На сторінці <guilabel
+>Запити і агенти</guilabel
+> у діалоговому вікні налаштувань зберігається бібліотека текстів, які ви плануєте використовувати повторно під час роботи з моделлю. Тут є три вкладки: <guilabel
+>Запити</guilabel
+>, <guilabel
+>Навички</guilabel
+> та <guilabel
+>Агенти</guilabel
+>; на кожній із них передбачено поле пошуку для фільтрування списку. Скористайтеся контекстним меню списку, щоб додати запис, змінити його (це також можна зробити подвійним клацанням) або вилучити.</para>
+
+<variablelist>
+<varlistentry>
+<term
+><guilabel
+>Запити</guilabel
+></term>
+<listitem
+><para
+>Запит — це готове запитання. Окрім <guilabel
+>Назви</guilabel
+>, <guilabel
+>Піктограми</guilabel
+> і <guilabel
+>Опису</guilabel
+>, він має <guilabel
+>Категорію</guilabel
+> (наприклад, «Код» або «Подорожі»), текст самого <guilabel
+>Запиту</guilabel
+>, а також <guilabel
+>Команду для виклику</guilabel
+> — коротку команду, фку буде використано для його запуску.</para
+></listitem>
+</varlistentry>
+<varlistentry>
+<term
+><guilabel
+>Навички</guilabel
+></term>
+<listitem
+><para
+>Навичка містить <guilabel
+>Настанови</guilabel
+>, які вказують моделі, як виконувати певний тип завдань.</para
+></listitem>
+</varlistentry>
+<varlistentry>
+<term
+><guilabel
+>Агенти</guilabel
+></term>
+<listitem
+><para
+>Агент пов'язується із своїми <guilabel
+>Назвою</guilabel
+>, <guilabel
+>Піктограмою</guilabel
+> і <guilabel
+>Описом</guilabel
+>.</para
+></listitem>
+</varlistentry>
+</variablelist>
+
+<para
+>Ця сторінка доступна лише тоді, коли &i18n-kapplication; було зібрано з використанням достатньо нової версії бібліотеки KTextAddons.</para>
+
+</sect1>
+
 <sect1 id="speech-to-text">
 <title
 >Перетворення звуку на текст</title>
@@ -1132,7 +1420,39 @@
 ></term>
 <listitem
 ><para
->Відкрити вікно «Швидке питання».</para
+>Відкрити діалогове вікно «Швидке питання». У поєднанні з <option
+>--ask-message</option
+>, <option
+>--attach</option
+> або <option
+>--tool</option
+> питання буде поставлено через «Швидке питання», а не у головному вікні; якщо вказано лише <option
+>--attach</option
+>, файли буде долучено, а питання ви введете самостійно.</para
+></listitem>
+</varlistentry>
+<varlistentry>
+<term
+><option
+>--prompt</option
+> <replaceable
+>назва</replaceable
+></term>
+<listitem
+><para
+>Поставити одне з попередньо визначених запитань: <literal
+>summarize</literal
+> (створити резюме), <literal
+>explain-code</literal
+> (пояснити код), <literal
+>translate</literal
+> (перекласти — мовою вашого стільничного середовища) або <literal
+>fix-text</literal
+> (виправити орфографію та граматику). Якщо також вказано параметр <option
+>--ask-message</option
+>, попередньо визначене питання буде додано перед самим повідомленням. Цей параметр використовується програмою для керування файлами і діями у меню «Оприлюднити», тому його не буде показано у довідці з <option
+>--help</option
+>.</para
 ></listitem>
 </varlistentry>
 <varlistentry>
@@ -1157,6 +1477,16 @@
 >Запустити локальну програму <application
 >Ollama</application
 >.</para
+></listitem>
+</varlistentry>
+<varlistentry>
+<term
+><option
+>--replace</option
+></term>
+<listitem
+><para
+>Замінити запущений екземпляр &i18n-kapplication; замість передачі йому параметрів. Доступний лише на системах з &DBus;.</para
 ></listitem>
 </varlistentry>
 <varlistentry>
@@ -1196,7 +1526,9 @@
 <para
 >У системах із підтримкою &DBus; запущена програма &i18n-kapplication; також надає інтерфейс <interfacename
 >org.kde.kaichat.Application</interfacename
->, який забезпечує ті самі можливості, що й згадані вище параметри: перегляд списку спілкувань, створення чату, перемикання між чатами, показ архівних спілкувань та можливість поставити питання.</para>
+>, який забезпечує ті самі можливості, що й згадані вище параметри: перегляд списку спілкувань, створення чату, перемикання між чатами, показ архівних спілкувань та можливість поставити питання. Також можна архівувати спілкування за його ідентифікатором та імпортувати спілкування з файла <filename class="extension"
+>.kaichat</filename
+>.</para>
 
 </chapter>
 

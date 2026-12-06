@@ -49,7 +49,7 @@
 >&FDLNotice;</legalnotice>
 
 <date
->2026-11-07</date>
+>2026-12-04</date>
 <releaseinfo
 ></releaseinfo>
 
@@ -73,6 +73,8 @@
 >MCP</keyword>
 <keyword
 >privacy</keyword>
+<keyword
+>KRunner</keyword>
 </keywordset>
 </bookinfo>
 
@@ -421,6 +423,209 @@
 >Discussie in database opslaan</guibutton
 >.</para>
 
+<para
+>In Quick Ask kunnen bestanden worden bijgevoegd en hulpmiddelen worden ingeschakeld, net als in een normale chat. Wanneer Quick Ask wordt geopend met een bestand maar zonder vraag — bijvoorbeeld vanuit het bestandsbeheer (zie <xref linkend="desktop-integration"/>) — dan wordt het bestand bijgevoegd en kunt u uw vraag typen voordat u deze verstuurt.</para>
+
+</sect1>
+
+<sect1 id="desktop-integration">
+<title
+>Vragen vanuit een andere toepassing</title>
+
+<para
+>&i18n-kapplication; is niet alleen toegankelijk vanuit het eigen venster. Afhankelijk van de wijze waarop het is gebouwd en geïnstalleerd, bieden de volgende toegangspunten de mogelijkheid om Quick Ask of een nieuwe chat te openen, waarbij uw vraag alvast is ingevuld.</para>
+
+<sect2 id="krunner">
+<title
+>&krunner;</title>
+
+<para
+>Typ in &krunner; of de &plasma;-zoekfunctie <userinput
+>ai</userinput
+> of <userinput
+>ask</userinput
+>, gevolgd door uw vraag; bijvoorbeeld <userinput
+>ask what is the capital of Peru</userinput
+>. Er worden twee resultaten aangeboden: <guilabel
+>Ask KAIChat</guilabel
+> toont het antwoord in Quick Ask, terwijl <guilabel
+>Ask in a new KAIChat chat</guilabel
+> het hoofdvenster opent en een chatgesprek start voor de vraag, met een titel die is afgeleid van het begin van de vraag.</para>
+
+<para
+>Enkele trefwoorden die direct na <userinput
+>ai</userinput
+> of <userinput
+>ask</userinput
+> worden geplaatst, veranderen de rest van de zoekopdracht in een vooraf gedefinieerd verzoek dat wordt beantwoord via Quick Ask:</para>
+
+<variablelist>
+<varlistentry>
+<term
+><userinput
+>summarize</userinput
+> <replaceable
+>tekst</replaceable
+></term>
+<listitem
+><para
+>Vat de tekst samen.</para
+></listitem>
+</varlistentry>
+<varlistentry>
+<term
+><userinput
+>explain</userinput
+> <replaceable
+>code</replaceable
+></term>
+<listitem
+><para
+>Leg uit wat de code doet.</para
+></listitem>
+</varlistentry>
+<varlistentry>
+<term
+><userinput
+>translate</userinput
+> <replaceable
+>tekst</replaceable
+></term>
+<listitem
+><para
+>Vertaal de tekst naar de taal van uw bureaublad.</para
+></listitem>
+</varlistentry>
+<varlistentry>
+<term
+><userinput
+>fixit</userinput
+> <replaceable
+>tekst</replaceable
+></term>
+<listitem
+><para
+>Corrigeer de spelling en grammatica van de tekst.</para
+></listitem>
+</varlistentry>
+</variablelist>
+
+<para
+>De plug-in kan worden uitgeschakeld in de instellingen van &krunner;, net als elke andere zoekplug-in.</para>
+
+</sect2>
+
+<sect2 id="file-manager">
+<title
+>Bestandsbeheerder</title>
+
+<para
+>Het contextmenu van &dolphin; en van de andere &kde;-bestandsbeheerders bevat een <guisubmenu
+>KAIChat</guisubmenu
+>-submenu voor een enkel geselecteerd bestand:</para>
+
+<variablelist>
+<varlistentry>
+<term
+><guimenuitem
+>Vraag KAIChat…</guimenuitem
+></term>
+<listitem
+><para
+>Voor tekstbestanden en afbeeldingen: open Quick Ask met het bestand als bijlage, zodat u uw vraag erover kunt typen.</para
+></listitem>
+</varlistentry>
+<varlistentry>
+<term
+><guimenuitem
+>Vat document samen</guimenuitem
+></term>
+<listitem
+><para
+>Voor tekstbestanden: vraag om een ​​samenvatting van het bestand.</para
+></listitem>
+</varlistentry>
+<varlistentry>
+<term
+><guimenuitem
+>Leg code uit</guimenuitem
+></term>
+<listitem
+><para
+>Voor bronbestanden (C, C++, Python, Rust, Java, QML, shell-scripts en andere): vraag wat de code doet.</para
+></listitem>
+</varlistentry>
+</variablelist>
+
+</sect2>
+
+<sect2 id="share-menu">
+<title
+>Menu Delen</title>
+
+<para
+>Toepassingen die een menu <guimenu
+>Delen</guimenu
+> aanbieden, zoals &kate;, &spectacle; of &dolphin;, vermelden &i18n-kapplication; in hun actielijst:</para>
+
+<variablelist>
+<varlistentry>
+<term
+><guimenuitem
+>Vraag KAIChat…</guimenuitem
+></term>
+<listitem
+><para
+>Open Quick Ask met de inhoud die wordt gedeeld.</para
+></listitem>
+</varlistentry>
+<varlistentry>
+<term
+><guimenuitem
+>Vat samen met KAIChat</guimenuitem
+></term>
+<listitem
+><para
+>Vraag om een samenvatting.</para
+></listitem>
+</varlistentry>
+<varlistentry>
+<term
+><guimenuitem
+>Leg code uit met KAIChat</guimenuitem
+></term>
+<listitem
+><para
+>Vraag wat de code doet. Alleen beschikbaar voor tekst.</para
+></listitem>
+</varlistentry>
+<varlistentry>
+<term
+><guimenuitem
+>Vertalen met KAIChat</guimenuitem
+></term>
+<listitem
+><para
+>Vertaal naar de taal van uw bureaublad. Alleen beschikbaar voor tekst.</para
+></listitem>
+</varlistentry>
+<varlistentry>
+<term
+><guimenuitem
+>Tekst corrigeren met KAIChat</guimenuitem
+></term>
+<listitem
+><para
+>Corrigeer de spelling en grammatica. Alleen aangeboden voor tekst.</para
+></listitem>
+</varlistentry>
+</variablelist>
+
+<para
+>Een klein tekstbestand wordt direct in de vraag geplaatst; een groter bestand of een bestand dat geen tekst is, wordt daarentegen als bijlage toegevoegd. Een koppeling die niet naar een lokaal bestand verwijst, wordt ongewijzigd aan de vraag toegevoegd.</para>
+
+</sect2>
+
 </sect1>
 
 <sect1 id="import-export">
@@ -591,6 +796,16 @@
 <listitem
 ><para
 >Model Context Protocol-servers, die het model toegang geven tot externe gegevens en acties. Zie <xref linkend="mcp-servers"/>.</para
+></listitem>
+</varlistentry>
+<varlistentry>
+<term
+><guilabel
+>Prompts &amp; agents</guilabel
+></term>
+<listitem
+><para
+>Uw bibliotheek met herbruikbare prompts, vaardigheden en agents. Zie <xref linkend="prompts-agents"/>.</para
 ></listitem>
 </varlistentry>
 <varlistentry>
@@ -894,6 +1109,83 @@
 
 </sect1>
 
+<sect1 id="prompts-agents">
+<title
+>Prompts, vaardigheden en agents</title>
+
+<para
+>De pagina <guilabel
+>Prompts &amp; agents</guilabel
+> in het configuratievenster bevat een bibliotheek met teksten die u opnieuw wilt gebruiken in combinatie met het model. Deze pagina heeft drie tabbladen: <guilabel
+>Prompts</guilabel
+>, <guilabel
+>Vaardigheden</guilabel
+> en <guilabel
+>Agents</guilabel
+>. Elk tabblad is voorzien van een zoekveld waarmee u de lijst kunt filteren. Gebruik het contextmenu van een lijst om een ​​item toe te voegen, te bewerken (dubbelklikken werkt ook) of te verwijderen.</para>
+
+<variablelist>
+<varlistentry>
+<term
+><guilabel
+>Prompts</guilabel
+></term>
+<listitem
+><para
+>Een 'prompt' is een kant-en-klare vraag. Naast een <guilabel
+>Naam</guilabel
+>, <guilabel
+>Pictogram</guilabel
+> en <guilabel
+>Beschrijving</guilabel
+>, bevat deze een <guilabel
+>Categorie</guilabel
+> (bijvoorbeeld <guilabel
+>Code</guilabel
+> of <guilabel
+>Reizen</guilabel
+>), de tekst van de <guilabel
+>Prompt</guilabel
+> zelf, en een <guilabel
+>Opdrachtvoltooiing</guilabel
+> — het korte commando dat wordt gebruikt om de prompt aan te roepen.</para
+></listitem>
+</varlistentry>
+<varlistentry>
+<term
+><guilabel
+>Vaardigheden</guilabel
+></term>
+<listitem
+><para
+>Een vaardigheid bevat <guilabel
+>Instructies</guilabel
+> die het model vertellen hoe het een bepaald type taak moet uitvoeren.</para
+></listitem>
+</varlistentry>
+<varlistentry>
+<term
+><guilabel
+>Agents</guilabel
+></term>
+<listitem
+><para
+>Een agent wordt geïdentificeerd aan de hand van zijn <guilabel
+>Naam</guilabel
+>, <guilabel
+>Pictogram</guilabel
+> en <guilabel
+>Beschrijving</guilabel
+>.</para
+></listitem>
+</varlistentry>
+</variablelist>
+
+<para
+>Deze pagina is alleen aanwezig wanneer &i18n-kapplication; is gebouwd met een voldoende recente versie van de KTextAddons-bibliotheek.</para>
+
+</sect1>
+
 <sect1 id="speech-to-text">
 <title
 >Spraak naar tekst</title>
@@ -1120,7 +1412,39 @@
 ></term>
 <listitem
 ><para
->Open het dialoogvenster Snelle vraag.</para
+>Open het dialoogvenster Quick Ask. In combinatie met <option
+>--ask-message</option
+>, <option
+>--attach</option
+> of <option
+>--tool</option
+> wordt de vraag gesteld via Quick Ask in plaats van in het hoofdvenster; bij gebruik van alleen <option
+>--attach</option
+> worden de bestanden bijgevoegd en typt u de vraag zelf.</para
+></listitem>
+</varlistentry>
+<varlistentry>
+<term
+><option
+>--prompt</option
+> <replaceable
+>naam</replaceable
+></term>
+<listitem
+><para
+>Stel een vooraf gedefinieerde vraag: <literal
+>summarize</literal
+> (samenvatten), <literal
+>explain-code</literal
+> (code uitleggen), <literal
+>translate</literal
+> (vertalen naar de taal van uw bureaublad) of <literal
+>fix-text</literal
+> (spelling en grammatica corrigeren). Wanneer ook <option
+>--ask-message</option
+> wordt meegegeven, wordt de vooraf gedefinieerde vraag vóór het bericht geplaatst. Deze optie wordt gebruikt door acties in het bestandsbeheer en het deelmenu, en wordt niet vermeld in de uitvoer van <option
+>--help</option
+>.</para
 ></listitem>
 </varlistentry>
 <varlistentry>
@@ -1145,6 +1469,16 @@
 >Start het lokale programma <application
 >Ollama</application
 >.</para
+></listitem>
+</varlistentry>
+<varlistentry>
+<term
+><option
+>--replace</option
+></term>
+<listitem
+><para
+>Vervang het actieve exemplaar van &i18n-kapplication; in plaats van de opties eraan door te geven. Alleen beschikbaar op systemen met &DBus;.</para
 ></listitem>
 </varlistentry>
 <varlistentry>
@@ -1184,7 +1518,9 @@
 <para
 >Op systemen met &DBus; stelt een draaiende &i18n-kapplication; ook de interface <interfacename
 >org.kde.kaichat.Application</interfacename
-> beschikbaar; deze biedt dezelfde functies als de bovenstaande opties: chats weergeven, een chat aanmaken, naar een chat overschakelen, gearchiveerde chats tonen en een vraag stellen.</para>
+> beschikbaar; deze biedt dezelfde functies als de bovenstaande opties: chats weergeven, een chat aanmaken, naar een chat overschakelen, gearchiveerde chats tonen en een vraag stellen. Het kan ook een chat archiveren, op basis van de bijbehorende identificatie, en een chat importeren vanuit een <filename class="extension"
+>.kaichat</filename
+>-bestand.</para>
 
 </chapter>
 

@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: kaichat\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-05 01:08+0000\n"
-"PO-Revision-Date: 2026-12-03 05:40+0100\n"
+"PO-Revision-Date: 2026-12-05 06:27+0100\n"
 "Last-Translator: Temuri Doghonadze <temuri.doghonadze@gmail.com>\n"
 "Language-Team: Georgian <kde-i18n-doc@kde.org>\n"
 "Language: ka\n"
@@ -127,18 +127,14 @@ msgid "Message"
 msgstr "შეტყობინება"
 
 #: core/kaichatcommandlineparser.cpp:41
-#, fuzzy, kde-format
-#| msgctxt "@info:shell"
-#| msgid ""
-#| "Ask a predefined question (summarize, explain-code). Ignored when a "
-#| "message is given"
+#, kde-format
 msgctxt "@info:shell"
 msgid ""
 "Ask a predefined question (summarize, explain-code, translate, fix-text). "
 "Placed before the message when one is given"
 msgstr ""
-"წინასწარ განსაზღვრული კითხვის დასმა (შეჯამება, კოდის ახსნა). გამოტოვებულია, "
-"როცა მიწოდებულია შეტყობინება"
+"წინასწარ განსაზღვრული კითხვის დასმა (შეჯამება, კოდის ახსნა, თარგმანი, "
+"ტექსტის გასწორება). ჩაისმება შეტყობინებამდე, როცა ის იგზავნება"
 
 #: core/kaichatcommandlineparser.cpp:42
 #, kde-format
@@ -236,13 +232,13 @@ msgstr "ახსნა, რას აკეთებს ეს კოდი."
 #, kde-format
 msgctxt "@info Question sent to the AI model, %1 is a language name"
 msgid "Translate this text into %1."
-msgstr ""
+msgstr "ტექსტის თარგმნა %1-ში."
 
 #: core/kaichatcommandlineparser.cpp:128
 #, kde-format
 msgctxt "@info Question sent to the AI model"
 msgid "Correct the spelling and grammar of this text."
-msgstr ""
+msgstr "ამ ტექსტის მართლწერისა და გრამატიკის შესწორება."
 
 #: core/kaichatexportchatasmarkdownjob.cpp:23
 #, kde-format
@@ -364,61 +360,61 @@ msgstr "მიმდინარე დრო და თარიღია: %1"
 #, kde-format
 msgctxt "@info"
 msgid "Summarize: %1"
-msgstr ""
+msgstr "შეჯამება: %1"
 
 #: runner/kaichatrunner.cpp:73
 #, kde-format
 msgctxt "@info"
 msgid "Summarize the text in Quick Ask"
-msgstr ""
+msgstr "ტექსტის შეჯამება სწრაფ კითხვაში"
 
 #: runner/kaichatrunner.cpp:74
-#, fuzzy, kde-format
-#| msgctxt "@info Question sent to the AI model"
-#| msgid "Summarize this document."
+#, kde-format
 msgctxt "@info Question sent to the AI model"
 msgid ""
 "Summarize this text:\n"
 "\n"
 "%1"
-msgstr "დოკუმენტის შეჯამება."
+msgstr ""
+"ამ ტექსტის შეჯამება:\n"
+"\n"
+"%1"
 
 #: runner/kaichatrunner.cpp:78
 #, kde-format
 msgctxt "@info"
 msgid "Explain: %1"
-msgstr ""
+msgstr "ახსნა: %1"
 
 #: runner/kaichatrunner.cpp:79
-#, fuzzy, kde-format
-#| msgctxt "@info:shell"
-#| msgid "Open Quick Ask"
+#, kde-format
 msgctxt "@info"
 msgid "Explain the code in Quick Ask"
-msgstr "სწრაფი კითხვის გახსნა"
+msgstr "კოდის ახსნა სწრაფ კითხვაში"
 
 #: runner/kaichatrunner.cpp:80
-#, fuzzy, kde-format
-#| msgctxt "@info Question sent to the AI model"
-#| msgid "Explain what this code does."
+#, kde-format
 msgctxt "@info Question sent to the AI model"
 msgid ""
 "Explain what this code does:\n"
 "\n"
 "%1"
-msgstr "ახსნა, რას აკეთებს ეს კოდი."
+msgstr ""
+"ახსნა, რას აკეთებს ეს კოდი:\n"
+"\n"
+"%1"
 
 #: runner/kaichatrunner.cpp:85
 #, kde-format
 msgctxt "@info"
 msgid "Translate this text into %2: %1"
-msgstr ""
+msgstr "ამ ტექსტის თარგმნა %2-ში: %1"
 
 #: runner/kaichatrunner.cpp:86
 #, kde-format
 msgctxt "@info"
 msgid "Translate this text in Quick Ask"
-msgstr ""
+msgstr "ამ ტექსტის თარგმნა სწრაფ კითხვაში"
 
 #: runner/kaichatrunner.cpp:87
 #, kde-format
@@ -428,18 +424,21 @@ msgid ""
 "\n"
 " %1"
 msgstr ""
+"ამ ტექსტის თარგმნა %2-ში:\n"
+"\n"
+" %1"
 
 #: runner/kaichatrunner.cpp:91
 #, kde-format
 msgctxt "@info"
 msgid "Fix: %1"
-msgstr ""
+msgstr "გასწორება: %1"
 
 #: runner/kaichatrunner.cpp:92
 #, kde-format
 msgctxt "@info"
 msgid "Correct the spelling and grammar of this text"
-msgstr ""
+msgstr "ამ ტექსტის მართლწერისა და გრამატიკის შესწორება"
 
 #: runner/kaichatrunner.cpp:93
 #, kde-format
@@ -449,33 +448,33 @@ msgid ""
 "\n"
 "%1"
 msgstr ""
+"ამ ტექსტის მართლწერისა და გრამატიკის შესწორება:\n"
+"\n"
+"%1"
 
 #: runner/kaichatrunner.cpp:98
-#, fuzzy, kde-format
-#| msgid "KAIChat"
+#, kde-format
 msgctxt "@info"
 msgid "Ask KAIChat: %1"
-msgstr "KAIChat"
+msgstr "ჰკითხეთ KAIChat-ს: %1"
 
 #: runner/kaichatrunner.cpp:98
-#, fuzzy, kde-format
-#| msgctxt "@info:shell"
-#| msgid "Open Quick Ask"
+#, kde-format
 msgctxt "@info"
 msgid "Open the answer in Quick Ask"
-msgstr "სწრაფი კითხვის გახსნა"
+msgstr "პასუხის გახსნა სწრაფ კითხვაში"
 
 #: runner/kaichatrunner.cpp:104
 #, kde-format
 msgctxt "@info"
 msgid "Ask in a new KAIChat chat: %1"
-msgstr ""
+msgstr "კითხვა KAIChat-ის ახალ ჩატში: %1"
 
 #: runner/kaichatrunner.cpp:105
 #, kde-format
 msgctxt "@info"
 msgid "Open KAIChat main window"
-msgstr ""
+msgstr "KAIChat-ის მთავარი ფანჯრის გახსნა"
 
 #: widgets/configure/kaichatconfigureaccessibilitytabwidget.cpp:24
 #, kde-format
