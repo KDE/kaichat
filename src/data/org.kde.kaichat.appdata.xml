@@ -133,6 +133,7 @@
       <caption xml:lang="ca">Finestra principal del KAIChat.</caption>
       <caption xml:lang="ca-valencia">Finestra principal de KAIChat.</caption>
       <caption xml:lang="cs">Hlavní okno KAIChatu.</caption>
+      <caption xml:lang="de">Hauptfenster von KAIChat.</caption>
       <caption xml:lang="es">Ventana principal de KAIChat</caption>
       <caption xml:lang="fi">KAIChatin pääikkuna.</caption>
       <caption xml:lang="he">חלון KAIChat הראשי.</caption>
@@ -159,6 +160,7 @@
           <li>Add Purpose plugin</li>
           <li xml:lang="ca">Afegeix el connector Purpose</li>
           <li xml:lang="cs">Přidán modul Purpose</li>
+          <li xml:lang="es">Añadir complemento para Purpose.</li>
           <li xml:lang="ka">დაემატა დანიშნულების დამატება</li>
           <li xml:lang="nl">Doel-plug-in toevoegen</li>
           <li xml:lang="pt-BR">Adicionado o plugin de finalidade</li>
@@ -169,6 +171,7 @@
           <li>Add runner plugin</li>
           <li xml:lang="ca">Afegeix el connector «runner»</li>
           <li xml:lang="cs">Přidán modul runner</li>
+          <li xml:lang="es">Añadir complemento del lanzador.</li>
           <li xml:lang="ka">დაემატა გამშვები დამატება</li>
           <li xml:lang="nl">Runner-plug-in toevoegen</li>
           <li xml:lang="pt-BR">Adicionado plugin de execução</li>
@@ -215,6 +218,7 @@
           <li xml:lang="ca-valencia">Permet definir un servidor MCP des de «registry.modelcontextprotocol.io»</li>
           <li xml:lang="cs">Umožněno definovat server MCP pomocí registru registry.modelcontextprotocol.io</li>
           <li xml:lang="es">Permitir definición de servidor MCP desde registry.modelcontextprotocol.io</li>
+          <li xml:lang="fi">Sallitaan määrittää MCP-palvelin registry.modelcontextprotocol.io:sta</li>
           <li xml:lang="he">מתן אפשרות להגדיר שרת MCP מ־registry.modelcontextprotocol.io</li>
           <li xml:lang="it">Consente di definire un server MCP da registry.modelcontextprotocol.io</li>
           <li xml:lang="ka">MCP სერვერის აღწერის დაშვება registry.modelcontextprotocol.io-დან</li>
@@ -233,6 +237,7 @@
           <li xml:lang="ca-valencia">Permet definir una llista de models si la instància no els proporciona.</li>
           <li xml:lang="cs">Povoleno definovat seznam modelů, pokud je instance neposkytuje.</li>
           <li xml:lang="es">Permitir definición de lista de modelos cuando la instancia no los proporciona.</li>
+          <li xml:lang="fi">Sallitaan määrittää malliluettelo, ellei ilmentymä tarjoa sitä.</li>
           <li xml:lang="he">מתן אפשרות להגדיר רשימת מודלים כאשר עותק לא מספק אותם.</li>
           <li xml:lang="it">Consente di definire un elenco di modelli quando l'istanza non li fornisce.</li>
           <li xml:lang="ka">დაშვება, განისაზღვროს მოდელების სია, როცა მას გაშვებული ასლი არ გაწვდით.</li>
@@ -251,6 +256,7 @@
           <li xml:lang="ca-valencia">Afig la implementació de servidors MCP</li>
           <li xml:lang="cs">Přidána podpora serveru MCP.</li>
           <li xml:lang="es">Añadir compatibilidad con servidor MCP</li>
+          <li xml:lang="fi">Lisätty MCP-palvelintuki</li>
           <li xml:lang="he">נוספה תמיכה בשרתי MCP.</li>
           <li xml:lang="it">Aggiunge il supporto per il server MCP</li>
           <li xml:lang="ka">დაემატა MCP სერვერის მხარდაჭერა</li>
@@ -269,6 +275,7 @@
           <li xml:lang="ca-valencia">Afig la implementació de veu a text</li>
           <li xml:lang="cs">Přidána podpora převodu řeči na text</li>
           <li xml:lang="es">Se ha implementado el uso de voz a texto.</li>
+          <li xml:lang="fi">Lisätty puheentunnistustuki</li>
           <li xml:lang="he">נוספה תמיכה בהקראה</li>
           <li xml:lang="it">Aggiunge il supporto per il riconoscimento vocale</li>
           <li xml:lang="ka">დაემატა საუბრის ტექსტში გადაყვანის მხარდაჭერა</li>
