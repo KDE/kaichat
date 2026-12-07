@@ -4,20 +4,21 @@
 # This file is distributed under the same license as the kaichat package.
 # SPDX-FileCopyrightText: 2025 oneway <onewayme001@posteo.de>
 # SPDX-FileCopyrightText: 2026 Frank Steinmetzger <dev-kde@felsenfleischer.de>
+# SPDX-FileCopyrightText: 2026 Philipp Kiemle <l10n.daphipz@fastmail.de>
 msgid ""
 msgstr ""
 "Project-Id-Version: kaichat\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-05 01:08+0000\n"
-"PO-Revision-Date: 2026-05-09 12:31+0200\n"
-"Last-Translator: Frank Steinmetzger <dev-kde@felsenfleischer.de>\n"
+"PO-Revision-Date: 2026-12-04 20:17+0100\n"
+"Last-Translator: Philipp Kiemle <l10n.daphipz@fastmail.de>\n"
 "Language-Team: German <kde-i18n-de@kde.org>\n"
 "Language: de\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"X-Generator: Lokalize 26.04.0\n"
+"X-Generator: Lokalize 26.08.3\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -138,10 +139,9 @@ msgid ""
 msgstr ""
 
 #: core/kaichatcommandlineparser.cpp:42
-#, fuzzy, kde-format
-#| msgid "Chat Name"
+#, kde-format
 msgid "Prompt Name"
-msgstr "Name der Unterhaltung"
+msgstr "Prompt-Name"
 
 #: core/kaichatcommandlineparser.cpp:46
 #, kde-format
@@ -210,25 +210,25 @@ msgstr "Ollama-Programm starten"
 #, kde-format
 msgctxt "@info:shell"
 msgid "Replace an existing instance."
-msgstr ""
+msgstr "Eine bestehende Instanz ersetzen."
 
 #: core/kaichatcommandlineparser.cpp:67
 #, kde-format
 msgctxt "@info:shell"
 msgid "Chat file to import"
-msgstr ""
+msgstr "Zu importierende Unterhaltungsdatei"
 
 #: core/kaichatcommandlineparser.cpp:120
 #, kde-format
 msgctxt "@info Question sent to the AI model"
 msgid "Summarize this document."
-msgstr ""
+msgstr "Fasse dieses Dokument zusammen."
 
 #: core/kaichatcommandlineparser.cpp:122
 #, kde-format
 msgctxt "@info Question sent to the AI model"
 msgid "Explain what this code does."
-msgstr ""
+msgstr "Erkläre, was dieser Code tut."
 
 #: core/kaichatcommandlineparser.cpp:125
 #, kde-format
@@ -245,7 +245,7 @@ msgstr ""
 #: core/kaichatexportchatasmarkdownjob.cpp:23
 #, kde-format
 msgid "Markdown"
-msgstr ""
+msgstr "Markdown"
 
 #: core/kaichatexportchatasmarkdownjob.cpp:37
 #: core/kaichatexportchataspdfjob.cpp:60 core/kaichatexportchatastextjob.cpp:38
@@ -280,7 +280,7 @@ msgstr ""
 #: core/kaichatexportchataspdfjob.cpp:27
 #, kde-format
 msgid "Pdf"
-msgstr ""
+msgstr "PDF"
 
 #: core/kaichatexportchatastextjob.cpp:24
 #, kde-format
@@ -288,17 +288,14 @@ msgid "Text"
 msgstr "Text"
 
 #: kcm/kcmautogeneratetext.cpp:27
-#, fuzzy, kde-format
-#| msgctxt "@title Instances page name"
-#| msgid "Instances"
+#, kde-format
 msgid "Instances"
 msgstr "Instanzen"
 
 #: kcm/kcmautogeneratetext.cpp:32
-#, fuzzy, kde-format
-#| msgid "Add Mardown support."
+#, kde-format
 msgid "MCP Server"
-msgstr "Markdown-Unterstützung hinzugefügt."
+msgstr "MCP-Server"
 
 #: plugins/text/sharetext/purposemenuwidget.cpp:20
 #, kde-format
@@ -452,11 +449,10 @@ msgid ""
 msgstr ""
 
 #: runner/kaichatrunner.cpp:98
-#, fuzzy, kde-format
-#| msgid "KAIChat"
+#, kde-format
 msgctxt "@info"
 msgid "Ask KAIChat: %1"
-msgstr "KAIChat"
+msgstr "KAIChat fragen: %1"
 
 #: runner/kaichatrunner.cpp:98
 #, fuzzy, kde-format
@@ -476,19 +472,17 @@ msgstr ""
 #, kde-format
 msgctxt "@info"
 msgid "Open KAIChat main window"
-msgstr ""
+msgstr "Das Hauptfenster von KAIChat öffnen"
 
 #: widgets/configure/kaichatconfigureaccessibilitytabwidget.cpp:24
-#, fuzzy, kde-format
-#| msgctxt "@option:check"
-#| msgid "Enable Text To Speech"
+#, kde-format
 msgid "Text to Speech"
-msgstr "Sprachausgabe aktivieren"
+msgstr "Sprachausgabe"
 
 #: widgets/configure/kaichatconfigureaccessibilitytabwidget.cpp:27
 #, kde-format
 msgid "Speech to Text"
-msgstr ""
+msgstr "Sprache-zu-Text"
 
 #: widgets/configure/kaichatconfigureaccessibilitywidget.cpp:23
 #, kde-format
@@ -517,20 +511,20 @@ msgstr ""
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Copy Path"
-msgstr ""
+msgstr "Pfad kopieren"
 
 #: widgets/configure/kaichatconfigureretentionwidget.cpp:24
 #, kde-format
 msgid "Never"
-msgstr ""
+msgstr "Niemals"
 
 #: widgets/configure/kaichatconfigureretentionwidget.cpp:25
 #, kde-format
 msgctxt "Expire messages after %1"
 msgid "%v day"
 msgid_plural "%v days"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%v Tag"
+msgstr[1] "%v Tage"
 
 #: widgets/configure/kaichatconfigureretentionwidget.cpp:26
 #, fuzzy, kde-format
@@ -557,9 +551,7 @@ msgid "General"
 msgstr "Allgemein"
 
 #: widgets/configure/kaichatconfiguresettingsdialog.cpp:62
-#, fuzzy, kde-format
-#| msgctxt "@title General page name"
-#| msgid "Font"
+#, kde-format
 msgctxt "@title Font page name"
 msgid "Font"
 msgstr "Schriftart"
@@ -571,9 +563,7 @@ msgid "Instances"
 msgstr "Instanzen"
 
 #: widgets/configure/kaichatconfiguresettingsdialog.cpp:72
-#, fuzzy, kde-format
-#| msgctxt "@title Preferences page name"
-#| msgid "MCP Servers"
+#, kde-format
 msgctxt "@title MCP page name"
 msgid "MCP Servers"
 msgstr "MCP-Server"
@@ -582,7 +572,7 @@ msgstr "MCP-Server"
 #, kde-format
 msgctxt "@title Prompts and agents page name"
 msgid "Prompts & Agents"
-msgstr ""
+msgstr "Prompts & Agenten"
 
 #: widgets/configure/kaichatconfiguresettingsdialog.cpp:84
 #, kde-format
@@ -591,25 +581,19 @@ msgid "Spell Checking"
 msgstr "Rechtschreibprüfung"
 
 #: widgets/configure/kaichatconfiguresettingsdialog.cpp:88
-#, fuzzy, kde-format
-#| msgctxt "@title Preferences page name"
-#| msgid "Accessibility"
+#, kde-format
 msgctxt "@title Text To Speech page name"
 msgid "Accessibility"
 msgstr "Zugangshilfen"
 
 #: widgets/configure/kaichatconfiguresettingsdialog.cpp:93
-#, fuzzy, kde-format
-#| msgctxt "@title Instances page name"
-#| msgid "Plugins"
+#, kde-format
 msgctxt "@title Plugins page name"
 msgid "Plugins"
 msgstr "Module"
 
 #: widgets/configure/kaichatconfiguresettingsdialog.cpp:99
-#, fuzzy, kde-format
-#| msgctxt "@title Preferences page name"
-#| msgid "User Feedback"
+#, kde-format
 msgctxt "@title Preferences other page name"
 msgid "User Feedback"
 msgstr "Benutzerrückmeldung"
@@ -624,7 +608,7 @@ msgstr ""
 #, kde-format
 msgctxt "@title Privacy page name"
 msgid "Privacy"
-msgstr ""
+msgstr "Privatsphäre"
 
 #: widgets/configure/kaichatconfigurespeechtotextwidget.cpp:21
 #, fuzzy, kde-format
@@ -638,14 +622,13 @@ msgstr "Sprachausgabe aktivieren"
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "Search…"
-msgstr ""
+msgstr "Suchen …"
 
 #: widgets/databasedialog/kaichatdatabasechatwidget.cpp:47
-#, fuzzy, kde-format
-#| msgid "Chat Name"
+#, kde-format
 msgctxt "@action"
 msgid "Select Chat"
-msgstr "Name der Unterhaltung"
+msgstr "Unterhaltung auswählen"
 
 #: widgets/databasedialog/kaichatdatabasedialog.cpp:25
 #, kde-format
@@ -654,35 +637,30 @@ msgid "Debug Database"
 msgstr ""
 
 #: widgets/databasedialog/kaichatdatabaseselectchatlineedit.cpp:19
-#, fuzzy, kde-format
-#| msgid "Chat Name"
+#, kde-format
 msgctxt "@info:placeholder"
 msgid "Select Chat Name"
-msgstr "Name der Unterhaltung"
+msgstr "Namen der Unterhaltung auswählen"
 
 #: widgets/databasedialog/kaichatdatabasewidget.cpp:36
-#, fuzzy, kde-format
-#| msgid "KAIChat"
+#, kde-format
 msgid "Chat"
-msgstr "KAIChat"
+msgstr "Unterhaltung"
 
 #: widgets/databasedialog/kaichatdatabasewidget.cpp:39
 #, kde-format
 msgid "Messages"
-msgstr ""
+msgstr "Nachrichten"
 
 #: widgets/databasedialog/kaichatdatabasewidget.cpp:42
-#, fuzzy, kde-format
-#| msgctxt "@action"
-#| msgid "Search in Database…"
+#, kde-format
 msgid "Messages in Database"
-msgstr "In Datenbank suchen …"
+msgstr "Nachrichten in der Datenbank"
 
 #: widgets/databasedialog/kaichatdatabasewidget.cpp:45
-#, fuzzy, kde-format
-#| msgid "Message"
+#, kde-format
 msgid "Messages JSON"
-msgstr "Nachricht"
+msgstr "Nachrichten-JSON"
 
 #: widgets/databasedialog/kaichatdatabasewidget.cpp:48
 #, kde-format
@@ -710,7 +688,7 @@ msgstr "Schrift verkleinern"
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Export…"
-msgstr "Exportieren …"
+msgstr "Exportieren …"
 
 #: widgets/kaichatexportmenu.cpp:19
 #, kde-format
@@ -736,12 +714,10 @@ msgid "Export as Text…"
 msgstr "Als Text exportieren …"
 
 #: widgets/kaichatexportmenu.cpp:43
-#, fuzzy, kde-format
-#| msgctxt "@action"
-#| msgid "Export as JSON…"
+#, kde-format
 msgctxt "@action"
 msgid "Export as Pdf…"
-msgstr "Als JSON exportieren …"
+msgstr "Als PDF exportieren …"
 
 #: widgets/kaichatimportmenu.cpp:15
 #, kde-format
@@ -774,11 +750,10 @@ msgid "Show Archive"
 msgstr "Archiv anzeigen"
 
 #: widgets/kaichatmainwindow.cpp:161
-#, fuzzy, kde-format
-#| msgid "New Chat Title"
+#, kde-format
 msgctxt "@action"
 msgid "New Chat"
-msgstr "Titel der neuen Unterhaltung"
+msgstr "Neue Unterhaltung"
 
 #: widgets/kaichatmainwindow.cpp:163
 #, fuzzy, kde-format
@@ -801,12 +776,10 @@ msgid "Open Quick Ask…"
 msgstr "Schnellfrage öffnen …"
 
 #: widgets/kaichatmainwindow.cpp:258
-#, fuzzy, kde-format
-#| msgctxt "@title:window"
-#| msgid "Export Chats"
+#, kde-format
 msgctxt "@title:window"
 msgid "Export Failed"
-msgstr "Unterhaltungen exportieren"
+msgstr "Export fehlgeschlagen"
 
 #: widgets/kaichatmainwindow.cpp:339
 #, kde-format
@@ -843,15 +816,13 @@ msgstr "Das Herunterladen des Modells ist abgeschlossen"
 #: widgets/kaichatmainwindow.cpp:493
 #, kde-format
 msgid "Model %1 was downloaded."
-msgstr ""
+msgstr "Modell %1 wurde heruntergeladen."
 
 #: widgets/kaichatmainwindow.cpp:509
-#, fuzzy, kde-format
-#| msgctxt "@info:shell"
-#| msgid "Import Chat"
+#, kde-format
 msgctxt "@title:window"
 msgid "Import Failed"
-msgstr "Unterhaltungen importieren"
+msgstr "Import fehlgeschlagen"
 
 #: widgets/kaichatnotificatifieritem.cpp:21
 #, kde-format
