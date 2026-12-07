@@ -133,6 +133,7 @@
       <caption xml:lang="ca">Finestra principal del KAIChat.</caption>
       <caption xml:lang="ca-valencia">Finestra principal de KAIChat.</caption>
       <caption xml:lang="cs">Hlavní okno KAIChatu.</caption>
+      <caption xml:lang="de">Hauptfenster von KAIChat.</caption>
       <caption xml:lang="es">Ventana principal de KAIChat</caption>
       <caption xml:lang="fi">KAIChatin pääikkuna.</caption>
       <caption xml:lang="he">חלון KAIChat הראשי.</caption>
@@ -162,6 +163,7 @@
           <li xml:lang="ca-valencia">Permet definir un servidor MCP des de «registry.modelcontextprotocol.io»</li>
           <li xml:lang="cs">Umožněno definovat server MCP pomocí registru registry.modelcontextprotocol.io</li>
           <li xml:lang="es">Permitir definición de servidor MCP desde registry.modelcontextprotocol.io</li>
+          <li xml:lang="fi">Sallitaan määrittää MCP-palvelin registry.modelcontextprotocol.io:sta</li>
           <li xml:lang="it">Consente di definire un server MCP da registry.modelcontextprotocol.io</li>
           <li xml:lang="ka">registry.modelcontextprotocol.io-დან MCP სერვერის აღწერის დაშვება</li>
           <li xml:lang="nl">Maakt het mogelijk om een ​​MCP-server te definiëren vanuit registry.modelcontextprotocol.io</li>
@@ -177,6 +179,7 @@
           <li xml:lang="ca-valencia">Permet definir una llista de models si la instància no els proporciona.</li>
           <li xml:lang="cs">Povoleno definovat seznam modelů, pokud je instance neposkytuje.</li>
           <li xml:lang="es">Permitir definición de lista de modelos cuando la instancia no los proporciona.</li>
+          <li xml:lang="fi">Sallitaan määrittää malliluettelo, ellei ilmentymä tarjoa sitä.</li>
           <li xml:lang="it">Consente di definire un elenco di modelli quando l'istanza non li fornisce.</li>
           <li xml:lang="ka">მოდელების სიის აღწერის დაშვება როცა გაშვებული ასლი მას არ გაწოდებთ.</li>
           <li xml:lang="nl">Maakt het mogelijk om een ​​lijst met modellen te definiëren wanneer een instantie deze niet zelf aanlevert.</li>
@@ -192,6 +195,7 @@
           <li xml:lang="ca-valencia">Afig la implementació de servidors MCP</li>
           <li xml:lang="cs">Přidána podpora serveru MCP.</li>
           <li xml:lang="es">Añadir compatibilidad con servidor MCP</li>
+          <li xml:lang="fi">Lisätty MCP-palvelintuki</li>
           <li xml:lang="it">Aggiunge il supporto per il server MCP</li>
           <li xml:lang="ka">დაემატა MCP სერვერის მხარდაჭერა</li>
           <li xml:lang="nl">Ondersteuning voor MCP-server toevoegen</li>
@@ -207,6 +211,7 @@
           <li xml:lang="ca-valencia">Afig la implementació de veu a text</li>
           <li xml:lang="cs">Přidána podpora převodu řeči na text</li>
           <li xml:lang="es">Se ha implementado el uso de voz a texto.</li>
+          <li xml:lang="fi">Lisätty puheentunnistustuki</li>
           <li xml:lang="it">Aggiunge il supporto per il riconoscimento vocale</li>
           <li xml:lang="ka">დაემატა საუბრის ამოცნობის მხარდაჭერა</li>
           <li xml:lang="nl">Ondersteuning voor spraak naar tekst toevoegen</li>
