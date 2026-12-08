@@ -33,7 +33,7 @@ repos:
       args: ["--style=file:.clang-format-pre-commit"]
  - repo: https://github.com/astral-sh/ruff-pre-commit
   # Ruff version.
-   rev: v0.17.4
+   rev: v0.17.6
    hooks:
     # Run the linter.
     - id: ruff
@@ -49,13 +49,13 @@ repos:
    hooks:
     - id: gersemi
  - repo: https://github.com/DavidAnson/markdownlint-cli2
-   rev: v0.24.0
+   rev: v0.24.2
    hooks:
     - id: markdownlint-cli2
       files: \.(md|mdown|markdown)$
       language_version: lts
  - repo: https://github.com/scop/pre-commit-shfmt
-   rev: v3.14.1-1
+   rev: v3.15.0-1
    hooks:
     - id: shfmt
  - repo: https://github.com/shellcheck-py/shellcheck-py
