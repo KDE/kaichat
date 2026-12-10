@@ -18,7 +18,6 @@ target_sources(
 
 target_link_libraries(
     krunner_kaichat
-    Qt::Gui
     KF6::Runner
     KF6::I18n
     KF6::KIOGui

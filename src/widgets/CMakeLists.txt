@@ -113,7 +113,6 @@ target_link_libraries(
     KF6::I18n
     KF6::WindowSystem
     KF6::StatusNotifierItem
-    KF6::KIOCore
     KF6::SonnetUi
     KF6::Notifications
     KF6::NotifyConfig
@@ -121,7 +120,6 @@ target_link_libraries(
     KF6::TextEditTextToSpeech
     KF6::SyntaxHighlighting
     KF6::TextCustomEditor
-    KF6::TextAutoGenerateTextMcpProtocolWidgets
     libkaichatcore
 )
 
