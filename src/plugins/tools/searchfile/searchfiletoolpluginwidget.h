@@ -4,19 +4,19 @@
   SPDX-License-Identifier: GPL-2.0-or-later
 */
 #pragma once
-#include <QWidget>
+#include "directorytoolpluginwidget.h"
 namespace TextAutoGenerateText
 {
 class TextAutoGenerateToolPluginConfigureWidget;
 class TextAutoGenerateTextToolPlugin;
 }
-class SearchFileToolPluginWidget : public QWidget
+class SearchFileToolPluginWidget : public DirectoryToolPluginWidget
 {
     Q_OBJECT
 public:
     explicit SearchFileToolPluginWidget(TextAutoGenerateText::TextAutoGenerateTextToolPlugin *plugin, QWidget *parent = nullptr);
     ~SearchFileToolPluginWidget() override;
 
-private:
-    TextAutoGenerateText::TextAutoGenerateToolPluginConfigureWidget *const mConfigureWidget;
+    void load();
+    void save();
 };

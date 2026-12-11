@@ -21,4 +21,8 @@ target_sources(
         searchfiletoolutils.h
         searchfiletoolutils.cpp
 )
-target_link_libraries(textautogeneratetext_searchfileplugin KF6::TextAutoGenerateText)
+target_link_libraries(
+    textautogeneratetext_searchfileplugin
+    KF6::TextAutoGenerateText
+    kaichattoolplugincommon
+)

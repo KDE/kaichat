@@ -10,4 +10,6 @@ namespace SearchFileToolUtils
 {
 [[nodiscard]] QString propertyPattern();
 [[nodiscard]] QString propertyRootDirectory();
+[[nodiscard]] QString rootDirectory();
+void setRootDirectory(const QString &directory);
 };

@@ -4,22 +4,30 @@
   SPDX-License-Identifier: GPL-2.0-or-later
 */
 #include "searchfiletoolpluginwidget.h"
+#include "searchfiletoolutils.h"
+#include <KLocalizedString>
+#include <QDir>
 #include <QVBoxLayout>
 #include <TextAutoGenerateText/TextAutoGenerateToolPluginConfigureWidget>
 using namespace Qt::Literals::StringLiterals;
 SearchFileToolPluginWidget::SearchFileToolPluginWidget(TextAutoGenerateText::TextAutoGenerateTextToolPlugin *plugin, QWidget *parent)
-    : QWidget{parent}
-    , mConfigureWidget(new TextAutoGenerateText::TextAutoGenerateToolPluginConfigureWidget(plugin, this))
+    : DirectoryToolPluginWidget(plugin,
+                                i18nc("@label:textbox", "Root directory:"),
+                                i18nc("@info:tooltip", "The model can only search in this directory and its subdirectories"),
+                                parent)
 {
-    auto mainLayout = new QVBoxLayout(this);
-    mainLayout->setObjectName(u"mainLayout"_s);
-    mainLayout->setContentsMargins({});
-
-    mConfigureWidget->setObjectName(u"mConfigureWidget"_s);
-    mainLayout->addWidget(mConfigureWidget);
-    mainLayout->addStretch(1);
 }
 
 SearchFileToolPluginWidget::~SearchFileToolPluginWidget() = default;
 
+void SearchFileToolPluginWidget::load()
+{
+    setDirectory(SearchFileToolUtils::rootDirectory());
+}
+
+void SearchFileToolPluginWidget::save()
+{
+    const QString dir = directory();
+    SearchFileToolUtils::setRootDirectory(dir.isEmpty() ? QDir::homePath() : dir);
+}
 #include "moc_searchfiletoolpluginwidget.cpp"
