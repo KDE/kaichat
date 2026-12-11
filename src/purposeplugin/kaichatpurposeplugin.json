@@ -3,6 +3,7 @@
         "Authors": [
             {
                 "Name": "Laurent Montel",
+                "Name[ar]": "لوران مونتال",
                 "Name[ca]": "Laurent Montel",
                 "Name[cs]": "Laurent Montel",
                 "Name[de]": "Laurent Montel",
@@ -19,6 +20,7 @@
         ],
         "Category": "Utilities",
         "Description": "Share via KAIChat",
+        "Description[ar]": "شارك عبر كتشات",
         "Description[ca]": "Comparteix mitjançant el KAIChat",
         "Description[cs]": "Sdílet přes KAIChat",
         "Description[es]": "Compartir mediante KAIChat",
@@ -33,6 +35,7 @@
         "Icon": "kaichat",
         "License": "LGPL",
         "Name": "KAIChat",
+        "Name[ar]": "كتشات",
         "Name[ca]": "KAIChat",
         "Name[cs]": "KAIChat",
         "Name[de]": "KAIChat",

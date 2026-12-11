@@ -3,6 +3,7 @@
         "Authors": [
             {
                 "Name": "Laurent Montel",
+                "Name[ar]": "لوران مونتال",
                 "Name[ca]": "Laurent Montel",
                 "Name[cs]": "Laurent Montel",
                 "Name[de]": "Laurent Montel",
@@ -19,6 +20,7 @@
         ],
         "Category": "Utilities",
         "Description": "Correct spelling and grammar with KAIChat",
+        "Description[ar]": "صحّح الإملاء والنحو باستخدام كتشات",
         "Description[ca]": "Corregeix l'ortografia i la gramàtica amb el KAIChat",
         "Description[cs]": "Opravit pravopis a gramatiku pomocí KAIChatu",
         "Description[es]": "Corregir ortografía y gramática con KAIChat",
@@ -33,6 +35,7 @@
         "Icon": "kaichat",
         "License": "LGPL",
         "Name": "KAIChat Fix Text",
+        "Name[ar]": "تصحيح النص باستخدام كتشات",
         "Name[ca]": "Corregeix text del KAIChat",
         "Name[cs]": "Oprava textu KAIChat",
         "Name[es]": "KAIChat: corregir texto",

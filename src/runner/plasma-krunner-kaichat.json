@@ -4,6 +4,7 @@
             {
                 "Email": "montel@kde.org",
                 "Name": "Laurent Montel",
+                "Name[ar]": "لوران مونتال",
                 "Name[ca]": "Laurent Montel",
                 "Name[cs]": "Laurent Montel",
                 "Name[de]": "Laurent Montel",
@@ -19,6 +20,7 @@
             }
         ],
         "Description": "Ask a question to KAIChat",
+        "Description[ar]": "اطرح سؤالًا على كتشات",
         "Description[ca]": "Pregunta una qüestió al KAIChat",
         "Description[cs]": "Položte otázku KAIChatu",
         "Description[de]": "Eine Frage an KAIChat stellen",
@@ -35,6 +37,7 @@
         "Icon": "kaichat",
         "License": "LGPL",
         "Name": "KAIChat",
+        "Name[ar]": "كتشات",
         "Name[ca]": "KAIChat",
         "Name[cs]": "KAIChat",
         "Name[de]": "KAIChat",

@@ -3,6 +3,7 @@
         "Authors": [
             {
                 "Name": "Laurent Montel",
+                "Name[ar]": "لوران مونتال",
                 "Name[ca]": "Laurent Montel",
                 "Name[cs]": "Laurent Montel",
                 "Name[de]": "Laurent Montel",
@@ -19,6 +20,7 @@
         ],
         "Category": "Utilities",
         "Description": "Translate with KAIChat",
+        "Description[ar]": "ترجم باستخدام كتشات",
         "Description[ca]": "Tradueix amb el KAIChat",
         "Description[cs]": "Přeložit pomocí KAIChat",
         "Description[es]": "Traducir con KAIChat",
@@ -33,6 +35,7 @@
         "Icon": "kaichat",
         "License": "LGPL",
         "Name": "KAIChat Translate",
+        "Name[ar]": "ترجمة باستخدام كتشات",
         "Name[ca]": "Traducció del KAIChat",
         "Name[cs]": "Překlad KAIChat",
         "Name[es]": "KAIChat: traducir",

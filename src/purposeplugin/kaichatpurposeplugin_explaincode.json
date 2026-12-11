@@ -3,6 +3,7 @@
         "Authors": [
             {
                 "Name": "Laurent Montel",
+                "Name[ar]": "لوران مونتال",
                 "Name[ca]": "Laurent Montel",
                 "Name[cs]": "Laurent Montel",
                 "Name[de]": "Laurent Montel",
@@ -19,6 +20,7 @@
         ],
         "Category": "Utilities",
         "Description": "Explain code with KAIChat",
+        "Description[ar]": "اشرح الشيفرة باستخدام كتشات",
         "Description[ca]": "Explica un codi amb el KAIChat",
         "Description[cs]": "Vysvětlit kód pomocí KAIChatu",
         "Description[es]": "Explicar código con KAIChat",
@@ -33,6 +35,7 @@
         "Icon": "kaichat",
         "License": "LGPL",
         "Name": "KAIChat Explain Code",
+        "Name[ar]": "شرح الشيفرة باستخدام كتشات",
         "Name[ca]": "Explica un codi del KAIChat",
         "Name[cs]": "Vysvětlení kódu KAIChat",
         "Name[es]": "KAIChat: explicar código",

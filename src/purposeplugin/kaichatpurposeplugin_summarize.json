@@ -3,6 +3,7 @@
         "Authors": [
             {
                 "Name": "Laurent Montel",
+                "Name[ar]": "لوران مونتال",
                 "Name[ca]": "Laurent Montel",
                 "Name[cs]": "Laurent Montel",
                 "Name[de]": "Laurent Montel",
@@ -19,6 +20,7 @@
         ],
         "Category": "Utilities",
         "Description": "Summarize with KAIChat",
+        "Description[ar]": "لخّص باستخدام كتشات",
         "Description[ca]": "Resumeix amb el KAIChat",
         "Description[cs]": "Shrnout pomocí KAIChat",
         "Description[es]": "Resumir con KAIChat",
@@ -33,6 +35,7 @@
         "Icon": "kaichat",
         "License": "LGPL",
         "Name": "KAIChat Summarize",
+        "Name[ar]": "تلخيص باستخدام كتشات",
         "Name[ca]": "Resum del KAIChat",
         "Name[cs]": "Shrnutí KAIChat",
         "Name[es]": "KAIChat: resumir",
