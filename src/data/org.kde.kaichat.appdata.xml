@@ -158,6 +158,7 @@
       <description>
         <ul>
           <li>Add Purpose plugin</li>
+          <li xml:lang="ar">أضيف ملحق Purpose</li>
           <li xml:lang="ca">Afegeix el connector Purpose</li>
           <li xml:lang="cs">Přidán modul Purpose</li>
           <li xml:lang="es">Añadir complemento para Purpose.</li>
@@ -170,6 +171,7 @@
           <li xml:lang="tr">Purpose eklentisi ekle</li>
           <li xml:lang="uk">Додано додаток Purpose</li>
           <li>Add runner plugin</li>
+          <li xml:lang="ar">أضيف ملحق المشغّل</li>
           <li xml:lang="ca">Afegeix el connector «runner»</li>
           <li xml:lang="cs">Přidán modul runner</li>
           <li xml:lang="es">Añadir complemento del lanzador.</li>
