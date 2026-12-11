@@ -22,10 +22,15 @@ RipgrepToolPluginDialog::RipgrepToolPluginDialog(TextAutoGenerateText::TextAutoG
     mRipgrepToolPluginWidget->setObjectName(u"mRipgrepToolPluginWidget"_s);
     mainLayout->addWidget(mRipgrepToolPluginWidget);
 
-    auto button = new QDialogButtonBox(QDialogButtonBox::Close, this);
+    auto button = new QDialogButtonBox(QDialogButtonBox::Ok | QDialogButtonBox::Cancel, this);
     button->setObjectName(u"button"_s);
     mainLayout->addWidget(button);
+    connect(button, &QDialogButtonBox::accepted, this, [this]() {
+        mRipgrepToolPluginWidget->save();
+        accept();
+    });
     connect(button, &QDialogButtonBox::rejected, this, &RipgrepToolPluginDialog::reject);
+    mRipgrepToolPluginWidget->load();
 }
 
 RipgrepToolPluginDialog::~RipgrepToolPluginDialog() = default;

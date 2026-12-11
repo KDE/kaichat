@@ -26,7 +26,7 @@ RipgrepToolPlugin::RipgrepToolPlugin(QObject *parent, const QVariantList &)
     }
     {
         TextAutoGenerateText::TextAutoGenerateTextToolPluginProperty prop;
-        prop.setDescription(kli18n("The directory where to search (default: home directory)"));
+        prop.setDescription(kli18n("The directory where to search (default: configured root directory)"));
         prop.setName(RipgrepToolUtils::propertyRootDirectory());
         mProperties.append(std::move(prop));
     }

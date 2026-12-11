@@ -56,7 +56,8 @@ void RipgrepToolPluginJob::start()
     if (searchDirectory.isEmpty()) {
         qCWarning(KAICHAT_RIPGREP_LOG) << "Refused search directory:" << rootDirectory;
         const TextAutoGenerateText::TextAutoGenerateTextToolPlugin::TextToolPluginInfo info{
-            .content = i18n("Directory \"%1\" is not allowed: it must be an existing directory inside the home directory.", rootDirectory),
+            .content =
+                i18n("Directory \"%1\" is not allowed: it must be an existing directory inside \"%2\".", rootDirectory, RipgrepToolUtils::rootDirectory()),
             .messageUuid = mMessageUuid,
             .chatId = mChatId,
             .toolIdentifier = mToolIdentifier,

@@ -21,4 +21,9 @@ target_sources(
         ripgreptoolutils.h
         ripgreptoolutils.cpp
 )
-target_link_libraries(textautogeneratetext_ripgrepplugin KF6::TextAutoGenerateText)
+target_link_libraries(
+    textautogeneratetext_ripgrepplugin
+    KF6::TextAutoGenerateText
+    KF6::ConfigCore
+    KF6::KIOWidgets
+)
