@@ -1,0 +1,8 @@
+{
+    "KPlugin": {
+        "Description": "This tool plugin allows to search text in local files with ripgrep.",
+        "EnabledByDefault": false,
+        "Name": "Search Text (ripgrep)",
+        "Version": "1.0"
+    }
+}

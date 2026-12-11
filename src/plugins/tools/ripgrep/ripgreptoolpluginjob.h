@@ -1,0 +1,16 @@
+/*
+  SPDX-FileCopyrightText: 2026 Laurent Montel <montel@kde.org>
+
+  SPDX-License-Identifier: GPL-2.0-or-later
+*/
+#pragma once
+#include <TextAutoGenerateText/TextAutoGenerateTextToolPluginJob>
+class RipgrepToolPluginJob : public TextAutoGenerateText::TextAutoGenerateTextToolPluginJob
+{
+    Q_OBJECT
+public:
+    explicit RipgrepToolPluginJob(QObject *parent = nullptr);
+    ~RipgrepToolPluginJob() override;
+
+    void start() override;
+};
