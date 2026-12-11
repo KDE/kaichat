@@ -10,3 +10,8 @@ QString RipgrepToolUtils::propertyPattern()
 {
     return u"pattern"_s;
 }
+
+QString RipgrepToolUtils::rootDirectory()
+{
+    return u"rootDirectory"_s;
+}

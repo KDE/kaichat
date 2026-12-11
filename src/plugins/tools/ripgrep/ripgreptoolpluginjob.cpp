@@ -42,17 +42,21 @@ void RipgrepToolPluginJob::start()
     }
     const QStringList lst = required();
     QString pattern;
+    QString rootDirectory;
     for (const auto &resultTool : std::as_const(mToolArguments)) {
         if (resultTool.keyTool == RipgrepToolUtils::propertyPattern()) {
             pattern = resultTool.value;
             qCDebug(KAICHAT_RIPGREP_LOG) << "pattern: " << pattern;
         }
+        if (resultTool.keyTool == RipgrepToolUtils::rootDirectory()) {
+            rootDirectory = resultTool.value;
+            qCDebug(KAICHAT_RIPGREP_LOG) << "rootDirectory: " << rootDirectory;
+        }
     }
 
     auto proc = new QProcess(this);
     QStringList args{u"--line-number"_s, u"--max-count=20"_s, u"--max-columns=300"_s, u"--no-heading"_s};
-    // TODO use the configured root directory
-    args << u"--"_s << pattern << QDir::homePath();
+    args << u"--"_s << pattern << (rootDirectory.isEmpty() ? QDir::homePath() : rootDirectory);
     proc->setStandardInputFile(QProcess::nullDevice());
     connect(proc, &QProcess::finished, this, [this, proc](int exitCode) {
         QString out;

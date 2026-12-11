@@ -9,4 +9,5 @@
 namespace RipgrepToolUtils
 {
 [[nodiscard]] QString propertyPattern();
+[[nodiscard]] QString rootDirectory();
 };
