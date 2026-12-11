@@ -4,14 +4,8 @@
   SPDX-License-Identifier: GPL-2.0-or-later
 */
 #pragma once
-#include <QWidget>
-namespace TextAutoGenerateText
-{
-class TextAutoGenerateToolPluginConfigureWidget;
-class TextAutoGenerateTextToolPlugin;
-}
-class KUrlRequester;
-class RipgrepToolPluginWidget : public QWidget
+#include "directorytoolpluginwidget.h"
+class RipgrepToolPluginWidget : public DirectoryToolPluginWidget
 {
     Q_OBJECT
 public:
@@ -20,8 +14,4 @@ public:
 
     void load();
     void save();
-
-private:
-    TextAutoGenerateText::TextAutoGenerateToolPluginConfigureWidget *const mConfigureWidget;
-    KUrlRequester *const mRootDirectory;
 };

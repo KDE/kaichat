@@ -25,5 +25,5 @@ target_link_libraries(
     textautogeneratetext_ripgrepplugin
     KF6::TextAutoGenerateText
     KF6::ConfigCore
-    KF6::KIOWidgets
+    kaichattoolplugincommon
 )

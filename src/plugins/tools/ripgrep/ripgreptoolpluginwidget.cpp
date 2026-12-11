@@ -6,46 +6,26 @@
 #include "ripgreptoolpluginwidget.h"
 #include "ripgreptoolutils.h"
 #include <KLocalizedString>
-#include <KUrlRequester>
 #include <QDir>
-#include <QFormLayout>
-#include <QVBoxLayout>
-#include <TextAutoGenerateText/TextAutoGenerateToolPluginConfigureWidget>
-using namespace Qt::Literals::StringLiterals;
 RipgrepToolPluginWidget::RipgrepToolPluginWidget(TextAutoGenerateText::TextAutoGenerateTextToolPlugin *plugin, QWidget *parent)
-    : QWidget{parent}
-    , mConfigureWidget(new TextAutoGenerateText::TextAutoGenerateToolPluginConfigureWidget(plugin, this))
-    , mRootDirectory(new KUrlRequester(this))
+    : DirectoryToolPluginWidget(plugin,
+                                i18nc("@label:textbox", "Root directory:"),
+                                i18nc("@info:tooltip", "The model can only search in this directory and its subdirectories"),
+                                parent)
 {
-    auto mainLayout = new QVBoxLayout(this);
-    mainLayout->setObjectName(u"mainLayout"_s);
-    mainLayout->setContentsMargins({});
-
-    mConfigureWidget->setObjectName(u"mConfigureWidget"_s);
-    mainLayout->addWidget(mConfigureWidget);
-
-    auto formLayout = new QFormLayout;
-    formLayout->setObjectName(u"formLayout"_s);
-    mainLayout->addLayout(formLayout);
-
-    mRootDirectory->setObjectName(u"mRootDirectory"_s);
-    mRootDirectory->setMode(KFile::Directory | KFile::ExistingOnly | KFile::LocalOnly);
-    mRootDirectory->setToolTip(i18nc("@info:tooltip", "The model can only search in this directory and its subdirectories"));
-    formLayout->addRow(i18nc("@label:textbox", "Root directory:"), mRootDirectory);
-    mainLayout->addStretch(1);
 }
 
 RipgrepToolPluginWidget::~RipgrepToolPluginWidget() = default;
 
 void RipgrepToolPluginWidget::load()
 {
-    mRootDirectory->setUrl(QUrl::fromLocalFile(RipgrepToolUtils::rootDirectory()));
+    setDirectory(RipgrepToolUtils::rootDirectory());
 }
 
 void RipgrepToolPluginWidget::save()
 {
-    const QString directory = mRootDirectory->url().toLocalFile();
-    RipgrepToolUtils::setRootDirectory(directory.isEmpty() ? QDir::homePath() : directory);
+    const QString dir = directory();
+    RipgrepToolUtils::setRootDirectory(dir.isEmpty() ? QDir::homePath() : dir);
 }
 
 #include "moc_ripgreptoolpluginwidget.cpp"
