@@ -157,6 +157,7 @@
     <release version="1.1.0" type="snapshot">
       <description>
         <ul>
+          <li>Add Search Text Tool Plugin based on rg application</li>
           <li>Add Purpose plugin</li>
           <li xml:lang="ar">أضيف ملحق Purpose</li>
           <li xml:lang="ca">Afegeix el connector Purpose</li>
