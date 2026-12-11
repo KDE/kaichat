@@ -63,7 +63,7 @@
 >&FDLNotice;</legalnotice>
 
 <date
->2026-11-07</date>
+>2026-12-04</date>
 <releaseinfo
 ></releaseinfo>
 
@@ -87,6 +87,8 @@
 >MCP</keyword>
 <keyword
 >الخصوصيّة</keyword>
+<keyword
+>مشغل.ك</keyword>
 </keywordset>
 </bookinfo>
 
@@ -435,6 +437,209 @@
 >حفظ المناقشة في قاعدة البيانات</guibutton
 >.</para>
 
+<para
+>يمكن إرفاق الملفات وتمكين الأدوات في السؤال السريع كما في محادثة عادية. عندما يُفتح بملف دون سؤال، مثلًا من مدير الملفات (انظر <xref linkend="desktop-integration"/>)، يُرفق الملف ويمكنك كتابة سؤالك قبل إرساله.</para>
+
+</sect1>
+
+<sect1 id="desktop-integration">
+<title
+>السؤال من تطبيقات أخرى</title>
+
+<para
+>لا يُوصل إلى &i18n-kapplication; من نافذته فقط. حسب طريقة بنائه وتثبيته، تفتح نقاط الدخول التالية السؤال السريع، أو محادثة جديدة، وسؤالك مملوء مسبقًا.</para>
+
+<sect2 id="krunner">
+<title
+>&krunner;</title>
+
+<para
+>في &krunner; أو بحث &plasma;، اكتب <userinput
+>ai</userinput
+> أو <userinput
+>ask</userinput
+> متبوعًا بسؤالك، مثلًا <userinput
+>ask what is the capital of Peru</userinput
+>. تُعرض نتيجتان: <guilabel
+>اسأل KAIChat</guilabel
+> يعرض الإجابة في السؤال السريع، بينما <guilabel
+>اسأل في محادثة KAIChat جديدة</guilabel
+> يفتح النافذة الرئيسة وينشئ محادثة للسؤال، بعنوان مأخوذ من بدايته.</para>
+
+<para
+>تحوّل بعض الكلمات المفتاحية الموضوعة مباشرة بعد <userinput
+>ai</userinput
+> أو <userinput
+>ask</userinput
+> بقية الاستعلام إلى طلب محدد مسبقًا، يُجاب عنه في السؤال السريع:</para>
+
+<variablelist>
+<varlistentry>
+<term
+><userinput
+>summarize</userinput
+> <replaceable
+>نص</replaceable
+></term>
+<listitem
+><para
+>لخّص النص.</para
+></listitem>
+</varlistentry>
+<varlistentry>
+<term
+><userinput
+>explain</userinput
+> <replaceable
+>شيفرة</replaceable
+></term>
+<listitem
+><para
+>اشرح ما تفعله الشيفرة.</para
+></listitem>
+</varlistentry>
+<varlistentry>
+<term
+><userinput
+>translate</userinput
+> <replaceable
+>نص</replaceable
+></term>
+<listitem
+><para
+>ترجم النص إلى لغة سطح مكتبك.</para
+></listitem>
+</varlistentry>
+<varlistentry>
+<term
+><userinput
+>fixit</userinput
+> <replaceable
+>نص</replaceable
+></term>
+<listitem
+><para
+>صحّح إملاء النص وقواعده.</para
+></listitem>
+</varlistentry>
+</variablelist>
+
+<para
+>يمكن تعطيل الملحق في إعدادات &krunner;، مثل أي ملحق بحث آخر.</para>
+
+</sect2>
+
+<sect2 id="file-manager">
+<title
+>مدير الملفات</title>
+
+<para
+>تحتوي قائمة السياق في &dolphin; وفي مديري ملفات &kde; الآخرين على قائمة فرعية <guisubmenu
+>KAIChat</guisubmenu
+> لملف واحد محدد:</para>
+
+<variablelist>
+<varlistentry>
+<term
+><guimenuitem
+>اسأل كتشات…</guimenuitem
+></term>
+<listitem
+><para
+>للملفات النصية والصور: افتح السؤال السريع مع إرفاق الملف، حتى تتمكن من كتابة سؤالك عنه.</para
+></listitem>
+</varlistentry>
+<varlistentry>
+<term
+><guimenuitem
+>لخّص المستند</guimenuitem
+></term>
+<listitem
+><para
+>للملفات النصية: اطلب ملخصًا للملف.</para
+></listitem>
+</varlistentry>
+<varlistentry>
+<term
+><guimenuitem
+>اشرح الشيفرة</guimenuitem
+></term>
+<listitem
+><para
+>لملفات المصدر (C، C++، Python، Rust، &Java;، QML، سكربتات الصدفة وغيرها): اسأل عمّا تفعله الشيفرة.</para
+></listitem>
+</varlistentry>
+</variablelist>
+
+</sect2>
+
+<sect2 id="share-menu">
+<title
+>قائمة المشاركة</title>
+
+<para
+>التطبيقات التي توفر قائمة <guimenu
+>مشاركة</guimenu
+>، مثل &kate; أو &spectacle; أو &dolphin;، تدرج &i18n-kapplication; ضمن إجراءاتها:</para>
+
+<variablelist>
+<varlistentry>
+<term
+><guimenuitem
+>اسأل كتشات…</guimenuitem
+></term>
+<listitem
+><para
+>افتح السؤال السريع مع ما تتم مشاركته.</para
+></listitem>
+</varlistentry>
+<varlistentry>
+<term
+><guimenuitem
+>لخّص باستخدام كتشات</guimenuitem
+></term>
+<listitem
+><para
+>اطلب ملخصًا.</para
+></listitem>
+</varlistentry>
+<varlistentry>
+<term
+><guimenuitem
+>اشرح الشيفرة باستخدام كتشات</guimenuitem
+></term>
+<listitem
+><para
+>اسأل عمّا تفعله الشيفرة. يُعرض للنصوص فقط.</para
+></listitem>
+</varlistentry>
+<varlistentry>
+<term
+><guimenuitem
+>ترجم باستخدام كتشات</guimenuitem
+></term>
+<listitem
+><para
+>ترجم إلى لغة سطح مكتبك. يُعرض للنصوص فقط.</para
+></listitem>
+</varlistentry>
+<varlistentry>
+<term
+><guimenuitem
+>لخّص باستخدام كتشات</guimenuitem
+></term>
+<listitem
+><para
+>صحّح الإملاء والنحو. يُعرض للنصوص فقط.</para
+></listitem>
+</varlistentry>
+</variablelist>
+
+<para
+>يُوضع الملف النصي الصغير مباشرة في السؤال؛ أما الملف الأكبر، أو الملف غير النصي، فيُرفق به بدلًا من ذلك. أما الرابط الذي لا يشير إلى ملف محلي فيُضاف إلى السؤال كما هو.</para>
+
+</sect2>
+
 </sect1>
 
 <sect1 id="import-export">
@@ -605,6 +810,16 @@
 <listitem
 ><para
 >خوادم بروتوكول سياق النموذج، التي تمنح النموذج وصولًا إلى بيانات وإجراءات خارجية. انظر <xref linkend="mcp-servers"/>.</para
+></listitem>
+</varlistentry>
+<varlistentry>
+<term
+><guilabel
+>المطالبات والوكلاء</guilabel
+></term>
+<listitem
+><para
+>مكتبتك من المطالبات والمهارات والوكلاء القابلة لإعادة الاستخدام. انظر <xref linkend="prompts-agents"/>.</para
 ></listitem>
 </varlistentry>
 <varlistentry>
@@ -908,6 +1123,83 @@
 
 </sect1>
 
+<sect1 id="prompts-agents">
+<title
+>المطالبات والمهارات والوكلاء</title>
+
+<para
+>تحتوي صفحة <guilabel
+>المطالبات والوكلاء</guilabel
+> في حوار الضبط على مكتبة من النصوص التي تريد إعادة استخدامها مع النموذج. فيها ثلاث ألسنة، <guilabel
+>المطالبات</guilabel
+> و<guilabel
+>المهارات</guilabel
+> و<guilabel
+>الوكلاء</guilabel
+>، ولكل منها حقل بحث لتصفية القائمة. استخدم قائمة السياق الخاصة بالقائمة لإضافة مدخلة أو تحريرها (النقر المزدوج يفعل الشيء نفسه) أو إزالتها.</para>
+
+<variablelist>
+<varlistentry>
+<term
+><guilabel
+>المطالبات</guilabel
+></term>
+<listitem
+><para
+>المطالبة سؤال جاهز. إلى جانب <guilabel
+>الاسم</guilabel
+> و<guilabel
+>الأيقونة</guilabel
+> و<guilabel
+>الوصف</guilabel
+>، لها <guilabel
+>فئة</guilabel
+> (مثل <guilabel
+>برمجة</guilabel
+> أو <guilabel
+>سفر</guilabel
+>)، ونص <guilabel
+>المطالبة</guilabel
+> نفسه، و<guilabel
+>إكمال الأمر</guilabel
+>، وهو الأمر القصير المستخدم لاستدعائها.</para
+></listitem>
+</varlistentry>
+<varlistentry>
+<term
+><guilabel
+>المهارات</guilabel
+></term>
+<listitem
+><para
+>تحتوي المهارة على <guilabel
+>تعليمات</guilabel
+> تخبر النموذج بكيفية تنفيذ نوع معين من المهام.</para
+></listitem>
+</varlistentry>
+<varlistentry>
+<term
+><guilabel
+>الوكلاء</guilabel
+></term>
+<listitem
+><para
+>يُعرَّف الوكيل بـ<guilabel
+>اسمه</guilabel
+> و<guilabel
+>أيقونته</guilabel
+> و<guilabel
+>وصفه</guilabel
+>.</para
+></listitem>
+</varlistentry>
+</variablelist>
+
+<para
+>تظهر هذه الصفحة فقط عندما يُبنى &i18n-kapplication; بإصدار حديث بما يكفي من مكتبة KTextAddons.</para>
+
+</sect1>
+
 <sect1 id="speech-to-text">
 <title
 >تحويل الكلام إلى نص</title>
@@ -1134,7 +1426,39 @@
 ></term>
 <listitem
 ><para
->افتح حوار السؤال السريع.</para
+>افتح حوار السؤال السريع. عند دمجه مع <option
+>--ask-message</option
+> أو <option
+>--attach</option
+> أو <option
+>--tool</option
+>، يُطرح السؤال في السؤال السريع بدل النافذة الرئيسة؛ مع <option
+>--attach</option
+> وحده، تُرفق الملفات وتكتب السؤال بنفسك.</para
+></listitem>
+</varlistentry>
+<varlistentry>
+<term
+><option
+>--prompt</option
+> <replaceable
+>الاسم</replaceable
+></term>
+<listitem
+><para
+>اطرح سؤالًا محددًا مسبقًا: <literal
+>summarize</literal
+> أو <literal
+>explain-code</literal
+> أو <literal
+>translate</literal
+> (إلى لغة سطح مكتبك) أو <literal
+>fix-text</literal
+> (تصحيح الإملاء والنحو). عند إعطاء <option
+>--ask-message</option
+> أيضًا، يوضع السؤال المحدد مسبقًا قبل الرسالة. يستخدم مدير الملفات وإجراءات قائمة المشاركة هذا الخيار، ولا يسرده <option
+>--help</option
+>.</para
 ></listitem>
 </varlistentry>
 <varlistentry>
@@ -1159,6 +1483,16 @@
 >شغّل برنامج <application
 >Ollama</application
 > المحلي.</para
+></listitem>
+</varlistentry>
+<varlistentry>
+<term
+><option
+>--replace</option
+></term>
+<listitem
+><para
+>استبدل النسخة العاملة من &i18n-kapplication; بدل تمرير الخيارات إليها. متاح فقط على الأنظمة التي تستخدم &DBus;.</para
 ></listitem>
 </varlistentry>
 <varlistentry>
@@ -1196,9 +1530,11 @@
 </variablelist>
 
 <para
->في الأنظمة التي تستخدم &DBus;، يعرض &i18n-kapplication; قيد التشغيل أيضا الواجهة <interfacename
+>على الأنظمة التي تستخدم &DBus;، تعرض نسخة &i18n-kapplication; العاملة أيضًا الواجهة <interfacename
 >org.kde.kaichat.Application</interfacename
->، التي توفر نفس العمليات كالخيارات أعلاه: سرد المحادثات، وإنشاء واحدة، والانتقال إلى واحدة، وعرض المحادثات المؤرشفة، وطرح سؤال.</para>
+>، التي توفر العمليات نفسها التي توفرها الخيارات أعلاه: سرد المحادثات وإنشاء واحدة والتبديل إلى واحدة وإظهار المحادثات المؤرشفة وطرح سؤال. يمكنها أيضًا أرشفة محادثة، بمعرّفها، واستيراد محادثة من ملف <filename class="extension"
+>.kaichat</filename
+>.</para>
 
 </chapter>
 
