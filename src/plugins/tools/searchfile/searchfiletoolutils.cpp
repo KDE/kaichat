@@ -4,8 +4,7 @@
   SPDX-License-Identifier: GPL-2.0-or-later
 */
 #include "searchfiletoolutils.h"
-#include <KConfigGroup>
-#include <KSharedConfig>
+#include "toolplugincommonutils.h"
 #include <QDir>
 
 using namespace Qt::Literals::StringLiterals;
@@ -27,17 +26,10 @@ QString SearchFileToolUtils::propertyRootDirectory()
 
 QString SearchFileToolUtils::rootDirectory()
 {
-    const KConfigGroup group(KSharedConfig::openConfig(), myConfigGroupName);
-    return group.readEntry(myRootDirectoryKey, QDir::homePath());
+    return ToolPluginCommonUtils::readDirectory(myConfigGroupName, myRootDirectoryKey, QDir::homePath());
 }
 
 void SearchFileToolUtils::setRootDirectory(const QString &directory)
 {
-    KConfigGroup group(KSharedConfig::openConfig(), myConfigGroupName);
-    group.writeEntry(myRootDirectoryKey, directory);
-#if KCONFIG_VERSION >= QT_VERSION_CHECK(6, 33, 0)
-    group.syncNow();
-#else
-    group.sync();
-#endif
+    ToolPluginCommonUtils::writeDirectory(myConfigGroupName, myRootDirectoryKey, directory);
 }

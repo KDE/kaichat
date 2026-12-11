@@ -4,12 +4,10 @@
   SPDX-License-Identifier: GPL-2.0-or-later
 */
 #include "writefiletoolutils.h"
-#include <KConfigGroup>
-#include <KSharedConfig>
+#include "toolplugincommonutils.h"
 #include <QDir>
 #include <QFileInfo>
 #include <QStandardPaths>
-#include <kconfig_version.h>
 
 using namespace Qt::Literals::StringLiterals;
 namespace
@@ -20,19 +18,12 @@ constexpr auto myOutputDirectoryKey = "OutputDirectory"_L1;
 
 QString WriteFileToolUtils::outputDirectory()
 {
-    const KConfigGroup group(KSharedConfig::openConfig(), myConfigGroupName);
-    return group.readEntry(myOutputDirectoryKey, QStandardPaths::writableLocation(QStandardPaths::DocumentsLocation));
+    return ToolPluginCommonUtils::readDirectory(myConfigGroupName, myOutputDirectoryKey, QStandardPaths::writableLocation(QStandardPaths::DocumentsLocation));
 }
 
 void WriteFileToolUtils::setOutputDirectory(const QString &directory)
 {
-    KConfigGroup group(KSharedConfig::openConfig(), myConfigGroupName);
-    group.writeEntry(myOutputDirectoryKey, directory);
-#if KCONFIG_VERSION >= QT_VERSION_CHECK(6, 33, 0)
-    group.syncNow();
-#else
-    group.sync();
-#endif
+    ToolPluginCommonUtils::writeDirectory(myConfigGroupName, myOutputDirectoryKey, directory);
 }
 
 QString WriteFileToolUtils::propertyFileName()
@@ -59,11 +50,7 @@ QString WriteFileToolUtils::outputFilePath(const QString &requestedFileName)
         return {};
     }
     const QString parentDirectory = info.dir().canonicalPath();
-    if (parentDirectory.isEmpty()) {
-        return {};
-    }
-    const QString rootPrefix = root.endsWith(u'/') ? root : root + u'/';
-    if (parentDirectory != root && !parentDirectory.startsWith(rootPrefix)) {
+    if (!ToolPluginCommonUtils::isInsideDirectory(root, parentDirectory)) {
         return {};
     }
     return QDir(parentDirectory).filePath(info.fileName());

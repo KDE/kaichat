@@ -1,0 +1,15 @@
+/*
+  SPDX-FileCopyrightText: 2026 Laurent Montel <montel@kde.org>
+
+  SPDX-License-Identifier: GPL-2.0-or-later
+*/
+#pragma once
+#include <QLatin1StringView>
+#include <QString>
+
+namespace ToolPluginCommonUtils
+{
+[[nodiscard]] QString readDirectory(QLatin1StringView groupName, QLatin1StringView key, const QString &defaultDirectory);
+void writeDirectory(QLatin1StringView groupName, QLatin1StringView key, const QString &directory);
+[[nodiscard]] bool isInsideDirectory(const QString &canonicalRoot, const QString &canonicalPath);
+};

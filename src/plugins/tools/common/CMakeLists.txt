@@ -13,6 +13,15 @@ target_sources(
     PRIVATE
         directorytoolpluginwidget.h
         directorytoolpluginwidget.cpp
+        toolplugincommonutils.h
+        toolplugincommonutils.cpp
 )
 target_include_directories(kaichattoolplugincommon PUBLIC ${CMAKE_CURRENT_SOURCE_DIR})
-target_link_libraries(kaichattoolplugincommon PUBLIC KF6::TextAutoGenerateText PRIVATE KF6::KIOWidgets)
+target_link_libraries(
+    kaichattoolplugincommon
+    PUBLIC
+        KF6::TextAutoGenerateText
+    PRIVATE
+        KF6::KIOWidgets
+        KF6::ConfigCore
+)
