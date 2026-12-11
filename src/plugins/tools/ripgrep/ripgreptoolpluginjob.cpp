@@ -8,7 +8,6 @@
 #include "kaichat_ripgrepplugin_debug.h"
 #include "ripgreptoolutils.h"
 #include <KLocalizedString>
-#include <QDir>
 #include <QProcess>
 #include <TextAddonsWidgets/ExecutableUtils>
 using namespace Qt::Literals::StringLiterals;
@@ -40,7 +39,6 @@ void RipgrepToolPluginJob::start()
         deleteLater();
         return;
     }
-    const QStringList lst = required();
     QString pattern;
     QString rootDirectory;
     for (const auto &resultTool : std::as_const(mToolArguments)) {
@@ -48,15 +46,30 @@ void RipgrepToolPluginJob::start()
             pattern = resultTool.value;
             qCDebug(KAICHAT_RIPGREP_LOG) << "pattern: " << pattern;
         }
-        if (resultTool.keyTool == RipgrepToolUtils::rootDirectory()) {
+        if (resultTool.keyTool == RipgrepToolUtils::propertyRootDirectory()) {
             rootDirectory = resultTool.value;
             qCDebug(KAICHAT_RIPGREP_LOG) << "rootDirectory: " << rootDirectory;
         }
     }
 
+    const QString searchDirectory = RipgrepToolUtils::searchDirectory(rootDirectory);
+    if (searchDirectory.isEmpty()) {
+        qCWarning(KAICHAT_RIPGREP_LOG) << "Refused search directory:" << rootDirectory;
+        const TextAutoGenerateText::TextAutoGenerateTextToolPlugin::TextToolPluginInfo info{
+            .content = i18n("Directory \"%1\" is not allowed: it must be an existing directory inside the home directory.", rootDirectory),
+            .messageUuid = mMessageUuid,
+            .chatId = mChatId,
+            .toolIdentifier = mToolIdentifier,
+            .attachementInfoList = {},
+        };
+        Q_EMIT finished(info);
+        deleteLater();
+        return;
+    }
+
     auto proc = new QProcess(this);
     QStringList args{u"--line-number"_s, u"--max-count=20"_s, u"--max-columns=300"_s, u"--no-heading"_s};
-    args << u"--"_s << pattern << (rootDirectory.isEmpty() ? QDir::homePath() : rootDirectory);
+    args << u"--"_s << pattern << searchDirectory;
     proc->setStandardInputFile(QProcess::nullDevice());
     connect(proc, &QProcess::finished, this, [this, proc](int exitCode) {
         QString out;
