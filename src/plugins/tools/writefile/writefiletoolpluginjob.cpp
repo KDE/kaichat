@@ -1,0 +1,59 @@
+/*
+  SPDX-FileCopyrightText: 2026 Laurent Montel <montel@kde.org>
+
+  SPDX-License-Identifier: GPL-2.0-or-later
+*/
+
+#include "writefiletoolpluginjob.h"
+#include "kaichat_writefileplugin_debug.h"
+#include "writefiletoolutils.h"
+#include <KLocalizedString>
+using namespace Qt::Literals::StringLiterals;
+WriteFileToolPluginJob::WriteFileToolPluginJob(QObject *parent)
+    : TextAutoGenerateText::TextAutoGenerateTextToolPluginJob{parent}
+{
+}
+
+WriteFileToolPluginJob::~WriteFileToolPluginJob() = default;
+
+void WriteFileToolPluginJob::start()
+{
+    if (!canStart()) {
+        qCWarning(KAICHAT_WRITEFILE_LOG) << " Impossible to start WriteFileToolPluginJob" << *this;
+        deleteLater();
+        return;
+    }
+    Q_EMIT toolInProgress(i18n("Writing file."));
+    QString fileName;
+    QString content;
+    for (const auto &resultTool : std::as_const(mToolArguments)) {
+        if (resultTool.keyTool == WriteFileToolUtils::propertyFileName()) {
+            fileName = resultTool.value;
+            qCDebug(KAICHAT_WRITEFILE_LOG) << "fileName: " << fileName;
+        } else if (resultTool.keyTool == WriteFileToolUtils::propertyContent()) {
+            content = resultTool.value;
+        }
+    }
+
+    QString out;
+    const QString filePath = WriteFileToolUtils::outputFilePath(fileName);
+    if (filePath.isEmpty()) {
+        qCWarning(KAICHAT_WRITEFILE_LOG) << "Refused file name:" << fileName;
+        out = i18n("File \"%1\" is not allowed: it must be inside \"%2\".", fileName, WriteFileToolUtils::outputDirectory());
+    } else {
+        // TODO write content in filePath (overwrite? append? ask confirmation?)
+        out = i18n("Write file is not implemented yet.");
+    }
+
+    const TextAutoGenerateText::TextAutoGenerateTextToolPlugin::TextToolPluginInfo info{
+        .content = std::move(out),
+        .messageUuid = mMessageUuid,
+        .chatId = mChatId,
+        .toolIdentifier = mToolIdentifier,
+        .attachementInfoList = {},
+    };
+    Q_EMIT finished(info);
+    deleteLater();
+}
+
+#include "moc_writefiletoolpluginjob.cpp"

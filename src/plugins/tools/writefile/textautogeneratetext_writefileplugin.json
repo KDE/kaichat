@@ -1,0 +1,8 @@
+{
+    "KPlugin": {
+        "Description": "This tool plugin allows to write results in a local file.",
+        "EnabledByDefault": false,
+        "Name": "Write File",
+        "Version": "1.0"
+    }
+}
