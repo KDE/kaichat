@@ -2,3 +2,4 @@
 # SPDX-License-Identifier: BSD-3-Clause
 add_subdirectory(currentdatetime)
 add_subdirectory(ripgrep)
+add_subdirectory(searchfile)

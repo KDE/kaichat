@@ -1,0 +1,70 @@
+/*
+  SPDX-FileCopyrightText: 2026 Laurent Montel <montel@kde.org>
+
+  SPDX-License-Identifier: GPL-2.0-or-later
+*/
+
+#include "searchfiletoolplugin.h"
+#include "searchfiletoolplugindialog.h"
+#include "searchfiletoolpluginjob.h"
+#include "searchfiletoolutils.h"
+#include <KLocalizedString>
+#include <KPluginFactory>
+K_PLUGIN_CLASS_WITH_JSON(SearchFileToolPlugin, "textautogeneratetext_searchfileplugin.json")
+
+using namespace Qt::Literals::StringLiterals;
+SearchFileToolPlugin::SearchFileToolPlugin(QObject *parent, const QVariantList &)
+    : TextAutoGenerateTextToolPlugin{parent}
+{
+    mToolNameId = "search_file_tool"_ba;
+    {
+        TextAutoGenerateText::TextAutoGenerateTextToolPluginProperty prop;
+        prop.setDescription(kli18n("The file name or wildcard pattern to search (for example \"*.cpp\")"));
+        prop.setName(SearchFileToolUtils::propertyPattern());
+        mProperties.append(std::move(prop));
+    }
+    {
+        TextAutoGenerateText::TextAutoGenerateTextToolPluginProperty prop;
+        prop.setDescription(kli18n("The directory where to search"));
+        prop.setName(SearchFileToolUtils::propertyRootDirectory());
+        mProperties.append(std::move(prop));
+    }
+
+    mRequired = {SearchFileToolUtils::propertyPattern()};
+}
+
+SearchFileToolPlugin::~SearchFileToolPlugin() = default;
+
+QString SearchFileToolPlugin::displayName() const
+{
+    return i18n("Search File");
+}
+
+QString SearchFileToolPlugin::description() const
+{
+    return i18n("Use this tool to search local files by name");
+}
+
+void SearchFileToolPlugin::showConfigureDialog(QWidget *parent)
+{
+    SearchFileToolPluginDialog dlg(this, parent);
+    dlg.exec();
+}
+
+TextAutoGenerateText::TextAutoGenerateTextToolPluginJob *SearchFileToolPlugin::callTool()
+{
+    return new SearchFileToolPluginJob(this);
+}
+
+QString SearchFileToolPlugin::iconName() const
+{
+    return u"document-open-folder"_s;
+}
+
+int SearchFileToolPlugin::order() const
+{
+    return 25;
+}
+
+#include "moc_searchfiletoolplugin.cpp"
+#include "searchfiletoolplugin.moc"
