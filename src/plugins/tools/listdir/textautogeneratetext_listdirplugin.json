@@ -1,0 +1,8 @@
+{
+    "KPlugin": {
+        "Description": "This tool plugin allows to list the files of a local directory.",
+        "EnabledByDefault": false,
+        "Name": "List Directory",
+        "Version": "1.0"
+    }
+}
