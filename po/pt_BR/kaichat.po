@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kaichat\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-05 01:08+0000\n"
+"POT-Creation-Date: 2026-12-12 01:07+0000\n"
 "PO-Revision-Date: 2026-12-05 05:50-0300\n"
 "Last-Translator: Marcus Gama <marcus.gama@kde.org>\n"
 "Language-Team: Brazilian Portuguese <kde-i18n-pt_BR@kde.org>\n"
@@ -354,6 +354,174 @@ msgstr "Data atual é %1"
 #, kde-format
 msgid "Current date time is %1"
 msgstr "Data e hora atual é %1"
+
+#: plugins/tools/ripgrep/ripgreptoolplugin.cpp:23
+#, fuzzy
+#| msgid "Text to Speech"
+msgid "The text to search"
+msgstr "Texto para fala"
+
+#: plugins/tools/ripgrep/ripgreptoolplugin.cpp:29
+msgid "The directory where to search (default: configured root directory)"
+msgstr ""
+
+#: plugins/tools/ripgrep/ripgreptoolplugin.cpp:41
+#, fuzzy, kde-format
+#| msgid "Speech to Text"
+msgid "Search Text"
+msgstr "Fala para texto"
+
+#: plugins/tools/ripgrep/ripgreptoolplugin.cpp:46
+#, fuzzy, kde-format
+#| msgid "Use this tool to get current date time"
+msgid "Use this tool to search text in local files"
+msgstr "Use essa ferramenta para obter a data e hora atual"
+
+#: plugins/tools/ripgrep/ripgreptoolplugindialog.cpp:17
+#, fuzzy, kde-format
+#| msgid "Configure Date Time Tool"
+msgid "Configure Search Text Tool"
+msgstr "Configurar a ferramenta de data e hora"
+
+#: plugins/tools/ripgrep/ripgreptoolpluginjob.cpp:28
+#, fuzzy, kde-format
+#| msgctxt "@action"
+#| msgid "Search in Database…"
+msgid "Searching text."
+msgstr "Pesquisar no banco de dados…"
+
+#: plugins/tools/ripgrep/ripgreptoolpluginjob.cpp:32
+#, kde-format
+msgid "rg executable not found."
+msgstr ""
+
+#: plugins/tools/ripgrep/ripgreptoolpluginjob.cpp:60
+#, kde-format
+msgid ""
+"Directory \"%1\" is not allowed: it must be an existing directory inside "
+"\"%2\"."
+msgstr ""
+
+#: plugins/tools/ripgrep/ripgreptoolpluginjob.cpp:84
+#, kde-format
+msgid "(Result truncated)"
+msgstr ""
+
+#: plugins/tools/ripgrep/ripgreptoolpluginjob.cpp:89
+#, kde-format
+msgid "No match found."
+msgstr ""
+
+#: plugins/tools/ripgrep/ripgreptoolpluginjob.cpp:92
+#, kde-format
+msgid "Search failed: %1"
+msgstr ""
+
+#: plugins/tools/ripgrep/ripgreptoolpluginjob.cpp:105
+#, kde-format
+msgid "Impossible to start."
+msgstr ""
+
+#: plugins/tools/ripgrep/ripgreptoolpluginwidget.cpp:12
+#: plugins/tools/searchfile/searchfiletoolpluginwidget.cpp:15
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Root directory:"
+msgstr ""
+
+#: plugins/tools/ripgrep/ripgreptoolpluginwidget.cpp:13
+#: plugins/tools/searchfile/searchfiletoolpluginwidget.cpp:16
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "The model can only search in this directory and its subdirectories"
+msgstr ""
+
+#: plugins/tools/searchfile/searchfiletoolplugin.cpp:22
+msgid "The file name or wildcard pattern to search (for example \"*.cpp\")"
+msgstr ""
+
+#: plugins/tools/searchfile/searchfiletoolplugin.cpp:28
+msgid "The directory where to search"
+msgstr ""
+
+#: plugins/tools/searchfile/searchfiletoolplugin.cpp:40
+#, kde-format
+msgid "Search File"
+msgstr ""
+
+#: plugins/tools/searchfile/searchfiletoolplugin.cpp:45
+#, fuzzy, kde-format
+#| msgid "Use this tool to get current date time"
+msgid "Use this tool to search local files by name"
+msgstr "Use essa ferramenta para obter a data e hora atual"
+
+#: plugins/tools/searchfile/searchfiletoolplugindialog.cpp:17
+#, fuzzy, kde-format
+#| msgid "Configure Date Time Tool"
+msgid "Configure Search File Tool"
+msgstr "Configurar a ferramenta de data e hora"
+
+#: plugins/tools/searchfile/searchfiletoolpluginjob.cpp:26
+#, kde-format
+msgid "Searching files."
+msgstr ""
+
+#: plugins/tools/searchfile/searchfiletoolpluginjob.cpp:41
+#, kde-format
+msgid "Search file is not implemented yet."
+msgstr ""
+
+#: plugins/tools/writefile/writefiletoolplugin.cpp:22
+msgid "The file name, relative to the configured output directory"
+msgstr ""
+
+#: plugins/tools/writefile/writefiletoolplugin.cpp:28
+msgid "The text to write in the file"
+msgstr ""
+
+#: plugins/tools/writefile/writefiletoolplugin.cpp:40
+#, kde-format
+msgid "Write File"
+msgstr ""
+
+#: plugins/tools/writefile/writefiletoolplugin.cpp:45
+#, fuzzy, kde-format
+#| msgid "Use this tool to get current date time"
+msgid "Use this tool to write text in a local file"
+msgstr "Use essa ferramenta para obter a data e hora atual"
+
+#: plugins/tools/writefile/writefiletoolplugindialog.cpp:17
+#, fuzzy, kde-format
+#| msgid "Configure Date Time Tool"
+msgid "Configure Write File Tool"
+msgstr "Configurar a ferramenta de data e hora"
+
+#: plugins/tools/writefile/writefiletoolpluginjob.cpp:26
+#, kde-format
+msgid "Writing file."
+msgstr ""
+
+#: plugins/tools/writefile/writefiletoolpluginjob.cpp:42
+#, kde-format
+msgid "File \"%1\" is not allowed: it must be inside \"%2\"."
+msgstr ""
+
+#: plugins/tools/writefile/writefiletoolpluginjob.cpp:45
+#, kde-format
+msgid "Write file is not implemented yet."
+msgstr ""
+
+#: plugins/tools/writefile/writefiletoolpluginwidget.cpp:11
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Output directory:"
+msgstr ""
+
+#: plugins/tools/writefile/writefiletoolpluginwidget.cpp:12
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "The model can only write files in this directory and its subdirectories"
+msgstr ""
 
 #: runner/kaichatrunner.cpp:72
 #, kde-format

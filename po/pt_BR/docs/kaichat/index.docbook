@@ -63,7 +63,7 @@
 >&FDLNotice;</legalnotice>
 
 <date
->07/11/2026</date>
+>12/04/2026</date>
 <releaseinfo
 ></releaseinfo>
 
@@ -87,6 +87,8 @@
 >MCP</keyword>
 <keyword
 >privacidade</keyword>
+<keyword
+>KRunner</keyword>
 </keywordset>
 </bookinfo>
 
@@ -435,6 +437,209 @@
 >Salvar discussão no banco de dados</guibutton
 >.</para>
 
+<para
+>É possível anexar arquivos e habilitar ferramentas na pergunta rápida, assim como em um chat comum. Quando ele é aberto com um arquivo, mas sem uma pergunta — por exemplo, a partir do gerenciador de arquivos (consulte <xref linkend="desktop-integration"/>) —, o arquivo é anexado e você pode digitar sua pergunta antes de enviá-la.</para>
+
+</sect1>
+
+<sect1 id="desktop-integration">
+<title
+>Perguntando a partir de outros aplicativos</title>
+
+<para
+>O &i18n-kapplication; não é acessível apenas a partir de sua própria janela. Dependendo de como foi compilado e instalado, os seguintes pontos de acesso abrem a pergunta rápida, ou uma nova conversa, já com a sua pergunta preenchida.</para>
+
+<sect2 id="krunner">
+<title
+>&krunner;</title>
+
+<para
+>No &krunner; ou na busca do &plasma;, digite <userinput
+>ai</userinput
+> ou <userinput
+>ask</userinput
+> seguido da sua pergunta; por exemplo: <userinput
+>ask qual é a capital do Peru</userinput
+>. São apresentados dois resultados: <guilabel
+>Perguntar ao KAIChat</guilabel
+> exibe a resposta no "Pergunta rápida", enquanto <guilabel
+>Perguntar em um novo chat do KAIChat</guilabel
+> abre a janela principal e cria uma conversa para a pergunta, com um título baseado no início dela.</para>
+
+<para
+>Algumas palavras-chave inseridas logo após <userinput
+>ai</userinput
+> ou <userinput
+>ask</userinput
+> transformam o restante da consulta em uma solicitação predefinida, respondida na pergunta rápida:</para>
+
+<variablelist>
+<varlistentry>
+<term
+><userinput
+>summarize</userinput
+> <replaceable
+>texto</replaceable
+></term>
+<listitem
+><para
+>Resume o texto.</para
+></listitem>
+</varlistentry>
+<varlistentry>
+<term
+><userinput
+>explain</userinput
+> <replaceable
+>código</replaceable
+></term>
+<listitem
+><para
+>Explica o que o código faz.</para
+></listitem>
+</varlistentry>
+<varlistentry>
+<term
+><userinput
+>translate</userinput
+> <replaceable
+>texto</replaceable
+></term>
+<listitem
+><para
+>Traduz o texto para o idioma do seu computador.</para
+></listitem>
+</varlistentry>
+<varlistentry>
+<term
+><userinput
+>fixit</userinput
+> <replaceable
+>texto</replaceable
+></term>
+<listitem
+><para
+>Corrige a ortografia e a gramática do texto.</para
+></listitem>
+</varlistentry>
+</variablelist>
+
+<para
+>O plugin pode ser desativado nas configurações do &krunner;, assim como qualquer outro plugin de pesquisa.</para>
+
+</sect2>
+
+<sect2 id="file-manager">
+<title
+>Gerenciador de arquivos</title>
+
+<para
+>O menu de contexto do &dolphin; e dos outros gerenciadores de arquivos do &kde; possui um submenu <guisubmenu
+>KAIChat</guisubmenu
+> para um único arquivo selecionado:</para>
+
+<variablelist>
+<varlistentry>
+<term
+><guimenuitem
+>Perguntar ao KAIChat…</guimenuitem
+></term>
+<listitem
+><para
+>Para arquivos de texto e imagens: abre a pergunta rápida com o arquivo anexado, para que você possa digitar sua pergunta sobre ele.</para
+></listitem>
+</varlistentry>
+<varlistentry>
+<term
+><guimenuitem
+>Resumir documento</guimenuitem
+></term>
+<listitem
+><para
+>Para arquivos de texto: solicita um resumo do arquivo.</para
+></listitem>
+</varlistentry>
+<varlistentry>
+<term
+><guimenuitem
+>Explicar código</guimenuitem
+></term>
+<listitem
+><para
+>Para arquivos-fonte (C, C++, Python, Rust, Java, QML, scripts de shell e outros): pergunta o que o código faz.</para
+></listitem>
+</varlistentry>
+</variablelist>
+
+</sect2>
+
+<sect2 id="share-menu">
+<title
+>Menu Compartilhar</title>
+
+<para
+>Aplicativos que oferecem um menu <guimenu
+>Compartilhar</guimenu
+>, como o &kate;, o &spectacle; ou o &dolphin;, listam o &i18n-kapplication; entre as suas ações:</para>
+
+<variablelist>
+<varlistentry>
+<term
+><guimenuitem
+>Perguntar ao KAIChat…</guimenuitem
+></term>
+<listitem
+><para
+>Abre a pergunta rápida com o conteúdo que está sendo compartilhado.</para
+></listitem>
+</varlistentry>
+<varlistentry>
+<term
+><guimenuitem
+>Resumir com o KAIChat</guimenuitem
+></term>
+<listitem
+><para
+>Pede um resumo.</para
+></listitem>
+</varlistentry>
+<varlistentry>
+<term
+><guimenuitem
+>Explicar código com o KAIChat</guimenuitem
+></term>
+<listitem
+><para
+>Pergunta o que o código faz. Disponível apenas para texto.</para
+></listitem>
+</varlistentry>
+<varlistentry>
+<term
+><guimenuitem
+>Traduzir com o KAIChat</guimenuitem
+></term>
+<listitem
+><para
+>Traduz para o idioma do seu computador. Disponível apenas para texto.</para
+></listitem>
+</varlistentry>
+<varlistentry>
+<term
+><guimenuitem
+>Corrigir texto com o KAIChat</guimenuitem
+></term>
+<listitem
+><para
+>Corrige a ortografia e a gramática. Disponível apenas para texto.</para
+></listitem>
+</varlistentry>
+</variablelist>
+
+<para
+>Um arquivo de texto pequeno é inserido diretamente na pergunta; um arquivo maior, ou um arquivo que não seja de texto, é anexado a ela. Um link que não aponte para um arquivo local é adicionado à pergunta tal como está.</para>
+
+</sect2>
+
 </sect1>
 
 <sect1 id="import-export">
@@ -605,6 +810,16 @@
 <listitem
 ><para
 >Servidores do Protocolo de Contexto de Modelo (MCP, sigla em inglês), que concedem ao modelo acesso a dados e ações externos. Veja <xref linkend="mcp-servers"/>.</para
+></listitem>
+</varlistentry>
+<varlistentry>
+<term
+><guilabel
+>Prompts &amp; Agentes</guilabel
+></term>
+<listitem
+><para
+>Sua biblioteca de prompts, habilidades e agentes reutilizáveis. Consulte <xref linkend="prompts-agents"/>.</para
 ></listitem>
 </varlistentry>
 <varlistentry>
@@ -908,6 +1123,83 @@
 
 </sect1>
 
+<sect1 id="prompts-agents">
+<title
+>Prompts, habilidades e agentes</title>
+
+<para
+>A página <guilabel
+>Prompts &amp; Agentes</guilabel
+> da janela de configuração mantém uma biblioteca de textos que você deseja reutilizar com o modelo. Ela possui três abas — <guilabel
+>Prompts</guilabel
+>, <guilabel
+>Habilidades</guilabel
+> e <guilabel
+>Agentes</guilabel
+> —, cada uma com um campo de busca para filtrar a lista. Utilize o menu de contexto de uma lista para adicionar um item, editá-lo (um clique duplo realiza a mesma ação) ou removê-lo.</para>
+
+<variablelist>
+<varlistentry>
+<term
+><guilabel
+>Prompts</guilabel
+></term>
+<listitem
+><para
+>Um prompt é uma pergunta pronta. Além de <guilabel
+>Nome</guilabel
+>, <guilabel
+>Ícone</guilabel
+> e <guilabel
+>Descrição</guilabel
+>, ele possui uma <guilabel
+>Categoria</guilabel
+> (por exemplo, <guilabel
+>Código</guilabel
+> ou <guilabel
+>Viagem</guilabel
+>), o texto do próprio <guilabel
+>Prompt</guilabel
+> e um <guilabel
+>Comando de execução</guilabel
+> — o comando curto utilizado para acioná-lo.</para
+></listitem>
+</varlistentry>
+<varlistentry>
+<term
+><guilabel
+>Habilidades</guilabel
+></term>
+<listitem
+><para
+>Uma habilidade contém <guilabel
+>Instruções</guilabel
+> que orientam o modelo sobre como realizar um determinado tipo de tarefa.</para
+></listitem>
+</varlistentry>
+<varlistentry>
+<term
+><guilabel
+>Agentes</guilabel
+></term>
+<listitem
+><para
+>Um agente é identificado por seu <guilabel
+>Nome</guilabel
+>, <guilabel
+>Ícone</guilabel
+> e <guilabel
+>Descrição</guilabel
+>.</para
+></listitem>
+</varlistentry>
+</variablelist>
+
+<para
+>Esta página só está presente quando o &i18n-kapplication; foi compilado com uma versão suficientemente recente da biblioteca KTextAddons.</para>
+
+</sect1>
+
 <sect1 id="speech-to-text">
 <title
 >Fala para texto</title>
@@ -1134,7 +1426,39 @@
 ></term>
 <listitem
 ><para
->Abre o diálogo de pergunta rápida.</para
+>Abre a caixa de diálogo de pergunta rápida. Quando utilizada em conjunto com <option
+>--ask-message</option
+>, <option
+>--attach</option
+> ou <option
+>--tool</option
+>, a pergunta é feita por meio da pergunta rápida, em vez de na janela principal; se for utilizada apenas com <option
+>--attach</option
+>, os arquivos são anexados e você mesmo digita a pergunta.</para
+></listitem>
+</varlistentry>
+<varlistentry>
+<term
+><option
+>--prompt</option
+> <replaceable
+>nome</replaceable
+></term>
+<listitem
+><para
+>Faça uma pergunta predefinida: <literal
+>summarize</literal
+> (resumir), <literal
+>explain-code</literal
+> (explicar código), <literal
+>translate</literal
+> (traduzir para o idioma do seu sistema) ou <literal
+>fix-text</literal
+> (corrigir ortografia e gramática). Quando a opção <option
+>--ask-message</option
+> também for utilizada, a pergunta predefinida é inserida antes da mensagem. Esta opção é empregada pelo gerenciador de arquivos e pelas ações do menu de compartilhamento, não sendo exibida ao utilizar <option
+>--help</option
+>.</para
 ></listitem>
 </varlistentry>
 <varlistentry>
@@ -1159,6 +1483,16 @@
 >Inicia o programa local <application
 >Ollama</application
 >.</para
+></listitem>
+</varlistentry>
+<varlistentry>
+<term
+><option
+>--replace</option
+></term>
+<listitem
+><para
+>Substitui a instância em execução de &i18n-kapplication; em vez de passar as opções para ela. Disponível apenas em sistemas com &DBus;.</para
 ></listitem>
 </varlistentry>
 <varlistentry>
@@ -1198,7 +1532,9 @@
 <para
 >Em sistemas com &DBus;, uma instância em execução do &i18n-kapplication; também expõe a interface <interfacename
 >org.kde.kaichat.Application</interfacename
->, que oferece as mesmas operações das opções acima: listar conversas, criar uma conversa, alternar para uma conversa, exibir conversas arquivadas e fazer uma pergunta.</para>
+>, que oferece as mesmas operações das opções acima: listar conversas, criar uma conversa, alternar para uma conversa, exibir conversas arquivadas e fazer uma pergunta. Também é possível arquivar uma conversa, a partir de seu identificador, e importar uma conversa de um arquivo <filename class="extension"
+>.kaichat</filename
+>.</para>
 
 </chapter>
 
