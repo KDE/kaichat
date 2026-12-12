@@ -28,11 +28,11 @@
 #include "kaichatconfigureuserfeedbackwidget.h"
 #endif
 
+using namespace Qt::Literals::StringLiterals;
 namespace
 {
-const char myConfigGroupName[] = "KAIChatConfigureSettingsDialog";
+constexpr auto myConfigGroupName = "KAIChatConfigureSettingsDialog"_L1;
 }
-using namespace Qt::Literals::StringLiterals;
 KAIChatConfigureSettingsDialog::KAIChatConfigureSettingsDialog(TextAutoGenerateText::TextAutoGenerateManager *manager, QWidget *parent)
     : KPageDialog(parent)
     , mConfigureGeneralWidget(new KAIChatConfigureGeneralWidget(manager, this))
@@ -128,12 +128,12 @@ KAIChatConfigureSettingsDialog::~KAIChatConfigureSettingsDialog()
 void KAIChatConfigureSettingsDialog::readConfig()
 {
     create(); // ensure a window is created
-    TextAddonsWidgets::LoadDialogSizeUtils::loadDialogSizeScaled(this, QLatin1StringView(myConfigGroupName), 800, 600);
+    TextAddonsWidgets::LoadDialogSizeUtils::loadDialogSizeScaled(this, myConfigGroupName, 800, 600);
 }
 
 void KAIChatConfigureSettingsDialog::writeConfig()
 {
-    KConfigGroup group(KSharedConfig::openStateConfig(), QLatin1StringView(myConfigGroupName));
+    KConfigGroup group(KSharedConfig::openStateConfig(), myConfigGroupName);
     KWindowConfig::saveWindowSize(windowHandle(), group);
 }
 

@@ -13,11 +13,11 @@
 #include <QVBoxLayout>
 #include <QWindow>
 #include <TextAddonsWidgets/LoadDialogSizeUtils>
+using namespace Qt::Literals::StringLiterals;
 namespace
 {
-const char myConfigGroupName[] = "KAIChatDatabaseDialog";
+constexpr auto myConfigGroupName = "KAIChatDatabaseDialog"_L1;
 }
-using namespace Qt::Literals::StringLiterals;
 KAIChatDatabaseDialog::KAIChatDatabaseDialog(TextAutoGenerateText::TextAutoGenerateManager *manager, QWidget *parent)
     : QDialog(parent)
     , mDatabaseWidget(new KAIChatDatabaseWidget(manager, this))
@@ -45,12 +45,12 @@ KAIChatDatabaseDialog::~KAIChatDatabaseDialog()
 void KAIChatDatabaseDialog::readConfig()
 {
     create(); // ensure a window is created
-    TextAddonsWidgets::LoadDialogSizeUtils::loadDialogSizeScaled(this, QLatin1StringView(myConfigGroupName), 800, 600);
+    TextAddonsWidgets::LoadDialogSizeUtils::loadDialogSizeScaled(this, myConfigGroupName, 800, 600);
 }
 
 void KAIChatDatabaseDialog::writeConfig()
 {
-    KConfigGroup group(KSharedConfig::openStateConfig(), QLatin1StringView(myConfigGroupName));
+    KConfigGroup group(KSharedConfig::openStateConfig(), myConfigGroupName);
     KWindowConfig::saveWindowSize(windowHandle(), group);
 }
 
