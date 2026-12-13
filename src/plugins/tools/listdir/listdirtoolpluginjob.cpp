@@ -8,6 +8,7 @@
 #include "kaichat_listdirplugin_debug.h"
 #include "listdirtoolutils.h"
 #include <KLocalizedString>
+#include <QDir>
 using namespace Qt::Literals::StringLiterals;
 ListDirToolPluginJob::ListDirToolPluginJob(QObject *parent)
     : TextAutoGenerateText::TextAutoGenerateTextToolPluginJob{parent}
@@ -38,8 +39,20 @@ void ListDirToolPluginJob::start()
         qCWarning(KAICHAT_LISTDIR_LOG) << "Refused directory:" << directory;
         out = i18n("Directory \"%1\" is not allowed: it must be an existing directory inside \"%2\".", directory, ListDirToolUtils::rootDirectory());
     } else {
-        // TODO list the entries of directoryPath (files and subdirectories, recursive? hidden files? limit?)
-        out = i18n("List directory is not implemented yet.");
+        QDir dir(directoryPath);
+        dir.setFilter(QDir::Files | QDir::Dirs | QDir::NoSymLinks | QDir::NoDotAndDotDot);
+
+        const QFileInfoList list = dir.entryInfoList();
+        if (list.isEmpty()) {
+            out = i18n("Directory \"%1\" is empty.", directory);
+        } else {
+            QStringList entries;
+            entries.reserve(list.size());
+            for (const QFileInfo &fileInfo : list) {
+                entries.append(u"%1 (%2)"_s.arg(fileInfo.absoluteFilePath(), fileInfo.isDir() ? u"directory"_s : u"file"_s));
+            }
+            out = entries.join(u'\n');
+        }
     }
 
     const TextAutoGenerateText::TextAutoGenerateTextToolPlugin::TextToolPluginInfo info{
