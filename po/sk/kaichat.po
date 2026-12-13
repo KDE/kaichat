@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kaichat\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-12 01:07+0000\n"
+"POT-Creation-Date: 2026-12-13 01:19+0000\n"
 "PO-Revision-Date: 2026-04-03 00:47+0000\n"
 "Last-Translator: Automatically generated\n"
 "Language-Team: none\n"
@@ -132,12 +132,13 @@ msgid ""
 "Ask a predefined question (summarize, explain-code, translate, fix-text). "
 "Placed before the message when one is given"
 msgstr ""
+"Položiť preddefinovanú otázku (summarize, explain-code, translate, fix-"
+"text). Ak je zadaná správa, umiestni sa pred ňu"
 
 #: core/kaichatcommandlineparser.cpp:42
-#, fuzzy, kde-format
-#| msgid "Chat Name"
+#, kde-format
 msgid "Prompt Name"
-msgstr "Názov chatu"
+msgstr "Názov výzvy"
 
 #: core/kaichatcommandlineparser.cpp:46
 #, kde-format
@@ -206,7 +207,7 @@ msgstr "Spustiť program Ollama"
 #, kde-format
 msgctxt "@info:shell"
 msgid "Replace an existing instance."
-msgstr ""
+msgstr "Nahradiť existujúcu inštanciu."
 
 #: core/kaichatcommandlineparser.cpp:67
 #, kde-format
@@ -218,25 +219,25 @@ msgstr "Súbor chatu na import"
 #, kde-format
 msgctxt "@info Question sent to the AI model"
 msgid "Summarize this document."
-msgstr ""
+msgstr "Zhrň tento dokument."
 
 #: core/kaichatcommandlineparser.cpp:122
 #, kde-format
 msgctxt "@info Question sent to the AI model"
 msgid "Explain what this code does."
-msgstr ""
+msgstr "Vysvetli, čo robí tento kód."
 
 #: core/kaichatcommandlineparser.cpp:125
 #, kde-format
 msgctxt "@info Question sent to the AI model, %1 is a language name"
 msgid "Translate this text into %1."
-msgstr ""
+msgstr "Prelož tento text do jazyka %1."
 
 #: core/kaichatcommandlineparser.cpp:128
 #, kde-format
 msgctxt "@info Question sent to the AI model"
 msgid "Correct the spelling and grammar of this text."
-msgstr ""
+msgstr "Oprav pravopis a gramatiku tohto textu."
 
 #: core/kaichatexportchatasmarkdownjob.cpp:23
 #, kde-format
@@ -352,187 +353,228 @@ msgstr "Aktuálny dátum je %1"
 msgid "Current date time is %1"
 msgstr "Aktuálny dátum a čas je %1"
 
-#: plugins/tools/ripgrep/ripgreptoolplugin.cpp:23
+#: plugins/tools/listdir/listdirtoolplugin.cpp:22
 #, fuzzy
-#| msgid "Text to Speech"
-msgid "The text to search"
-msgstr "Prevod textu na reč"
+#| msgid "The file name, relative to the configured output directory"
+msgid ""
+"The directory to list, relative to the configured root directory. Empty "
+"means the root directory"
+msgstr "Názov súboru relatívne k nastavenému výstupnému adresáru"
 
-#: plugins/tools/ripgrep/ripgreptoolplugin.cpp:29
-msgid "The directory where to search (default: configured root directory)"
-msgstr ""
-
-#: plugins/tools/ripgrep/ripgreptoolplugin.cpp:41
+#: plugins/tools/listdir/listdirtoolplugin.cpp:32
 #, fuzzy, kde-format
-#| msgid "Speech to Text"
-msgid "Search Text"
-msgstr "Prevod reči na text"
+#| msgctxt "@label:textbox"
+#| msgid "Root directory:"
+msgid "List Directory"
+msgstr "Koreňový adresár:"
 
-#: plugins/tools/ripgrep/ripgreptoolplugin.cpp:46
+#: plugins/tools/listdir/listdirtoolplugin.cpp:37
 #, fuzzy, kde-format
-#| msgid "Use this tool to get current date time"
-msgid "Use this tool to search text in local files"
-msgstr "Použite tento nástroj na získanie aktuálneho dátumu a času"
+#| msgid "Use this tool to write text in a local file"
+msgid "Use this tool to list the files of a local directory"
+msgstr "Použite tento nástroj na zápis textu do lokálneho súboru"
 
-#: plugins/tools/ripgrep/ripgreptoolplugindialog.cpp:17
+#: plugins/tools/listdir/listdirtoolplugindialog.cpp:17
 #, fuzzy, kde-format
-#| msgid "Configure Date Time Tool"
-msgid "Configure Search Text Tool"
-msgstr "Nastaviť nástroj dátumu a času"
+#| msgid "Configure Write File Tool"
+msgid "Configure List Directory Tool"
+msgstr "Nastaviť nástroj zápisu súborov"
 
-#: plugins/tools/ripgrep/ripgreptoolpluginjob.cpp:28
+#: plugins/tools/listdir/listdirtoolpluginjob.cpp:26
 #, fuzzy, kde-format
-#| msgctxt "@action"
-#| msgid "Search in Database…"
-msgid "Searching text."
-msgstr "Hľadať v databáze…"
+#| msgctxt "@label:textbox"
+#| msgid "Root directory:"
+msgid "Listing directory."
+msgstr "Koreňový adresár:"
 
-#: plugins/tools/ripgrep/ripgreptoolpluginjob.cpp:32
-#, kde-format
-msgid "rg executable not found."
-msgstr ""
-
+#: plugins/tools/listdir/listdirtoolpluginjob.cpp:39
 #: plugins/tools/ripgrep/ripgreptoolpluginjob.cpp:60
 #, kde-format
 msgid ""
 "Directory \"%1\" is not allowed: it must be an existing directory inside "
 "\"%2\"."
 msgstr ""
+"Adresár „%1“ nie je povolený: musí to byť existujúci adresár vnútri „%2“."
 
-#: plugins/tools/ripgrep/ripgreptoolpluginjob.cpp:84
-#, kde-format
-msgid "(Result truncated)"
-msgstr ""
+#: plugins/tools/listdir/listdirtoolpluginjob.cpp:42
+#, fuzzy, kde-format
+#| msgid "Write file is not implemented yet."
+msgid "List directory is not implemented yet."
+msgstr "Zápis súborov zatiaľ nie je implementovaný."
 
-#: plugins/tools/ripgrep/ripgreptoolpluginjob.cpp:89
-#, kde-format
-msgid "No match found."
-msgstr ""
-
-#: plugins/tools/ripgrep/ripgreptoolpluginjob.cpp:92
-#, kde-format
-msgid "Search failed: %1"
-msgstr ""
-
-#: plugins/tools/ripgrep/ripgreptoolpluginjob.cpp:105
-#, kde-format
-msgid "Impossible to start."
-msgstr ""
-
+#: plugins/tools/listdir/listdirtoolpluginwidget.cpp:11
 #: plugins/tools/ripgrep/ripgreptoolpluginwidget.cpp:12
 #: plugins/tools/searchfile/searchfiletoolpluginwidget.cpp:15
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Root directory:"
+msgstr "Koreňový adresár:"
+
+#: plugins/tools/listdir/listdirtoolpluginwidget.cpp:12
+#, fuzzy, kde-format
+#| msgctxt "@info:tooltip"
+#| msgid ""
+#| "The model can only write files in this directory and its subdirectories"
+msgctxt "@info:tooltip"
+msgid "The model can only list files in this directory and its subdirectories"
+msgstr "Model môže zapisovať súbory len do tohto adresára a jeho podadresárov"
+
+#: plugins/tools/ripgrep/ripgreptoolplugin.cpp:23
+msgid "The text to search"
+msgstr "Hľadaný text"
+
+#: plugins/tools/ripgrep/ripgreptoolplugin.cpp:29
+msgid "The directory where to search (default: configured root directory)"
 msgstr ""
+"Adresár, v ktorom sa má hľadať (predvolene: nastavený koreňový adresár)"
+
+#: plugins/tools/ripgrep/ripgreptoolplugin.cpp:41
+#, kde-format
+msgid "Search Text"
+msgstr "Hľadať text"
+
+#: plugins/tools/ripgrep/ripgreptoolplugin.cpp:46
+#, kde-format
+msgid "Use this tool to search text in local files"
+msgstr "Použite tento nástroj na hľadanie textu v lokálnych súboroch"
+
+#: plugins/tools/ripgrep/ripgreptoolplugindialog.cpp:17
+#, kde-format
+msgid "Configure Search Text Tool"
+msgstr "Nastaviť nástroj hľadania textu"
+
+#: plugins/tools/ripgrep/ripgreptoolpluginjob.cpp:28
+#, kde-format
+msgid "Searching text."
+msgstr "Hľadá sa text."
+
+#: plugins/tools/ripgrep/ripgreptoolpluginjob.cpp:32
+#, kde-format
+msgid "rg executable not found."
+msgstr "Spustiteľný súbor rg sa nenašiel."
+
+#: plugins/tools/ripgrep/ripgreptoolpluginjob.cpp:84
+#, kde-format
+msgid "(Result truncated)"
+msgstr "(Výsledok skrátený)"
+
+#: plugins/tools/ripgrep/ripgreptoolpluginjob.cpp:89
+#, kde-format
+msgid "No match found."
+msgstr "Nenašla sa žiadna zhoda."
+
+#: plugins/tools/ripgrep/ripgreptoolpluginjob.cpp:92
+#, kde-format
+msgid "Search failed: %1"
+msgstr "Hľadanie zlyhalo: %1"
+
+#: plugins/tools/ripgrep/ripgreptoolpluginjob.cpp:105
+#, kde-format
+msgid "Impossible to start."
+msgstr "Nie je možné spustiť."
 
 #: plugins/tools/ripgrep/ripgreptoolpluginwidget.cpp:13
 #: plugins/tools/searchfile/searchfiletoolpluginwidget.cpp:16
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "The model can only search in this directory and its subdirectories"
-msgstr ""
+msgstr "Model môže hľadať len v tomto adresári a jeho podadresároch"
 
 #: plugins/tools/searchfile/searchfiletoolplugin.cpp:22
 msgid "The file name or wildcard pattern to search (for example \"*.cpp\")"
 msgstr ""
+"Názov súboru alebo vzor so zástupnými znakmi na hľadanie (napríklad „*.cpp“)"
 
 #: plugins/tools/searchfile/searchfiletoolplugin.cpp:28
 msgid "The directory where to search"
-msgstr ""
+msgstr "Adresár, v ktorom sa má hľadať"
 
 #: plugins/tools/searchfile/searchfiletoolplugin.cpp:40
 #, kde-format
 msgid "Search File"
-msgstr ""
+msgstr "Hľadať súbor"
 
 #: plugins/tools/searchfile/searchfiletoolplugin.cpp:45
-#, fuzzy, kde-format
-#| msgid "Use this tool to get current date time"
+#, kde-format
 msgid "Use this tool to search local files by name"
-msgstr "Použite tento nástroj na získanie aktuálneho dátumu a času"
+msgstr "Použite tento nástroj na hľadanie lokálnych súborov podľa názvu"
 
 #: plugins/tools/searchfile/searchfiletoolplugindialog.cpp:17
-#, fuzzy, kde-format
-#| msgid "Configure Date Time Tool"
+#, kde-format
 msgid "Configure Search File Tool"
-msgstr "Nastaviť nástroj dátumu a času"
+msgstr "Nastaviť nástroj hľadania súborov"
 
 #: plugins/tools/searchfile/searchfiletoolpluginjob.cpp:26
 #, kde-format
 msgid "Searching files."
-msgstr ""
+msgstr "Hľadajú sa súbory."
 
 #: plugins/tools/searchfile/searchfiletoolpluginjob.cpp:41
 #, kde-format
 msgid "Search file is not implemented yet."
-msgstr ""
+msgstr "Hľadanie súborov zatiaľ nie je implementované."
 
 #: plugins/tools/writefile/writefiletoolplugin.cpp:22
 msgid "The file name, relative to the configured output directory"
-msgstr ""
+msgstr "Názov súboru relatívne k nastavenému výstupnému adresáru"
 
 #: plugins/tools/writefile/writefiletoolplugin.cpp:28
 msgid "The text to write in the file"
-msgstr ""
+msgstr "Text, ktorý sa má zapísať do súboru"
 
 #: plugins/tools/writefile/writefiletoolplugin.cpp:40
 #, kde-format
 msgid "Write File"
-msgstr ""
+msgstr "Zapísať súbor"
 
 #: plugins/tools/writefile/writefiletoolplugin.cpp:45
-#, fuzzy, kde-format
-#| msgid "Use this tool to get current date time"
+#, kde-format
 msgid "Use this tool to write text in a local file"
-msgstr "Použite tento nástroj na získanie aktuálneho dátumu a času"
+msgstr "Použite tento nástroj na zápis textu do lokálneho súboru"
 
 #: plugins/tools/writefile/writefiletoolplugindialog.cpp:17
-#, fuzzy, kde-format
-#| msgid "Configure Date Time Tool"
+#, kde-format
 msgid "Configure Write File Tool"
-msgstr "Nastaviť nástroj dátumu a času"
+msgstr "Nastaviť nástroj zápisu súborov"
 
 #: plugins/tools/writefile/writefiletoolpluginjob.cpp:26
 #, kde-format
 msgid "Writing file."
-msgstr ""
+msgstr "Zapisuje sa súbor."
 
 #: plugins/tools/writefile/writefiletoolpluginjob.cpp:42
 #, kde-format
 msgid "File \"%1\" is not allowed: it must be inside \"%2\"."
-msgstr ""
+msgstr "Súbor „%1“ nie je povolený: musí byť vnútri „%2“."
 
 #: plugins/tools/writefile/writefiletoolpluginjob.cpp:45
 #, kde-format
 msgid "Write file is not implemented yet."
-msgstr ""
+msgstr "Zápis súborov zatiaľ nie je implementovaný."
 
 #: plugins/tools/writefile/writefiletoolpluginwidget.cpp:11
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Output directory:"
-msgstr ""
+msgstr "Výstupný adresár:"
 
 #: plugins/tools/writefile/writefiletoolpluginwidget.cpp:12
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "The model can only write files in this directory and its subdirectories"
-msgstr ""
+msgstr "Model môže zapisovať súbory len do tohto adresára a jeho podadresárov"
 
 #: runner/kaichatrunner.cpp:72
 #, kde-format
 msgctxt "@info"
 msgid "Summarize: %1"
-msgstr ""
+msgstr "Zhrnúť: %1"
 
 #: runner/kaichatrunner.cpp:73
-#, fuzzy, kde-format
-#| msgctxt "@info:shell"
-#| msgid "Open Quick Ask"
+#, kde-format
 msgctxt "@info"
 msgid "Summarize the text in Quick Ask"
-msgstr "Otvoriť rýchly dotaz"
+msgstr "Zhrnúť text v rýchlom dotaze"
 
 #: runner/kaichatrunner.cpp:74
 #, kde-format
@@ -542,20 +584,21 @@ msgid ""
 "\n"
 "%1"
 msgstr ""
+"Zhrň tento text:\n"
+"\n"
+"%1"
 
 #: runner/kaichatrunner.cpp:78
 #, kde-format
 msgctxt "@info"
 msgid "Explain: %1"
-msgstr ""
+msgstr "Vysvetliť: %1"
 
 #: runner/kaichatrunner.cpp:79
-#, fuzzy, kde-format
-#| msgctxt "@info:shell"
-#| msgid "Open Quick Ask"
+#, kde-format
 msgctxt "@info"
 msgid "Explain the code in Quick Ask"
-msgstr "Otvoriť rýchly dotaz"
+msgstr "Vysvetliť kód v rýchlom dotaze"
 
 #: runner/kaichatrunner.cpp:80
 #, kde-format
@@ -565,20 +608,21 @@ msgid ""
 "\n"
 "%1"
 msgstr ""
+"Vysvetli, čo robí tento kód:\n"
+"\n"
+"%1"
 
 #: runner/kaichatrunner.cpp:85
 #, kde-format
 msgctxt "@info"
 msgid "Translate this text into %2: %1"
-msgstr ""
+msgstr "Preložiť tento text do jazyka %2: %1"
 
 #: runner/kaichatrunner.cpp:86
-#, fuzzy, kde-format
-#| msgctxt "@info:shell"
-#| msgid "Open Quick Ask"
+#, kde-format
 msgctxt "@info"
 msgid "Translate this text in Quick Ask"
-msgstr "Otvoriť rýchly dotaz"
+msgstr "Preložiť tento text v rýchlom dotaze"
 
 #: runner/kaichatrunner.cpp:87
 #, kde-format
@@ -588,18 +632,21 @@ msgid ""
 "\n"
 " %1"
 msgstr ""
+"Prelož tento text do jazyka %2:\n"
+"\n"
+" %1"
 
 #: runner/kaichatrunner.cpp:91
 #, kde-format
 msgctxt "@info"
 msgid "Fix: %1"
-msgstr ""
+msgstr "Opraviť: %1"
 
 #: runner/kaichatrunner.cpp:92
 #, kde-format
 msgctxt "@info"
 msgid "Correct the spelling and grammar of this text"
-msgstr ""
+msgstr "Opraviť pravopis a gramatiku tohto textu"
 
 #: runner/kaichatrunner.cpp:93
 #, kde-format
@@ -609,33 +656,33 @@ msgid ""
 "\n"
 "%1"
 msgstr ""
+"Oprav pravopis a gramatiku tohto textu:\n"
+"\n"
+"%1"
 
 #: runner/kaichatrunner.cpp:98
-#, fuzzy, kde-format
-#| msgid "KAIChat"
+#, kde-format
 msgctxt "@info"
 msgid "Ask KAIChat: %1"
-msgstr "KAIChat"
+msgstr "Opýtať sa KAIChat: %1"
 
 #: runner/kaichatrunner.cpp:98
-#, fuzzy, kde-format
-#| msgctxt "@info:shell"
-#| msgid "Open Quick Ask"
+#, kde-format
 msgctxt "@info"
 msgid "Open the answer in Quick Ask"
-msgstr "Otvoriť rýchly dotaz"
+msgstr "Otvoriť odpoveď v rýchlom dotaze"
 
 #: runner/kaichatrunner.cpp:104
 #, kde-format
 msgctxt "@info"
 msgid "Ask in a new KAIChat chat: %1"
-msgstr ""
+msgstr "Opýtať sa v novom chate KAIChat: %1"
 
 #: runner/kaichatrunner.cpp:105
 #, kde-format
 msgctxt "@info"
 msgid "Open KAIChat main window"
-msgstr ""
+msgstr "Otvoriť hlavné okno KAIChat"
 
 #: widgets/configure/kaichatconfigureaccessibilitytabwidget.cpp:24
 #, kde-format
@@ -734,7 +781,7 @@ msgstr "MCP servery"
 #, kde-format
 msgctxt "@title Prompts and agents page name"
 msgid "Prompts & Agents"
-msgstr ""
+msgstr "Výzvy a agenti"
 
 #: widgets/configure/kaichatconfiguresettingsdialog.cpp:84
 #, kde-format

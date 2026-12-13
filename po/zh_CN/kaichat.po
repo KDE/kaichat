@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdeorg\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-12 01:07+0000\n"
+"POT-Creation-Date: 2026-12-13 01:19+0000\n"
 "PO-Revision-Date: 2025-06-20 20:23\n"
 "Last-Translator: \n"
 "Language-Team: Chinese Simplified\n"
@@ -128,16 +128,14 @@ msgid "Message"
 msgstr "消息"
 
 #: core/kaichatcommandlineparser.cpp:41
-#, fuzzy, kde-format
-#| msgctxt "@info:shell"
-#| msgid ""
-#| "Ask a predefined question (summarize, explain-code). Ignored when a "
-#| "message is given"
+#, kde-format
 msgctxt "@info:shell"
 msgid ""
 "Ask a predefined question (summarize, explain-code, translate, fix-text). "
 "Placed before the message when one is given"
-msgstr "询问预设问题 (总结、解释代码)。当提供消息时将被忽略"
+msgstr ""
+"提出预设问题 (总结摘要、解释代码、翻译、更正文本)。当提供消息时，置于消息之"
+"前。"
 
 #: core/kaichatcommandlineparser.cpp:42
 #, kde-format
@@ -211,7 +209,7 @@ msgstr "启动 Ollama 程序"
 #, kde-format
 msgctxt "@info:shell"
 msgid "Replace an existing instance."
-msgstr ""
+msgstr "替换已有实例。"
 
 #: core/kaichatcommandlineparser.cpp:67
 #, kde-format
@@ -235,13 +233,13 @@ msgstr "解释这段代码的作用。"
 #, kde-format
 msgctxt "@info Question sent to the AI model, %1 is a language name"
 msgid "Translate this text into %1."
-msgstr ""
+msgstr "翻译此文本为 %1。"
 
 #: core/kaichatcommandlineparser.cpp:128
 #, kde-format
 msgctxt "@info Question sent to the AI model"
 msgid "Correct the spelling and grammar of this text."
-msgstr ""
+msgstr "更正此文本的拼写和语法。"
 
 #: core/kaichatexportchatasmarkdownjob.cpp:23
 #, kde-format
@@ -357,51 +355,91 @@ msgstr "当前日期是 %1"
 msgid "Current date time is %1"
 msgstr "当前日期时间是 %1"
 
+#: plugins/tools/listdir/listdirtoolplugin.cpp:22
+msgid ""
+"The directory to list, relative to the configured root directory. Empty "
+"means the root directory"
+msgstr ""
+
+#: plugins/tools/listdir/listdirtoolplugin.cpp:32
+#, kde-format
+msgid "List Directory"
+msgstr ""
+
+#: plugins/tools/listdir/listdirtoolplugin.cpp:37
+#, kde-format
+msgid "Use this tool to list the files of a local directory"
+msgstr ""
+
+#: plugins/tools/listdir/listdirtoolplugindialog.cpp:17
+#, fuzzy, kde-format
+#| msgid "Configure Date Time Tool"
+msgid "Configure List Directory Tool"
+msgstr "配置日期时间工具"
+
+#: plugins/tools/listdir/listdirtoolpluginjob.cpp:26
+#, kde-format
+msgid "Listing directory."
+msgstr ""
+
+#: plugins/tools/listdir/listdirtoolpluginjob.cpp:39
+#: plugins/tools/ripgrep/ripgreptoolpluginjob.cpp:60
+#, kde-format
+msgid ""
+"Directory \"%1\" is not allowed: it must be an existing directory inside "
+"\"%2\"."
+msgstr ""
+
+#: plugins/tools/listdir/listdirtoolpluginjob.cpp:42
+#, kde-format
+msgid "List directory is not implemented yet."
+msgstr ""
+
+#: plugins/tools/listdir/listdirtoolpluginwidget.cpp:11
+#: plugins/tools/ripgrep/ripgreptoolpluginwidget.cpp:12
+#: plugins/tools/searchfile/searchfiletoolpluginwidget.cpp:15
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Root directory:"
+msgstr ""
+
+#: plugins/tools/listdir/listdirtoolpluginwidget.cpp:12
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "The model can only list files in this directory and its subdirectories"
+msgstr ""
+
 #: plugins/tools/ripgrep/ripgreptoolplugin.cpp:23
-#, fuzzy
-#| msgid "Text to Speech"
 msgid "The text to search"
-msgstr "文本转语音"
+msgstr ""
 
 #: plugins/tools/ripgrep/ripgreptoolplugin.cpp:29
 msgid "The directory where to search (default: configured root directory)"
 msgstr ""
 
 #: plugins/tools/ripgrep/ripgreptoolplugin.cpp:41
-#, fuzzy, kde-format
-#| msgid "Speech to Text"
+#, kde-format
 msgid "Search Text"
-msgstr "语音转文本"
+msgstr ""
 
 #: plugins/tools/ripgrep/ripgreptoolplugin.cpp:46
-#, fuzzy, kde-format
-#| msgid "Use this tool to get current date time"
+#, kde-format
 msgid "Use this tool to search text in local files"
-msgstr "使用此工具获取当前日期时间"
+msgstr ""
 
 #: plugins/tools/ripgrep/ripgreptoolplugindialog.cpp:17
-#, fuzzy, kde-format
-#| msgid "Configure Date Time Tool"
+#, kde-format
 msgid "Configure Search Text Tool"
-msgstr "配置日期时间工具"
+msgstr ""
 
 #: plugins/tools/ripgrep/ripgreptoolpluginjob.cpp:28
-#, fuzzy, kde-format
-#| msgctxt "@action"
-#| msgid "Search in Database…"
+#, kde-format
 msgid "Searching text."
-msgstr "搜索数据库…"
+msgstr ""
 
 #: plugins/tools/ripgrep/ripgreptoolpluginjob.cpp:32
 #, kde-format
 msgid "rg executable not found."
-msgstr ""
-
-#: plugins/tools/ripgrep/ripgreptoolpluginjob.cpp:60
-#, kde-format
-msgid ""
-"Directory \"%1\" is not allowed: it must be an existing directory inside "
-"\"%2\"."
 msgstr ""
 
 #: plugins/tools/ripgrep/ripgreptoolpluginjob.cpp:84
@@ -422,13 +460,6 @@ msgstr ""
 #: plugins/tools/ripgrep/ripgreptoolpluginjob.cpp:105
 #, kde-format
 msgid "Impossible to start."
-msgstr ""
-
-#: plugins/tools/ripgrep/ripgreptoolpluginwidget.cpp:12
-#: plugins/tools/searchfile/searchfiletoolpluginwidget.cpp:15
-#, kde-format
-msgctxt "@label:textbox"
-msgid "Root directory:"
 msgstr ""
 
 #: plugins/tools/ripgrep/ripgreptoolpluginwidget.cpp:13
@@ -452,16 +483,14 @@ msgid "Search File"
 msgstr ""
 
 #: plugins/tools/searchfile/searchfiletoolplugin.cpp:45
-#, fuzzy, kde-format
-#| msgid "Use this tool to get current date time"
+#, kde-format
 msgid "Use this tool to search local files by name"
-msgstr "使用此工具获取当前日期时间"
+msgstr ""
 
 #: plugins/tools/searchfile/searchfiletoolplugindialog.cpp:17
-#, fuzzy, kde-format
-#| msgid "Configure Date Time Tool"
+#, kde-format
 msgid "Configure Search File Tool"
-msgstr "配置日期时间工具"
+msgstr ""
 
 #: plugins/tools/searchfile/searchfiletoolpluginjob.cpp:26
 #, kde-format
@@ -487,16 +516,14 @@ msgid "Write File"
 msgstr ""
 
 #: plugins/tools/writefile/writefiletoolplugin.cpp:45
-#, fuzzy, kde-format
-#| msgid "Use this tool to get current date time"
+#, kde-format
 msgid "Use this tool to write text in a local file"
-msgstr "使用此工具获取当前日期时间"
+msgstr ""
 
 #: plugins/tools/writefile/writefiletoolplugindialog.cpp:17
-#, fuzzy, kde-format
-#| msgid "Configure Date Time Tool"
+#, kde-format
 msgid "Configure Write File Tool"
-msgstr "配置日期时间工具"
+msgstr ""
 
 #: plugins/tools/writefile/writefiletoolpluginjob.cpp:26
 #, kde-format
@@ -529,65 +556,61 @@ msgstr ""
 #, kde-format
 msgctxt "@info"
 msgid "Summarize: %1"
-msgstr ""
+msgstr "总结摘要：%1"
 
 #: runner/kaichatrunner.cpp:73
-#, fuzzy, kde-format
-#| msgctxt "@info:shell"
-#| msgid "Open Quick Ask"
+#, kde-format
 msgctxt "@info"
 msgid "Summarize the text in Quick Ask"
-msgstr "打开快速提问"
+msgstr "在快速询问中总结此文本的摘要"
 
 #: runner/kaichatrunner.cpp:74
-#, fuzzy, kde-format
-#| msgctxt "@info Question sent to the AI model"
-#| msgid "Summarize this document."
+#, kde-format
 msgctxt "@info Question sent to the AI model"
 msgid ""
 "Summarize this text:\n"
 "\n"
 "%1"
-msgstr "总结此文档的摘要。"
+msgstr ""
+"总结此文本的摘要：\n"
+"\n"
+"%1"
 
 #: runner/kaichatrunner.cpp:78
 #, kde-format
 msgctxt "@info"
 msgid "Explain: %1"
-msgstr ""
+msgstr "解释：%1"
 
 #: runner/kaichatrunner.cpp:79
-#, fuzzy, kde-format
-#| msgctxt "@info:shell"
-#| msgid "Open Quick Ask"
+#, kde-format
 msgctxt "@info"
 msgid "Explain the code in Quick Ask"
-msgstr "打开快速提问"
+msgstr "在快速询问中解释代码"
 
 #: runner/kaichatrunner.cpp:80
-#, fuzzy, kde-format
-#| msgctxt "@info Question sent to the AI model"
-#| msgid "Explain what this code does."
+#, kde-format
 msgctxt "@info Question sent to the AI model"
 msgid ""
 "Explain what this code does:\n"
 "\n"
 "%1"
-msgstr "解释这段代码的作用。"
+msgstr ""
+"解释此代码的作用：\n"
+"\n"
+"%1"
 
 #: runner/kaichatrunner.cpp:85
 #, kde-format
 msgctxt "@info"
 msgid "Translate this text into %2: %1"
-msgstr ""
+msgstr "翻译此文本为 %2：%1"
 
 #: runner/kaichatrunner.cpp:86
-#, fuzzy, kde-format
-#| msgctxt "@info:shell"
-#| msgid "Open Quick Ask"
+#, kde-format
 msgctxt "@info"
 msgid "Translate this text in Quick Ask"
-msgstr "打开快速提问"
+msgstr "在快速询问中翻译此文本"
 
 #: runner/kaichatrunner.cpp:87
 #, kde-format
@@ -597,18 +620,21 @@ msgid ""
 "\n"
 " %1"
 msgstr ""
+"翻译此文本为 %2：\n"
+"\n"
+" %1"
 
 #: runner/kaichatrunner.cpp:91
 #, kde-format
 msgctxt "@info"
 msgid "Fix: %1"
-msgstr ""
+msgstr "更正：%1"
 
 #: runner/kaichatrunner.cpp:92
 #, kde-format
 msgctxt "@info"
 msgid "Correct the spelling and grammar of this text"
-msgstr ""
+msgstr "更正此文本的拼写和语法"
 
 #: runner/kaichatrunner.cpp:93
 #, kde-format
@@ -618,33 +644,33 @@ msgid ""
 "\n"
 "%1"
 msgstr ""
+"更正此文本的拼写和语法：\n"
+"\n"
+"%1"
 
 #: runner/kaichatrunner.cpp:98
-#, fuzzy, kde-format
-#| msgid "KAIChat"
+#, kde-format
 msgctxt "@info"
 msgid "Ask KAIChat: %1"
-msgstr "KAIChat"
+msgstr "提问 KAIChat：%1"
 
 #: runner/kaichatrunner.cpp:98
-#, fuzzy, kde-format
-#| msgctxt "@info:shell"
-#| msgid "Open Quick Ask"
+#, kde-format
 msgctxt "@info"
 msgid "Open the answer in Quick Ask"
-msgstr "打开快速提问"
+msgstr "打开快速询问答案"
 
 #: runner/kaichatrunner.cpp:104
 #, kde-format
 msgctxt "@info"
 msgid "Ask in a new KAIChat chat: %1"
-msgstr ""
+msgstr "提问 KAIChat (新建对话)：%1"
 
 #: runner/kaichatrunner.cpp:105
 #, kde-format
 msgctxt "@info"
 msgid "Open KAIChat main window"
-msgstr ""
+msgstr "打开 KAIChat 主窗口"
 
 #: widgets/configure/kaichatconfigureaccessibilitytabwidget.cpp:24
 #, kde-format

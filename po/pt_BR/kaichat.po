@@ -7,8 +7,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kaichat\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-12 01:07+0000\n"
-"PO-Revision-Date: 2026-12-05 05:50-0300\n"
+"POT-Creation-Date: 2026-12-13 01:19+0000\n"
+"PO-Revision-Date: 2026-12-12 06:52-0300\n"
 "Last-Translator: Marcus Gama <marcus.gama@kde.org>\n"
 "Language-Team: Brazilian Portuguese <kde-i18n-pt_BR@kde.org>\n"
 "Language: pt_BR\n"
@@ -16,7 +16,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
-"X-Generator: Lokalize 26.08.3\n"
+"X-Generator: Lokalize 26.12.0\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -355,173 +355,219 @@ msgstr "Data atual é %1"
 msgid "Current date time is %1"
 msgstr "Data e hora atual é %1"
 
-#: plugins/tools/ripgrep/ripgreptoolplugin.cpp:23
+#: plugins/tools/listdir/listdirtoolplugin.cpp:22
 #, fuzzy
-#| msgid "Text to Speech"
-msgid "The text to search"
-msgstr "Texto para fala"
+#| msgid "The file name, relative to the configured output directory"
+msgid ""
+"The directory to list, relative to the configured root directory. Empty "
+"means the root directory"
+msgstr "O nome do arquivo, em relação ao diretório de saída configurado"
 
-#: plugins/tools/ripgrep/ripgreptoolplugin.cpp:29
-msgid "The directory where to search (default: configured root directory)"
-msgstr ""
-
-#: plugins/tools/ripgrep/ripgreptoolplugin.cpp:41
+#: plugins/tools/listdir/listdirtoolplugin.cpp:32
 #, fuzzy, kde-format
-#| msgid "Speech to Text"
-msgid "Search Text"
-msgstr "Fala para texto"
+#| msgctxt "@label:textbox"
+#| msgid "Root directory:"
+msgid "List Directory"
+msgstr "Diretório raiz:"
 
-#: plugins/tools/ripgrep/ripgreptoolplugin.cpp:46
+#: plugins/tools/listdir/listdirtoolplugin.cpp:37
 #, fuzzy, kde-format
-#| msgid "Use this tool to get current date time"
-msgid "Use this tool to search text in local files"
-msgstr "Use essa ferramenta para obter a data e hora atual"
+#| msgid "Use this tool to write text in a local file"
+msgid "Use this tool to list the files of a local directory"
+msgstr "Use essa ferramenta para escrever texto em um arquivo local"
 
-#: plugins/tools/ripgrep/ripgreptoolplugindialog.cpp:17
+#: plugins/tools/listdir/listdirtoolplugindialog.cpp:17
 #, fuzzy, kde-format
-#| msgid "Configure Date Time Tool"
-msgid "Configure Search Text Tool"
-msgstr "Configurar a ferramenta de data e hora"
+#| msgid "Configure Write File Tool"
+msgid "Configure List Directory Tool"
+msgstr "Configurar a ferramenta de escrever em arquivo"
 
-#: plugins/tools/ripgrep/ripgreptoolpluginjob.cpp:28
+#: plugins/tools/listdir/listdirtoolpluginjob.cpp:26
 #, fuzzy, kde-format
-#| msgctxt "@action"
-#| msgid "Search in Database…"
-msgid "Searching text."
-msgstr "Pesquisar no banco de dados…"
+#| msgctxt "@label:textbox"
+#| msgid "Root directory:"
+msgid "Listing directory."
+msgstr "Diretório raiz:"
 
-#: plugins/tools/ripgrep/ripgreptoolpluginjob.cpp:32
-#, kde-format
-msgid "rg executable not found."
-msgstr ""
-
+#: plugins/tools/listdir/listdirtoolpluginjob.cpp:39
 #: plugins/tools/ripgrep/ripgreptoolpluginjob.cpp:60
 #, kde-format
 msgid ""
 "Directory \"%1\" is not allowed: it must be an existing directory inside "
 "\"%2\"."
 msgstr ""
+"O diretório \"%1\" não é permitido: ele deve ser um diretório existente "
+"dentro de \"%2\"."
 
-#: plugins/tools/ripgrep/ripgreptoolpluginjob.cpp:84
-#, kde-format
-msgid "(Result truncated)"
-msgstr ""
+#: plugins/tools/listdir/listdirtoolpluginjob.cpp:42
+#, fuzzy, kde-format
+#| msgid "Write file is not implemented yet."
+msgid "List directory is not implemented yet."
+msgstr "A escrita em arquivos ainda não foi implementada."
 
-#: plugins/tools/ripgrep/ripgreptoolpluginjob.cpp:89
-#, kde-format
-msgid "No match found."
-msgstr ""
-
-#: plugins/tools/ripgrep/ripgreptoolpluginjob.cpp:92
-#, kde-format
-msgid "Search failed: %1"
-msgstr ""
-
-#: plugins/tools/ripgrep/ripgreptoolpluginjob.cpp:105
-#, kde-format
-msgid "Impossible to start."
-msgstr ""
-
+#: plugins/tools/listdir/listdirtoolpluginwidget.cpp:11
 #: plugins/tools/ripgrep/ripgreptoolpluginwidget.cpp:12
 #: plugins/tools/searchfile/searchfiletoolpluginwidget.cpp:15
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Root directory:"
+msgstr "Diretório raiz:"
+
+#: plugins/tools/listdir/listdirtoolpluginwidget.cpp:12
+#, fuzzy, kde-format
+#| msgctxt "@info:tooltip"
+#| msgid ""
+#| "The model can only write files in this directory and its subdirectories"
+msgctxt "@info:tooltip"
+msgid "The model can only list files in this directory and its subdirectories"
 msgstr ""
+"O modelo só pode escrever em arquivos neste diretório e em seus subdiretórios"
+
+#: plugins/tools/ripgrep/ripgreptoolplugin.cpp:23
+msgid "The text to search"
+msgstr "Texto para buscar"
+
+#: plugins/tools/ripgrep/ripgreptoolplugin.cpp:29
+msgid "The directory where to search (default: configured root directory)"
+msgstr "O diretório onde realizar a busca (padrão: diretório raiz configurado)"
+
+#: plugins/tools/ripgrep/ripgreptoolplugin.cpp:41
+#, kde-format
+msgid "Search Text"
+msgstr "Buscar texto"
+
+#: plugins/tools/ripgrep/ripgreptoolplugin.cpp:46
+#, kde-format
+msgid "Use this tool to search text in local files"
+msgstr "Use esta ferramenta para pesquisar texto em arquivos locais"
+
+#: plugins/tools/ripgrep/ripgreptoolplugindialog.cpp:17
+#, kde-format
+msgid "Configure Search Text Tool"
+msgstr "Configurar a ferramenta de buscar texto"
+
+#: plugins/tools/ripgrep/ripgreptoolpluginjob.cpp:28
+#, kde-format
+msgid "Searching text."
+msgstr "Procurando texto."
+
+#: plugins/tools/ripgrep/ripgreptoolpluginjob.cpp:32
+#, kde-format
+msgid "rg executable not found."
+msgstr "Executável rg não encontrado."
+
+#: plugins/tools/ripgrep/ripgreptoolpluginjob.cpp:84
+#, kde-format
+msgid "(Result truncated)"
+msgstr "(Resultado truncado)"
+
+#: plugins/tools/ripgrep/ripgreptoolpluginjob.cpp:89
+#, kde-format
+msgid "No match found."
+msgstr "Nenhuma correspondência encontrada."
+
+#: plugins/tools/ripgrep/ripgreptoolpluginjob.cpp:92
+#, kde-format
+msgid "Search failed: %1"
+msgstr "Pesquisa falhou: %1"
+
+#: plugins/tools/ripgrep/ripgreptoolpluginjob.cpp:105
+#, kde-format
+msgid "Impossible to start."
+msgstr "Não foi possível iniciar."
 
 #: plugins/tools/ripgrep/ripgreptoolpluginwidget.cpp:13
 #: plugins/tools/searchfile/searchfiletoolpluginwidget.cpp:16
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "The model can only search in this directory and its subdirectories"
-msgstr ""
+msgstr "O modelo só pode pesquisar neste diretório e em seus subdiretórios"
 
 #: plugins/tools/searchfile/searchfiletoolplugin.cpp:22
 msgid "The file name or wildcard pattern to search (for example \"*.cpp\")"
 msgstr ""
+"O nome do arquivo ou padrão de caractere curinga a ser pesquisado (por "
+"exemplo, \"*.cpp\")"
 
 #: plugins/tools/searchfile/searchfiletoolplugin.cpp:28
 msgid "The directory where to search"
-msgstr ""
+msgstr "O diretório onde pesquisar"
 
 #: plugins/tools/searchfile/searchfiletoolplugin.cpp:40
 #, kde-format
 msgid "Search File"
-msgstr ""
+msgstr "Pesquisar arquivo"
 
 #: plugins/tools/searchfile/searchfiletoolplugin.cpp:45
-#, fuzzy, kde-format
-#| msgid "Use this tool to get current date time"
+#, kde-format
 msgid "Use this tool to search local files by name"
-msgstr "Use essa ferramenta para obter a data e hora atual"
+msgstr "Use esta ferramenta para pesquisar arquivos locais por nome"
 
 #: plugins/tools/searchfile/searchfiletoolplugindialog.cpp:17
-#, fuzzy, kde-format
-#| msgid "Configure Date Time Tool"
+#, kde-format
 msgid "Configure Search File Tool"
-msgstr "Configurar a ferramenta de data e hora"
+msgstr "Configurar a ferramenta de pesquisar arquivo"
 
 #: plugins/tools/searchfile/searchfiletoolpluginjob.cpp:26
 #, kde-format
 msgid "Searching files."
-msgstr ""
+msgstr "Pesquisando arquivos."
 
 #: plugins/tools/searchfile/searchfiletoolpluginjob.cpp:41
 #, kde-format
 msgid "Search file is not implemented yet."
-msgstr ""
+msgstr "A pesquisa em arquivos ainda não foi implementada."
 
 #: plugins/tools/writefile/writefiletoolplugin.cpp:22
 msgid "The file name, relative to the configured output directory"
-msgstr ""
+msgstr "O nome do arquivo, em relação ao diretório de saída configurado"
 
 #: plugins/tools/writefile/writefiletoolplugin.cpp:28
 msgid "The text to write in the file"
-msgstr ""
+msgstr "O texto a ser escrito no arquivo"
 
 #: plugins/tools/writefile/writefiletoolplugin.cpp:40
 #, kde-format
 msgid "Write File"
-msgstr ""
+msgstr "Escrever em arquivo"
 
 #: plugins/tools/writefile/writefiletoolplugin.cpp:45
-#, fuzzy, kde-format
-#| msgid "Use this tool to get current date time"
+#, kde-format
 msgid "Use this tool to write text in a local file"
-msgstr "Use essa ferramenta para obter a data e hora atual"
+msgstr "Use essa ferramenta para escrever texto em um arquivo local"
 
 #: plugins/tools/writefile/writefiletoolplugindialog.cpp:17
-#, fuzzy, kde-format
-#| msgid "Configure Date Time Tool"
+#, kde-format
 msgid "Configure Write File Tool"
-msgstr "Configurar a ferramenta de data e hora"
+msgstr "Configurar a ferramenta de escrever em arquivo"
 
 #: plugins/tools/writefile/writefiletoolpluginjob.cpp:26
 #, kde-format
 msgid "Writing file."
-msgstr ""
+msgstr "Escrevendo arquivo."
 
 #: plugins/tools/writefile/writefiletoolpluginjob.cpp:42
 #, kde-format
 msgid "File \"%1\" is not allowed: it must be inside \"%2\"."
-msgstr ""
+msgstr "O arquivo \"%1\" não é permitido: ele deve estar dentro de \"%2\"."
 
 #: plugins/tools/writefile/writefiletoolpluginjob.cpp:45
 #, kde-format
 msgid "Write file is not implemented yet."
-msgstr ""
+msgstr "A escrita em arquivos ainda não foi implementada."
 
 #: plugins/tools/writefile/writefiletoolpluginwidget.cpp:11
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Output directory:"
-msgstr ""
+msgstr "Diretório de saída:"
 
 #: plugins/tools/writefile/writefiletoolpluginwidget.cpp:12
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "The model can only write files in this directory and its subdirectories"
 msgstr ""
+"O modelo só pode escrever em arquivos neste diretório e em seus subdiretórios"
 
 #: runner/kaichatrunner.cpp:72
 #, kde-format

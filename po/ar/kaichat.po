@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kaichat\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-12 01:07+0000\n"
+"POT-Creation-Date: 2026-12-13 01:19+0000\n"
 "PO-Revision-Date: 2026-12-10 09:52+0400\n"
 "Last-Translator: Zayed Al-Saidi <zayed.alsaidi@gmail.com>\n"
 "Language-Team: ar\n"
@@ -354,6 +354,61 @@ msgstr "التاريخ الحالي هو %1"
 msgid "Current date time is %1"
 msgstr "الوقت والتاريخ الحالي هو %1"
 
+#: plugins/tools/listdir/listdirtoolplugin.cpp:22
+msgid ""
+"The directory to list, relative to the configured root directory. Empty "
+"means the root directory"
+msgstr ""
+
+#: plugins/tools/listdir/listdirtoolplugin.cpp:32
+#, kde-format
+msgid "List Directory"
+msgstr ""
+
+#: plugins/tools/listdir/listdirtoolplugin.cpp:37
+#, fuzzy, kde-format
+#| msgid "Use this tool to get current date time"
+msgid "Use this tool to list the files of a local directory"
+msgstr "اِستخدم هذه الأداة لِجلب الوقت والتاريخ الحالي"
+
+#: plugins/tools/listdir/listdirtoolplugindialog.cpp:17
+#, fuzzy, kde-format
+#| msgid "Configure Date Time Tool"
+msgid "Configure List Directory Tool"
+msgstr "اضبط أداة الوقت والتاريخ"
+
+#: plugins/tools/listdir/listdirtoolpluginjob.cpp:26
+#, kde-format
+msgid "Listing directory."
+msgstr ""
+
+#: plugins/tools/listdir/listdirtoolpluginjob.cpp:39
+#: plugins/tools/ripgrep/ripgreptoolpluginjob.cpp:60
+#, kde-format
+msgid ""
+"Directory \"%1\" is not allowed: it must be an existing directory inside "
+"\"%2\"."
+msgstr ""
+
+#: plugins/tools/listdir/listdirtoolpluginjob.cpp:42
+#, kde-format
+msgid "List directory is not implemented yet."
+msgstr ""
+
+#: plugins/tools/listdir/listdirtoolpluginwidget.cpp:11
+#: plugins/tools/ripgrep/ripgreptoolpluginwidget.cpp:12
+#: plugins/tools/searchfile/searchfiletoolpluginwidget.cpp:15
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Root directory:"
+msgstr ""
+
+#: plugins/tools/listdir/listdirtoolpluginwidget.cpp:12
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "The model can only list files in this directory and its subdirectories"
+msgstr ""
+
 #: plugins/tools/ripgrep/ripgreptoolplugin.cpp:23
 #, fuzzy
 #| msgid "Text to Speech"
@@ -394,13 +449,6 @@ msgstr "البحث في قاعدة البيانات…"
 msgid "rg executable not found."
 msgstr ""
 
-#: plugins/tools/ripgrep/ripgreptoolpluginjob.cpp:60
-#, kde-format
-msgid ""
-"Directory \"%1\" is not allowed: it must be an existing directory inside "
-"\"%2\"."
-msgstr ""
-
 #: plugins/tools/ripgrep/ripgreptoolpluginjob.cpp:84
 #, kde-format
 msgid "(Result truncated)"
@@ -419,13 +467,6 @@ msgstr ""
 #: plugins/tools/ripgrep/ripgreptoolpluginjob.cpp:105
 #, kde-format
 msgid "Impossible to start."
-msgstr ""
-
-#: plugins/tools/ripgrep/ripgreptoolpluginwidget.cpp:12
-#: plugins/tools/searchfile/searchfiletoolpluginwidget.cpp:15
-#, kde-format
-msgctxt "@label:textbox"
-msgid "Root directory:"
 msgstr ""
 
 #: plugins/tools/ripgrep/ripgreptoolpluginwidget.cpp:13
