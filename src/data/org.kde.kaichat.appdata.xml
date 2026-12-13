@@ -158,6 +158,16 @@
       <description>
         <ul>
           <li>Add Search Text Tool Plugin based on rg application</li>
+          <li xml:lang="ca">Afegeix un connector d'eina de text de cerca basat en l'aplicació «rg»</li>
+          <li xml:lang="es">Añadir complemento de búsqueda de texto basado en la aplicación rg.</li>
+          <li xml:lang="ka">დაემატა rg-ზე დაფუძნებული ტექსტის ძებნის დამატება</li>
+          <li xml:lang="nl">Voeg de Zoek-teksthulpmiddel-plug-in toe, gebaseerd op de rg-toepassing.</li>
+          <li xml:lang="pt-BR">Adicionado plugin de busca de texto com base no aplicativo rg</li>
+          <li xml:lang="ru">Добавлен модуль инструмента поиска текста на основе приложения rg</li>
+          <li xml:lang="sk">Pridaný modul nástroja hľadania textu založený na aplikácii rg</li>
+          <li xml:lang="sl">Dodaj vtičnik orodja za iskanje besedila, ki temelji na aplikaciji rg</li>
+          <li xml:lang="tr">rg uygulamasını temel alarak metin arama aracını ekle</li>
+          <li xml:lang="uk">Додано додаток інструменту пошуку тексту на основі програми rg</li>
           <li>Add Purpose plugin</li>
           <li xml:lang="ar">أضيف ملحق Purpose</li>
           <li xml:lang="ca">Afegeix el connector Purpose</li>
@@ -168,9 +178,11 @@
           <li xml:lang="nl">Doel-plug-in toevoegen</li>
           <li xml:lang="pt-BR">Adicionado o plugin de finalidade</li>
           <li xml:lang="ru">Добавление модуля Purpose</li>
+          <li xml:lang="sk">Pridaný modul Purpose</li>
           <li xml:lang="sl">Dodaj vtičnik Purpose</li>
           <li xml:lang="tr">Purpose eklentisi ekle</li>
           <li xml:lang="uk">Додано додаток Purpose</li>
+          <li xml:lang="zh-CN">添加 Purpose 插件</li>
           <li>Add runner plugin</li>
           <li xml:lang="ar">أضيف ملحق المشغّل</li>
           <li xml:lang="ca">Afegeix el connector «runner»</li>
@@ -181,9 +193,11 @@
           <li xml:lang="nl">Runner-plug-in toevoegen</li>
           <li xml:lang="pt-BR">Adicionado plugin de execução</li>
           <li xml:lang="ru">Добавление модуля KRunner</li>
+          <li xml:lang="sk">Pridaný modul spúšťača</li>
           <li xml:lang="sl">Dodaj vtičnik za izvajalnik</li>
           <li xml:lang="tr">Runner eklentisi ekle</li>
           <li xml:lang="uk">Додано додаток запуску</li>
+          <li xml:lang="zh-CN">添加 runner 插件</li>
           <li>Allow to define MCP server from installed packages on system</li>
           <li xml:lang="ar">السماح بتعريف خادوم MCP من الحزم المثبتة على النظام</li>
           <li xml:lang="ca">Permet definir un servidor MCP a partir de paquets instal·lats en el sistema</li>
@@ -194,9 +208,11 @@
           <li xml:lang="nl">Maakt het mogelijk om een ​​MCP-server te definiëren vanuit geïnstalleerde pakketten op het systeem</li>
           <li xml:lang="pt-BR">Permite definir um servidor MCP a partir de pacotes instalados no sistema</li>
           <li xml:lang="ru">Добавлена возможность задать сервер MCP из пакетов, установленных в системе</li>
+          <li xml:lang="sk">Umožňuje definovať server MCP z balíkov nainštalovaných v systéme</li>
           <li xml:lang="sl">Omogoči določanje strežnika MCP na podlagi paketov, nameščenih v sistemu</li>
           <li xml:lang="tr">Sistemdeki kurulu paketlerden MCP sunucusu tanımlama desteği</li>
           <li xml:lang="uk">Уможливлено визначення сервера MCP за встановленими у системі пакунками</li>
+          <li xml:lang="zh-CN">允许从系统已安装的软件包定义 MCP 服务器</li>
           <li>Add Dolphin menu actions.</li>
           <li xml:lang="ar">إضافة إجراءات قائمة دولفين.</li>
           <li xml:lang="ca">Afegeix accions de menú del Dolphin.</li>
@@ -208,6 +224,7 @@
           <li xml:lang="nl">Voeg acties toe aan het Dolphin-menu.</li>
           <li xml:lang="pt-BR">Adicionadas ações ao menu do Dolphin.</li>
           <li xml:lang="ru">Добавлены действия в меню Dolphin.</li>
+          <li xml:lang="sk">Pridané akcie ponuky Dolphinu.</li>
           <li xml:lang="sl">Dodaj dejanja menija Dolphina.</li>
           <li xml:lang="tr">Dolphin menü eylemlerini ekle</li>
           <li xml:lang="uk">Додано пункти меню дій Dolphin.</li>
