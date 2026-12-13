@@ -13,9 +13,11 @@
                 "Name[nl]": "Laurent Montel",
                 "Name[pt_BR]": "Laurent Montel",
                 "Name[ru]": "Laurent Montel",
+                "Name[sk]": "Laurent Montel",
                 "Name[sl]": "Laurent Montel",
                 "Name[tr]": "Laurent Montel",
-                "Name[uk]": "Laurent Montel"
+                "Name[uk]": "Laurent Montel",
+                "Name[zh_CN]": "Laurent Montel"
             }
         ],
         "Category": "Utilities",
@@ -29,9 +31,11 @@
         "Description[nl]": "Vat samen met KAIChat",
         "Description[pt_BR]": "Resumir com o KAIChat",
         "Description[ru]": "Кратко изложить с помощью KAIChat",
+        "Description[sk]": "Zhrnúť pomocou KAIChat",
         "Description[sl]": "Povzemi s KAIChatom",
         "Description[tr]": "KAIChat ile özetleyin",
         "Description[uk]": "Створення резюме за допомогою KAIChat",
+        "Description[zh_CN]": "用 KAIChat 总结摘要",
         "Icon": "kaichat",
         "License": "LGPL",
         "Name": "KAIChat Summarize",
@@ -44,9 +48,11 @@
         "Name[nl]": "KAIChat samenvatten",
         "Name[pt_BR]": "Resumir no KAIChat",
         "Name[ru]": "KAIChat: кратко изложить",
+        "Name[sk]": "KAIChat Zhrnúť",
         "Name[sl]": "KAIChat povzemi",
         "Name[tr]": "KAIChat Özetle",
-        "Name[uk]": "Резюме KAIChat"
+        "Name[uk]": "Резюме KAIChat",
+        "Name[zh_CN]": "KAIChat 总结摘要"
     },
     "X-Purpose-ActionDisplay": "Summarize with KAIChat",
     "X-Purpose-Configuration": [],

@@ -1,8 +1,28 @@
 {
     "KPlugin": {
         "Description": "This tool plugin allows to search files by name.",
+        "Description[ca]": "Aquest connector d'eina permet cercar fitxers per nom.",
+        "Description[es]": "Este complemento le permite buscar archivos por su nombre.",
+        "Description[ka]": "ეს დამატება საშუალებას გაძლევთ, ფაილები სახელით ეძებოთ.",
+        "Description[nl]": "Deze hulpmiddel plug-in biedt u het zoeken naar bestanden op naam.",
+        "Description[pt_BR]": "Este plugin permite pesquisar arquivos por nome.",
+        "Description[ru]": "Этот инструмент позволяет искать файлы по имени.",
+        "Description[sk]": "Tento modul nástroja umožňuje hľadať súbory podľa názvu.",
+        "Description[sl]": "Ta vtičnik omogoča iskanje datotek po imenu.",
+        "Description[tr]": "Bu eklenti, dosyaları ara göre aramanıza olanak tanır.",
+        "Description[uk]": "За допомогою цього додатка можна шукати файли за назвою.",
         "EnabledByDefault": false,
         "Name": "Search File",
+        "Name[ca]": "Cerca un fitxer",
+        "Name[es]": "Buscar archivo",
+        "Name[ka]": "ფაილის მოძებნა",
+        "Name[nl]": "Zoekbestand",
+        "Name[pt_BR]": "Pesquisar arquivo",
+        "Name[ru]": "Поиск файлов",
+        "Name[sk]": "Hľadať súbor",
+        "Name[sl]": "Išči datoteko",
+        "Name[tr]": "Dosya Ara",
+        "Name[uk]": "Пошук файла",
         "Version": "1.0"
     }
 }

@@ -1,8 +1,28 @@
 {
     "KPlugin": {
         "Description": "This tool plugin allows to search text in local files with ripgrep.",
+        "Description[ca]": "Aquest connector d'eina permet cercar text en fitxers locals amb «ripgrep».",
+        "Description[es]": "Este complemento le permite buscar texto en archivos locales con ripgrep.",
+        "Description[ka]": "ეს დამატება საშუალება გაძლევთ, ეძებოთ ტექსტი ლოკალურ ფაილებში ripgrep-ით.",
+        "Description[nl]": "Deze hulpmiddel plug-in biedt u het zoeken van tekst in lokale bestanden met ripgrep.",
+        "Description[pt_BR]": "Este plugin permite buscar texto em arquivos locais usando o ripgrep.",
+        "Description[ru]": "Этот инструмент позволяет искать текст в локальных файлах с помощью ripgrep.",
+        "Description[sk]": "Tento modul nástroja umožňuje hľadať text v lokálnych súboroch pomocou ripgrep.",
+        "Description[sl]": "Ta vtičnik omogoča iskanje besedila v lokalnih datotekah s pomočjo orodja ripgrep.",
+        "Description[tr]": "Bu eklenti, ripgrep ile yerel dosyalarda metin aramaya olanak tanır.",
+        "Description[uk]": "За допомогою цього додатка можна шукати фрагменти тексту у локальних файлах з використанням ripgrep.",
         "EnabledByDefault": false,
         "Name": "Search Text (ripgrep)",
+        "Name[ca]": "Cerca un text (ripgrep)",
+        "Name[es]": "Buscar texto (ripgrep)",
+        "Name[ka]": "ტექსტის ძებნა (ripgrep)",
+        "Name[nl]": "Zoektekst (ripgrep)",
+        "Name[pt_BR]": "Buscar texto (ripgrep)",
+        "Name[ru]": "Поиск текста (ripgrep)",
+        "Name[sk]": "Hľadať text (ripgrep)",
+        "Name[sl]": "Išči besedilo (ripgrep)",
+        "Name[tr]": "Metin Ara (ripgrep)",
+        "Name[uk]": "Пошук тексту (ripgrep)",
         "Version": "1.0"
     }
 }

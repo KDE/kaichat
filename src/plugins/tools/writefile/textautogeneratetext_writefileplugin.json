@@ -1,8 +1,28 @@
 {
     "KPlugin": {
         "Description": "This tool plugin allows to write results in a local file.",
+        "Description[ca]": "Aquest connector d'eina permet escriure el resultat en un fitxer local.",
+        "Description[es]": "Este complemento le permite escribir el resultado en un archivo local.",
+        "Description[ka]": "ეს დამატება საშუალებას გაძლევთ, შედეგები ლოკალურ ფაილში ჩაწეროთ.",
+        "Description[nl]": "Deze hulpmiddel plug-in biedt u het schrijven van resultaten in een lokaal bestand.",
+        "Description[pt_BR]": "Este plugin de ferramenta permite escrever resultados em um arquivo local.",
+        "Description[ru]": "Этот инструмент позволяет записывать результаты в локальный файл.",
+        "Description[sk]": "Tento modul nástroja umožňuje zapísať výsledky do lokálneho súboru.",
+        "Description[sl]": "Ta vtičnik orodja omogoča zapisovanje rezultatov v lokalno datoteko.",
+        "Description[tr]": "Bu eklenti, sonuçları yerel bir dosyaya yazmanıza olanak tanır.",
+        "Description[uk]": "За допомогою цього додатка можна записувати результати до локального файла.",
         "EnabledByDefault": false,
         "Name": "Write File",
+        "Name[ca]": "Escriu un fitxer",
+        "Name[es]": "Escribir archivo",
+        "Name[ka]": "ფაილში ჩაწერა",
+        "Name[nl]": "Schrijfbestand",
+        "Name[pt_BR]": "Escrever em arquivo",
+        "Name[ru]": "Запись файла",
+        "Name[sk]": "Zapísať súbor",
+        "Name[sl]": "Zapiši datoteko",
+        "Name[tr]": "Dosyaya Yaz",
+        "Name[uk]": "Запис файла",
         "Version": "1.0"
     }
 }

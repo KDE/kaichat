@@ -13,9 +13,11 @@
                 "Name[nl]": "Laurent Montel",
                 "Name[pt_BR]": "Laurent Montel",
                 "Name[ru]": "Laurent Montel",
+                "Name[sk]": "Laurent Montel",
                 "Name[sl]": "Laurent Montel",
                 "Name[tr]": "Laurent Montel",
-                "Name[uk]": "Laurent Montel"
+                "Name[uk]": "Laurent Montel",
+                "Name[zh_CN]": "Laurent Montel"
             }
         ],
         "Category": "Utilities",
@@ -29,9 +31,11 @@
         "Description[nl]": "Corrigeer spelling en grammatica met KAIChat",
         "Description[pt_BR]": "Corrigir a ortografia e a gramática com o KAIChat",
         "Description[ru]": "Исправить орфографию и грамматику с помощью KAIChat",
+        "Description[sk]": "Opraviť pravopis a gramatiku pomocou KAIChat",
         "Description[sl]": "Popravi črkovanje in slovnica s KAIChatom",
         "Description[tr]": "KAIChat ile yazımı ve dil bilgisini düzeltin",
         "Description[uk]": "Виправлення написання та граматики за допомогою KAIChat",
+        "Description[zh_CN]": "用 KAIChat 校正拼写和语法",
         "Icon": "kaichat",
         "License": "LGPL",
         "Name": "KAIChat Fix Text",
@@ -44,9 +48,11 @@
         "Name[nl]": "KAIChat tekst corrigeren",
         "Name[pt_BR]": "Corrigir texto no KAIChat",
         "Name[ru]": "KAIChat: исправить текст",
+        "Name[sk]": "KAIChat Opraviť text",
         "Name[sl]": "KAIChat popravlja besedilo",
         "Name[tr]": "KAIChat Metni Düzelt",
-        "Name[uk]": "Виправлення тексту KAIChat"
+        "Name[uk]": "Виправлення тексту KAIChat",
+        "Name[zh_CN]": "KAIChat 修复文本"
     },
     "X-Purpose-ActionDisplay": "Fix Text with KAIChat",
     "X-Purpose-Configuration": [],

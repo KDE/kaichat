@@ -14,9 +14,11 @@
                 "Name[nl]": "Laurent Montel",
                 "Name[pt_BR]": "Laurent Montel",
                 "Name[ru]": "Laurent Montel",
+                "Name[sk]": "Laurent Montel",
                 "Name[sl]": "Laurent Montel",
                 "Name[tr]": "Laurent Montel",
-                "Name[uk]": "Laurent Montel"
+                "Name[uk]": "Laurent Montel",
+                "Name[zh_CN]": "Laurent Montel"
             }
         ],
         "Description": "Ask a question to KAIChat",
@@ -30,9 +32,11 @@
         "Description[nl]": "Stel een vraag aan KAIChat",
         "Description[pt_BR]": "Faça uma pergunta ao KAIChat",
         "Description[ru]": "Задать вопрос KAIChat",
+        "Description[sk]": "Opýtať sa KAIChat",
         "Description[sl]": "Zastavite vprašanje KAIChatu",
         "Description[tr]": "KAIChat’e bir soru sorun",
         "Description[uk]": "Поставте питання KAIChat",
+        "Description[zh_CN]": "使用 KAIChat 与 AI 对话",
         "EnabledByDefault": true,
         "Icon": "kaichat",
         "License": "LGPL",
@@ -47,9 +51,11 @@
         "Name[nl]": "KAIChat",
         "Name[pt_BR]": "KAIChat",
         "Name[ru]": "KAIChat",
+        "Name[sk]": "KAIChat",
         "Name[sl]": "KAIChat",
         "Name[tr]": "KAIChat",
         "Name[uk]": "KAIChat",
+        "Name[zh_CN]": "KAIChat AI 对话工具",
         "Version": "1.0"
     },
     "X-Plasma-Runner-Syntax-Descriptions": [

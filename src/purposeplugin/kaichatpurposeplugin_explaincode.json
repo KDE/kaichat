@@ -13,9 +13,11 @@
                 "Name[nl]": "Laurent Montel",
                 "Name[pt_BR]": "Laurent Montel",
                 "Name[ru]": "Laurent Montel",
+                "Name[sk]": "Laurent Montel",
                 "Name[sl]": "Laurent Montel",
                 "Name[tr]": "Laurent Montel",
-                "Name[uk]": "Laurent Montel"
+                "Name[uk]": "Laurent Montel",
+                "Name[zh_CN]": "Laurent Montel"
             }
         ],
         "Category": "Utilities",
@@ -29,9 +31,11 @@
         "Description[nl]": "Leg code uit met KAIChat",
         "Description[pt_BR]": "Explicar código com o KAIChat",
         "Description[ru]": "Объяснить код с помощью KAIChat",
+        "Description[sk]": "Vysvetliť kód pomocou KAIChat",
         "Description[sl]": "Razloži kodo s KAIChatom",
         "Description[tr]": "KAIChat ile kodu açıklayın",
         "Description[uk]": "Пояснення коду за допомогою KAIChat",
+        "Description[zh_CN]": "用 KAIChat 解释代码",
         "Icon": "kaichat",
         "License": "LGPL",
         "Name": "KAIChat Explain Code",
@@ -44,9 +48,11 @@
         "Name[nl]": "KAIChat leg code uit",
         "Name[pt_BR]": "Explicar código no KAIChat",
         "Name[ru]": "KAIChat: объяснить код",
+        "Name[sk]": "KAIChat Vysvetliť kód",
         "Name[sl]": "KAIChat razlaga kode",
         "Name[tr]": "KAIChat Kodu Açıkla",
-        "Name[uk]": "Пояснення коду KAIChat"
+        "Name[uk]": "Пояснення коду KAIChat",
+        "Name[zh_CN]": "KAIChat 解释代码"
     },
     "X-Purpose-ActionDisplay": "Explain Code with KAIChat",
     "X-Purpose-Configuration": [],

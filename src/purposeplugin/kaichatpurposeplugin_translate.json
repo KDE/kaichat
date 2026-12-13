@@ -13,9 +13,11 @@
                 "Name[nl]": "Laurent Montel",
                 "Name[pt_BR]": "Laurent Montel",
                 "Name[ru]": "Laurent Montel",
+                "Name[sk]": "Laurent Montel",
                 "Name[sl]": "Laurent Montel",
                 "Name[tr]": "Laurent Montel",
-                "Name[uk]": "Laurent Montel"
+                "Name[uk]": "Laurent Montel",
+                "Name[zh_CN]": "Laurent Montel"
             }
         ],
         "Category": "Utilities",
@@ -29,9 +31,11 @@
         "Description[nl]": "Vertalen met KAIChat",
         "Description[pt_BR]": "Traduzir com o KAIChat",
         "Description[ru]": "Перевести с помощью KAIChat",
+        "Description[sk]": "Preložiť pomocou KAIChat",
         "Description[sl]": "Prevedi s KAIChatom",
         "Description[tr]": "KAIChat ile çeviri yapın",
         "Description[uk]": "Переклад за допомогою KAIChat",
+        "Description[zh_CN]": "用 KAIChat 翻译",
         "Icon": "kaichat",
         "License": "LGPL",
         "Name": "KAIChat Translate",
@@ -44,9 +48,11 @@
         "Name[nl]": "KAIChat vertalen",
         "Name[pt_BR]": "Traduzir no KAIChat",
         "Name[ru]": "KAIChat: перевести",
+        "Name[sk]": "KAIChat Preložiť",
         "Name[sl]": "KAIChat prevedi",
         "Name[tr]": "KAIChat Çevir",
-        "Name[uk]": "Переклад KAIChat"
+        "Name[uk]": "Переклад KAIChat",
+        "Name[zh_CN]": "KAIChat 翻译"
     },
     "X-Purpose-ActionDisplay": "Translate with KAIChat",
     "X-Purpose-Configuration": [],

@@ -13,9 +13,11 @@
                 "Name[nl]": "Laurent Montel",
                 "Name[pt_BR]": "Laurent Montel",
                 "Name[ru]": "Laurent Montel",
+                "Name[sk]": "Laurent Montel",
                 "Name[sl]": "Laurent Montel",
                 "Name[tr]": "Laurent Montel",
-                "Name[uk]": "Laurent Montel"
+                "Name[uk]": "Laurent Montel",
+                "Name[zh_CN]": "Laurent Montel"
             }
         ],
         "Category": "Utilities",
@@ -29,9 +31,11 @@
         "Description[nl]": "Delen via KAIChat",
         "Description[pt_BR]": "Compartilhar via KAIChat",
         "Description[ru]": "Отправить в KAIChat",
+        "Description[sk]": "Zdieľať cez KAIChat",
         "Description[sl]": "Deli prek KAIChata",
         "Description[tr]": "KAIChat ile paylaşın",
         "Description[uk]": "Оприлюднення за допомогою KAIChat",
+        "Description[zh_CN]": "通过 KAIChat 分享",
         "Icon": "kaichat",
         "License": "LGPL",
         "Name": "KAIChat",
@@ -45,9 +49,11 @@
         "Name[nl]": "KAIChat",
         "Name[pt_BR]": "KAIChat",
         "Name[ru]": "KAIChat",
+        "Name[sk]": "KAIChat",
         "Name[sl]": "KAIChat",
         "Name[tr]": "KAIChat",
-        "Name[uk]": "KAIChat"
+        "Name[uk]": "KAIChat",
+        "Name[zh_CN]": "KAIChat AI 对话工具"
     },
     "X-Purpose-ActionDisplay": "Ask KAIChat…",
     "X-Purpose-Configuration": [],
