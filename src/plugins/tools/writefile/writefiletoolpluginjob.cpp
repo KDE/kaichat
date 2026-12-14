@@ -8,6 +8,9 @@
 #include "kaichat_writefileplugin_debug.h"
 #include "writefiletoolutils.h"
 #include <KLocalizedString>
+#include <QFileInfo>
+#include <QSaveFile>
+
 using namespace Qt::Literals::StringLiterals;
 WriteFileToolPluginJob::WriteFileToolPluginJob(QObject *parent)
     : TextAutoGenerateText::TextAutoGenerateTextToolPluginJob{parent}
@@ -41,8 +44,25 @@ void WriteFileToolPluginJob::start()
         qCWarning(KAICHAT_WRITEFILE_LOG) << "Refused file name:" << fileName;
         out = i18n("File \"%1\" is not allowed: it must be inside \"%2\".", fileName, WriteFileToolUtils::outputDirectory());
     } else {
-        // TODO write content in filePath (overwrite? append? ask confirmation?)
-        out = i18n("Write file is not implemented yet.");
+        if (QFileInfo(filePath).exists()) {
+            out = i18n("File \"%1\" already exists.", fileName);
+        } else {
+            QSaveFile file(filePath);
+            if (!file.open(QIODevice::WriteOnly)) {
+                out = i18n("File \"%1\" is not writable: %2.", fileName, file.errorString());
+            } else {
+                const QByteArray data = content.toUtf8();
+                if (file.write(data) != data.size()) {
+                    out = i18n("Could not write all data to file.");
+                } else {
+                    if (!file.commit()) {
+                        out = i18n("Could not finalize the file.");
+                    } else {
+                        out = i18n("Content saved in \"%1\".", fileName);
+                    }
+                }
+            }
+        }
     }
 
     const TextAutoGenerateText::TextAutoGenerateTextToolPlugin::TextToolPluginInfo info{
