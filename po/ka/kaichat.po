@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kaichat\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-13 01:19+0000\n"
+"POT-Creation-Date: 2026-12-14 01:11+0000\n"
 "PO-Revision-Date: 2026-12-12 07:05+0100\n"
 "Last-Translator: Temuri Doghonadze <temuri.doghonadze@gmail.com>\n"
 "Language-Team: Georgian <kde-i18n-doc@kde.org>\n"
@@ -383,14 +383,14 @@ msgstr "გამოიყენეთ ეს ხელსაწყო ტექ
 msgid "Configure List Directory Tool"
 msgstr "ფაილში ჩაწერის ხელსაწყოს მორგება"
 
-#: plugins/tools/listdir/listdirtoolpluginjob.cpp:26
+#: plugins/tools/listdir/listdirtoolpluginjob.cpp:27
 #, fuzzy, kde-format
 #| msgctxt "@label:textbox"
 #| msgid "Root directory:"
 msgid "Listing directory."
 msgstr "ძირითადი საქაღალდე:"
 
-#: plugins/tools/listdir/listdirtoolpluginjob.cpp:39
+#: plugins/tools/listdir/listdirtoolpluginjob.cpp:40
 #: plugins/tools/ripgrep/ripgreptoolpluginjob.cpp:60
 #, kde-format
 msgid ""
@@ -400,11 +400,10 @@ msgstr ""
 "საქაღალდე \"%1\" დაშვებული არაა: უნდა იყოს არსებული საქაღალდე \"%2\"-ის "
 "შიგნით."
 
-#: plugins/tools/listdir/listdirtoolpluginjob.cpp:42
-#, fuzzy, kde-format
-#| msgid "Write file is not implemented yet."
-msgid "List directory is not implemented yet."
-msgstr "ფაილის ჩაწერა ჯერ განხორციელებული არაა."
+#: plugins/tools/listdir/listdirtoolpluginjob.cpp:47
+#, kde-format
+msgid "Directory \"%1\" is empty."
+msgstr ""
 
 #: plugins/tools/listdir/listdirtoolpluginwidget.cpp:11
 #: plugins/tools/ripgrep/ripgreptoolpluginwidget.cpp:12

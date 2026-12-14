@@ -8,8 +8,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kaichat\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-13 01:19+0000\n"
-"PO-Revision-Date: 2026-12-12 18:47+0100\n"
+"POT-Creation-Date: 2026-12-14 01:11+0000\n"
+"PO-Revision-Date: 2026-12-14 00:45+0100\n"
 "Last-Translator: Eloy Cuadra <ecuadra@eloihr.net>\n"
 "Language-Team: Spanish <kde-l10n-es@kde.org>\n"
 "Language: es\n"
@@ -357,40 +357,34 @@ msgid "Current date time is %1"
 msgstr "La fecha y hora actual es %1"
 
 #: plugins/tools/listdir/listdirtoolplugin.cpp:22
-#, fuzzy
-#| msgid "The file name, relative to the configured output directory"
 msgid ""
 "The directory to list, relative to the configured root directory. Empty "
 "means the root directory"
-msgstr "Nombre de archivo, relativo al directorio de salida configurado"
+msgstr ""
+"El directorio a listar, relativo al directorio raíz configurado. En blanco "
+"se refiere al directorio raíz."
 
 #: plugins/tools/listdir/listdirtoolplugin.cpp:32
-#, fuzzy, kde-format
-#| msgctxt "@label:textbox"
-#| msgid "Root directory:"
+#, kde-format
 msgid "List Directory"
-msgstr "Directorio raíz:"
+msgstr "Listar directorio"
 
 #: plugins/tools/listdir/listdirtoolplugin.cpp:37
-#, fuzzy, kde-format
-#| msgid "Use this tool to write text in a local file"
+#, kde-format
 msgid "Use this tool to list the files of a local directory"
-msgstr "Use esta herramienta para escribir texto en un archivo local"
+msgstr "Use esta herramienta para listar los archivos de un directorio local"
 
 #: plugins/tools/listdir/listdirtoolplugindialog.cpp:17
-#, fuzzy, kde-format
-#| msgid "Configure Write File Tool"
+#, kde-format
 msgid "Configure List Directory Tool"
-msgstr "Configurar la herramienta de escritura en archivo"
+msgstr "Configurar la herramienta de listar directorio"
 
-#: plugins/tools/listdir/listdirtoolpluginjob.cpp:26
-#, fuzzy, kde-format
-#| msgctxt "@label:textbox"
-#| msgid "Root directory:"
+#: plugins/tools/listdir/listdirtoolpluginjob.cpp:27
+#, kde-format
 msgid "Listing directory."
-msgstr "Directorio raíz:"
+msgstr "Listando directorio."
 
-#: plugins/tools/listdir/listdirtoolpluginjob.cpp:39
+#: plugins/tools/listdir/listdirtoolpluginjob.cpp:40
 #: plugins/tools/ripgrep/ripgreptoolpluginjob.cpp:60
 #, kde-format
 msgid ""
@@ -400,11 +394,10 @@ msgstr ""
 "El directorio «%1» no está permitido: debe ser un directorio existente "
 "dentro de «%2»."
 
-#: plugins/tools/listdir/listdirtoolpluginjob.cpp:42
-#, fuzzy, kde-format
-#| msgid "Write file is not implemented yet."
-msgid "List directory is not implemented yet."
-msgstr "La escritura en archivo todavía no está implementada."
+#: plugins/tools/listdir/listdirtoolpluginjob.cpp:47
+#, kde-format
+msgid "Directory \"%1\" is empty."
+msgstr ""
 
 #: plugins/tools/listdir/listdirtoolpluginwidget.cpp:11
 #: plugins/tools/ripgrep/ripgreptoolpluginwidget.cpp:12
@@ -415,14 +408,11 @@ msgid "Root directory:"
 msgstr "Directorio raíz:"
 
 #: plugins/tools/listdir/listdirtoolpluginwidget.cpp:12
-#, fuzzy, kde-format
-#| msgctxt "@info:tooltip"
-#| msgid ""
-#| "The model can only write files in this directory and its subdirectories"
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "The model can only list files in this directory and its subdirectories"
 msgstr ""
-"El modelo solo puede escribir archivos en este directorio y sus "
+"El modelo solo puede listar los archivos de este directorio y de sus "
 "subdirectorios"
 
 #: plugins/tools/ripgrep/ripgreptoolplugin.cpp:23
@@ -1087,3 +1077,7 @@ msgstr "Información de la cuenta"
 #, kde-format
 msgid "Returns the number of AI instances."
 msgstr "Devuelve el número de instancias de IA."
+
+#~| msgid "Write file is not implemented yet."
+#~ msgid "List directory is not implemented yet."
+#~ msgstr "El listado de directorios todavía no está implementada."

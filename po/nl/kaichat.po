@@ -6,8 +6,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kaichat\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-13 01:19+0000\n"
-"PO-Revision-Date: 2026-12-12 18:55+0100\n"
+"POT-Creation-Date: 2026-12-14 01:11+0000\n"
+"PO-Revision-Date: 2026-12-13 14:42+0100\n"
 "Last-Translator: freek <freekdekruijf@kde.nl>\n"
 "Language-Team: \n"
 "Language: nl\n"
@@ -356,41 +356,35 @@ msgid "Current date time is %1"
 msgstr "Huidige datum tijd is %1"
 
 #: plugins/tools/listdir/listdirtoolplugin.cpp:22
-#, fuzzy
-#| msgid "The file name, relative to the configured output directory"
 msgid ""
 "The directory to list, relative to the configured root directory. Empty "
 "means the root directory"
 msgstr ""
-"De bestandsnaam, relatief ten opzichte van de geconfigureerde uitvoermap"
+"De map waarvan de inhoud moet worden weergegeven, relatief ten opzichte van "
+"de geconfigureerde hoofdmap. Leeg betekent de hoofdmap."
 
 #: plugins/tools/listdir/listdirtoolplugin.cpp:32
-#, fuzzy, kde-format
-#| msgctxt "@label:textbox"
-#| msgid "Root directory:"
+#, kde-format
 msgid "List Directory"
-msgstr "Hoofdmap:"
+msgstr "Map weergeven"
 
 #: plugins/tools/listdir/listdirtoolplugin.cpp:37
-#, fuzzy, kde-format
-#| msgid "Use this tool to write text in a local file"
+#, kde-format
 msgid "Use this tool to list the files of a local directory"
-msgstr "Dit hulpmiddel gebruiken om tekst in een lokaal bestand te schrijven"
+msgstr ""
+"Dit hulpmiddel gebruiken om de bestanden in een lokale map weer te geven"
 
 #: plugins/tools/listdir/listdirtoolplugindialog.cpp:17
-#, fuzzy, kde-format
-#| msgid "Configure Write File Tool"
+#, kde-format
 msgid "Configure List Directory Tool"
-msgstr "Hulpmiddel bestand-schrijven configureren"
+msgstr "Hulpmiddel map-weergeven configureren"
 
-#: plugins/tools/listdir/listdirtoolpluginjob.cpp:26
-#, fuzzy, kde-format
-#| msgctxt "@label:textbox"
-#| msgid "Root directory:"
+#: plugins/tools/listdir/listdirtoolpluginjob.cpp:27
+#, kde-format
 msgid "Listing directory."
-msgstr "Hoofdmap:"
+msgstr "Map wordt weergegeven."
 
-#: plugins/tools/listdir/listdirtoolpluginjob.cpp:39
+#: plugins/tools/listdir/listdirtoolpluginjob.cpp:40
 #: plugins/tools/ripgrep/ripgreptoolpluginjob.cpp:60
 #, kde-format
 msgid ""
@@ -399,11 +393,10 @@ msgid ""
 msgstr ""
 "Map \"%1\" is niet toegestaan: het moet een bestaande map binnen \"%2\" zijn."
 
-#: plugins/tools/listdir/listdirtoolpluginjob.cpp:42
-#, fuzzy, kde-format
-#| msgid "Write file is not implemented yet."
-msgid "List directory is not implemented yet."
-msgstr "Bestand-schrijven is nog niet geïmplementeerd."
+#: plugins/tools/listdir/listdirtoolpluginjob.cpp:47
+#, kde-format
+msgid "Directory \"%1\" is empty."
+msgstr ""
 
 #: plugins/tools/listdir/listdirtoolpluginwidget.cpp:11
 #: plugins/tools/ripgrep/ripgreptoolpluginwidget.cpp:12
@@ -414,14 +407,10 @@ msgid "Root directory:"
 msgstr "Hoofdmap:"
 
 #: plugins/tools/listdir/listdirtoolpluginwidget.cpp:12
-#, fuzzy, kde-format
-#| msgctxt "@info:tooltip"
-#| msgid ""
-#| "The model can only write files in this directory and its subdirectories"
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "The model can only list files in this directory and its subdirectories"
-msgstr ""
-"Het model kan alleen in deze map en de bijbehorende submappen schrijven"
+msgstr "Het model kan alleen bestanden weergeven in deze map en zijn submappen"
 
 #: plugins/tools/ripgrep/ripgreptoolplugin.cpp:23
 msgid "The text to search"
@@ -1085,6 +1074,10 @@ msgstr "Account-informatie"
 #, kde-format
 msgid "Returns the number of AI instances."
 msgstr "Geeft het aantal AI exemplaren terug."
+
+#~| msgid "Write file is not implemented yet."
+#~ msgid "List directory is not implemented yet."
+#~ msgstr "Map-weergeven is nog niet geïmplementeerd."
 
 #~ msgid "Days"
 #~ msgstr "Dagen"

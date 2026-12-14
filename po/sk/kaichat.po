@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kaichat\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-13 01:19+0000\n"
+"POT-Creation-Date: 2026-12-14 01:11+0000\n"
 "PO-Revision-Date: 2026-04-03 00:47+0000\n"
 "Last-Translator: Automatically generated\n"
 "Language-Team: none\n"
@@ -380,14 +380,14 @@ msgstr "Použite tento nástroj na zápis textu do lokálneho súboru"
 msgid "Configure List Directory Tool"
 msgstr "Nastaviť nástroj zápisu súborov"
 
-#: plugins/tools/listdir/listdirtoolpluginjob.cpp:26
+#: plugins/tools/listdir/listdirtoolpluginjob.cpp:27
 #, fuzzy, kde-format
 #| msgctxt "@label:textbox"
 #| msgid "Root directory:"
 msgid "Listing directory."
 msgstr "Koreňový adresár:"
 
-#: plugins/tools/listdir/listdirtoolpluginjob.cpp:39
+#: plugins/tools/listdir/listdirtoolpluginjob.cpp:40
 #: plugins/tools/ripgrep/ripgreptoolpluginjob.cpp:60
 #, kde-format
 msgid ""
@@ -396,11 +396,10 @@ msgid ""
 msgstr ""
 "Adresár „%1“ nie je povolený: musí to byť existujúci adresár vnútri „%2“."
 
-#: plugins/tools/listdir/listdirtoolpluginjob.cpp:42
-#, fuzzy, kde-format
-#| msgid "Write file is not implemented yet."
-msgid "List directory is not implemented yet."
-msgstr "Zápis súborov zatiaľ nie je implementovaný."
+#: plugins/tools/listdir/listdirtoolpluginjob.cpp:47
+#, kde-format
+msgid "Directory \"%1\" is empty."
+msgstr ""
 
 #: plugins/tools/listdir/listdirtoolpluginwidget.cpp:11
 #: plugins/tools/ripgrep/ripgreptoolpluginwidget.cpp:12
@@ -1080,6 +1079,11 @@ msgstr "Informácie o konte"
 #, kde-format
 msgid "Returns the number of AI instances."
 msgstr "Vráti počet inštancií AI."
+
+#, fuzzy
+#~| msgid "Write file is not implemented yet."
+#~ msgid "List directory is not implemented yet."
+#~ msgstr "Zápis súborov zatiaľ nie je implementovaný."
 
 #~ msgctxt "@info:shell"
 #~ msgid "Start with specific instance"

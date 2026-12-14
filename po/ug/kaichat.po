@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kaichat\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-13 01:19+0000\n"
+"POT-Creation-Date: 2026-12-14 01:11+0000\n"
 "PO-Revision-Date: 2026-09-23 06:56+0900\n"
 "Last-Translator: Abduqadir Abliz <sahranbay@gmail.com>\n"
 "Language-Team: Uyghur <kde-i18n-doc@kde.org>\n"
@@ -375,12 +375,12 @@ msgstr ""
 msgid "Configure List Directory Tool"
 msgstr ""
 
-#: plugins/tools/listdir/listdirtoolpluginjob.cpp:26
+#: plugins/tools/listdir/listdirtoolpluginjob.cpp:27
 #, kde-format
 msgid "Listing directory."
 msgstr ""
 
-#: plugins/tools/listdir/listdirtoolpluginjob.cpp:39
+#: plugins/tools/listdir/listdirtoolpluginjob.cpp:40
 #: plugins/tools/ripgrep/ripgreptoolpluginjob.cpp:60
 #, kde-format
 msgid ""
@@ -388,9 +388,9 @@ msgid ""
 "\"%2\"."
 msgstr ""
 
-#: plugins/tools/listdir/listdirtoolpluginjob.cpp:42
+#: plugins/tools/listdir/listdirtoolpluginjob.cpp:47
 #, kde-format
-msgid "List directory is not implemented yet."
+msgid "Directory \"%1\" is empty."
 msgstr ""
 
 #: plugins/tools/listdir/listdirtoolpluginwidget.cpp:11

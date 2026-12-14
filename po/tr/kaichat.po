@@ -6,8 +6,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kaichat\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-13 01:19+0000\n"
-"PO-Revision-Date: 2026-12-12 17:45+0300\n"
+"POT-Creation-Date: 2026-12-14 01:11+0000\n"
+"PO-Revision-Date: 2026-12-13 14:28+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -354,40 +354,34 @@ msgid "Current date time is %1"
 msgstr "Geçerli tarih ve zaman %1"
 
 #: plugins/tools/listdir/listdirtoolplugin.cpp:22
-#, fuzzy
-#| msgid "The file name, relative to the configured output directory"
 msgid ""
 "The directory to list, relative to the configured root directory. Empty "
 "means the root directory"
-msgstr "Yapılandırılmış çıktı dizinine göreli olarak dosya adı"
+msgstr ""
+"Yapılandırılmış kök dizine göreli olarak listelenecek dizin. Boş, kök dizin "
+"anlanıma gelir."
 
 #: plugins/tools/listdir/listdirtoolplugin.cpp:32
-#, fuzzy, kde-format
-#| msgctxt "@label:textbox"
-#| msgid "Root directory:"
+#, kde-format
 msgid "List Directory"
-msgstr "Kök dizini:"
+msgstr "Dizini Listele"
 
 #: plugins/tools/listdir/listdirtoolplugin.cpp:37
-#, fuzzy, kde-format
-#| msgid "Use this tool to write text in a local file"
+#, kde-format
 msgid "Use this tool to list the files of a local directory"
-msgstr "Yerel bir dosyaya metin yazmak için bu aracı kullanın"
+msgstr "Yerel bir dizinin dosyalarını listelemek için bu aracı kullanın"
 
 #: plugins/tools/listdir/listdirtoolplugindialog.cpp:17
-#, fuzzy, kde-format
-#| msgid "Configure Write File Tool"
+#, kde-format
 msgid "Configure List Directory Tool"
-msgstr "Dosyaya Yaz Aracını Yapılandır"
+msgstr "Dizini Listele Aracını Yapılandır"
 
-#: plugins/tools/listdir/listdirtoolpluginjob.cpp:26
-#, fuzzy, kde-format
-#| msgctxt "@label:textbox"
-#| msgid "Root directory:"
+#: plugins/tools/listdir/listdirtoolpluginjob.cpp:27
+#, kde-format
 msgid "Listing directory."
-msgstr "Kök dizini:"
+msgstr "Dizin listeleniyor…"
 
-#: plugins/tools/listdir/listdirtoolpluginjob.cpp:39
+#: plugins/tools/listdir/listdirtoolpluginjob.cpp:40
 #: plugins/tools/ripgrep/ripgreptoolpluginjob.cpp:60
 #, kde-format
 msgid ""
@@ -396,11 +390,10 @@ msgid ""
 msgstr ""
 "“%1” dizinine izin verilmiyor. “%2” içinde var olan bir dizin olmalıdır."
 
-#: plugins/tools/listdir/listdirtoolpluginjob.cpp:42
-#, fuzzy, kde-format
-#| msgid "Write file is not implemented yet."
-msgid "List directory is not implemented yet."
-msgstr "Dosyaya yazma henüz gerçeklenmedi."
+#: plugins/tools/listdir/listdirtoolpluginjob.cpp:47
+#, kde-format
+msgid "Directory \"%1\" is empty."
+msgstr ""
 
 #: plugins/tools/listdir/listdirtoolpluginwidget.cpp:11
 #: plugins/tools/ripgrep/ripgreptoolpluginwidget.cpp:12
@@ -411,13 +404,10 @@ msgid "Root directory:"
 msgstr "Kök dizini:"
 
 #: plugins/tools/listdir/listdirtoolpluginwidget.cpp:12
-#, fuzzy, kde-format
-#| msgctxt "@info:tooltip"
-#| msgid ""
-#| "The model can only write files in this directory and its subdirectories"
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "The model can only list files in this directory and its subdirectories"
-msgstr "Model yalnızca bu dizinde ve alt dizinlerinde yazma yapabilir."
+msgstr "Model yalnızca bu dizinde ve alt dizinlerinde listeleme yapabilir."
 
 #: plugins/tools/ripgrep/ripgreptoolplugin.cpp:23
 msgid "The text to search"
@@ -1076,6 +1066,10 @@ msgstr "Hesap Bilgisi"
 #, kde-format
 msgid "Returns the number of AI instances."
 msgstr "Yapay zekâ örneklerinin sayısını döndürür."
+
+#~| msgid "Write file is not implemented yet."
+#~ msgid "List directory is not implemented yet."
+#~ msgstr "Dizin listeleme henüz gerçeklenmemiş."
 
 #~ msgid "Days"
 #~ msgstr "Gün"

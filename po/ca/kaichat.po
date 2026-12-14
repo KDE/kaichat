@@ -8,8 +8,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kaichat\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-13 01:19+0000\n"
-"PO-Revision-Date: 2026-12-12 13:18+0100\n"
+"POT-Creation-Date: 2026-12-14 01:11+0000\n"
+"PO-Revision-Date: 2026-12-13 10:52+0100\n"
 "Last-Translator: Josep M. Ferrer <txemaq@gmail.com>\n"
 "Language-Team: Catalan <kde-i18n-ca@kde.org>\n"
 "Language: ca\n"
@@ -356,40 +356,34 @@ msgid "Current date time is %1"
 msgstr "La data i hora actual és %1"
 
 #: plugins/tools/listdir/listdirtoolplugin.cpp:22
-#, fuzzy
-#| msgid "The file name, relative to the configured output directory"
 msgid ""
 "The directory to list, relative to the configured root directory. Empty "
 "means the root directory"
-msgstr "El nom del fitxer, relatiu al directori de sortida configurat"
+msgstr ""
+"El directori a llistar, relatiu al directori arrel configurat. Buit "
+"significa el directori arrel"
 
 #: plugins/tools/listdir/listdirtoolplugin.cpp:32
-#, fuzzy, kde-format
-#| msgctxt "@label:textbox"
-#| msgid "Root directory:"
+#, kde-format
 msgid "List Directory"
-msgstr "Directori arrel:"
+msgstr "Llista un directori"
 
 #: plugins/tools/listdir/listdirtoolplugin.cpp:37
-#, fuzzy, kde-format
-#| msgid "Use this tool to write text in a local file"
+#, kde-format
 msgid "Use this tool to list the files of a local directory"
-msgstr "Utilitzeu aquesta eina per a escriure text en un fitxer local"
+msgstr "Utilitzeu aquesta eina per a llistar els fitxers d'un directori local"
 
 #: plugins/tools/listdir/listdirtoolplugindialog.cpp:17
-#, fuzzy, kde-format
-#| msgid "Configure Write File Tool"
+#, kde-format
 msgid "Configure List Directory Tool"
-msgstr "Configuració de l'eina d'escriptura de fitxer"
+msgstr "Configuració de l'eina de llistat de directori"
 
-#: plugins/tools/listdir/listdirtoolpluginjob.cpp:26
-#, fuzzy, kde-format
-#| msgctxt "@label:textbox"
-#| msgid "Root directory:"
+#: plugins/tools/listdir/listdirtoolpluginjob.cpp:27
+#, kde-format
 msgid "Listing directory."
-msgstr "Directori arrel:"
+msgstr "S'està llistant el directori."
 
-#: plugins/tools/listdir/listdirtoolpluginjob.cpp:39
+#: plugins/tools/listdir/listdirtoolpluginjob.cpp:40
 #: plugins/tools/ripgrep/ripgreptoolpluginjob.cpp:60
 #, kde-format
 msgid ""
@@ -399,11 +393,10 @@ msgstr ""
 "El directori «%1» no està permès: ha de ser un directori existent dins de "
 "«%2»."
 
-#: plugins/tools/listdir/listdirtoolpluginjob.cpp:42
-#, fuzzy, kde-format
-#| msgid "Write file is not implemented yet."
-msgid "List directory is not implemented yet."
-msgstr "L'escriptura de fitxer encara no està implementada."
+#: plugins/tools/listdir/listdirtoolpluginjob.cpp:47
+#, kde-format
+msgid "Directory \"%1\" is empty."
+msgstr ""
 
 #: plugins/tools/listdir/listdirtoolpluginwidget.cpp:11
 #: plugins/tools/ripgrep/ripgreptoolpluginwidget.cpp:12
@@ -414,14 +407,12 @@ msgid "Root directory:"
 msgstr "Directori arrel:"
 
 #: plugins/tools/listdir/listdirtoolpluginwidget.cpp:12
-#, fuzzy, kde-format
-#| msgctxt "@info:tooltip"
-#| msgid ""
-#| "The model can only write files in this directory and its subdirectories"
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "The model can only list files in this directory and its subdirectories"
 msgstr ""
-"El model només pot escriure en aquest directori i els seus subdirectoris"
+"El model només pot llistar fitxers en aquest directori i els seus "
+"subdirectoris"
 
 #: plugins/tools/ripgrep/ripgreptoolplugin.cpp:23
 msgid "The text to search"
@@ -1082,6 +1073,10 @@ msgstr "Informació del compte"
 #, kde-format
 msgid "Returns the number of AI instances."
 msgstr "Retorna el nombre d'instàncies d'IA."
+
+#~| msgid "Write file is not implemented yet."
+#~ msgid "List directory is not implemented yet."
+#~ msgstr "El llistat de directori encara no està implementat."
 
 #~ msgid "Days"
 #~ msgstr "Dies"
