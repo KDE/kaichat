@@ -9,6 +9,8 @@
 #include "kaichat_editfileplugin_debug.h"
 #include "toolplugincommonutils.h"
 #include <KLocalizedString>
+#include <QFile>
+#include <QSaveFile>
 
 using namespace Qt::Literals::StringLiterals;
 EditFileToolPluginJob::EditFileToolPluginJob(QObject *parent)
@@ -48,10 +50,32 @@ void EditFileToolPluginJob::start()
     } else if (oldText.isEmpty()) {
         out = i18n("The text to replace is empty.");
     } else {
-        //  - read filePath (UTF-8), fail if it does not exist or is not readable
-        //  - count the occurrences of oldText: refuse 0 ("not found") and more than 1 ("not unique")
-        //  - replace it with newText and write the result back with QSaveFile
-        out = i18n("Editing file \"%1\" is not implemented yet.", fileName);
+        QFile file(filePath);
+        if (!file.open(QIODevice::ReadOnly)) {
+            out = i18n("File \"%1\" cannot be read: %2.", fileName, file.errorString());
+        } else {
+            QByteArray data = file.readAll();
+            file.close();
+            const QByteArray oldData = oldText.toUtf8();
+            const qsizetype index = data.indexOf(oldData);
+            if (index == -1) {
+                out = i18n("The text to replace was not found in \"%1\".", fileName);
+            } else if (data.indexOf(oldData, index + 1) != -1) {
+                out = i18n("The text to replace is not unique in \"%1\": add more context.", fileName);
+            } else {
+                data.replace(index, oldData.size(), newText.toUtf8());
+                QSaveFile resultFile(filePath);
+                if (!resultFile.open(QIODevice::WriteOnly)) {
+                    out = i18n("File \"%1\" is not writable: %2.", fileName, resultFile.errorString());
+                } else if (resultFile.write(data) != data.size()) {
+                    out = i18n("Could not write all data to file.");
+                } else if (!resultFile.commit()) {
+                    out = i18n("Could not finalize the file.");
+                } else {
+                    out = i18n("Content saved in \"%1\".", fileName);
+                }
+            }
+        }
     }
 
     const TextAutoGenerateText::TextAutoGenerateTextToolPlugin::TextToolPluginInfo info{
