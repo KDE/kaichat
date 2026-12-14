@@ -1,0 +1,76 @@
+/*
+  SPDX-FileCopyrightText: 2026 Laurent Montel <montel@kde.org>
+
+  SPDX-License-Identifier: GPL-2.0-or-later
+*/
+
+#include "editfiletoolplugin.h"
+#include "editfiletoolplugindialog.h"
+#include "editfiletoolpluginjob.h"
+#include "editfiletoolutils.h"
+#include <KLocalizedString>
+#include <KPluginFactory>
+K_PLUGIN_CLASS_WITH_JSON(EditFileToolPlugin, "textautogeneratetext_editfileplugin.json")
+
+using namespace Qt::Literals::StringLiterals;
+EditFileToolPlugin::EditFileToolPlugin(QObject *parent, const QVariantList &)
+    : TextAutoGenerateTextToolPlugin{parent}
+{
+    mToolNameId = "write_file_tool"_ba;
+    {
+        TextAutoGenerateText::TextAutoGenerateTextToolPluginProperty prop;
+        prop.setDescription(kli18n("The file name, relative to the configured directory"));
+        prop.setName(EditFileToolUtils::propertyFileName());
+        mProperties.append(std::move(prop));
+    }
+    {
+        TextAutoGenerateText::TextAutoGenerateTextToolPluginProperty prop;
+        prop.setDescription(kli18n("The exact text to replace, it must occur exactly once in the file"));
+        prop.setName(EditFileToolUtils::propertyOldText());
+        mProperties.append(std::move(prop));
+    }
+    {
+        TextAutoGenerateText::TextAutoGenerateTextToolPluginProperty prop;
+        prop.setDescription(kli18n("The text to put in its place"));
+        prop.setName(EditFileToolUtils::propertyNewText());
+        mProperties.append(std::move(prop));
+    }
+
+    mRequired = {EditFileToolUtils::propertyFileName(), EditFileToolUtils::propertyOldText(), EditFileToolUtils::propertyNewText()};
+}
+
+EditFileToolPlugin::~EditFileToolPlugin() = default;
+
+QString EditFileToolPlugin::displayName() const
+{
+    return i18n("Write File");
+}
+
+QString EditFileToolPlugin::description() const
+{
+    return i18n("Use this tool to replace text in a local file");
+}
+
+void EditFileToolPlugin::showConfigureDialog(QWidget *parent)
+{
+    EditFileToolPluginDialog dlg(this, parent);
+    dlg.exec();
+}
+
+TextAutoGenerateText::TextAutoGenerateTextToolPluginJob *EditFileToolPlugin::callTool()
+{
+    return new EditFileToolPluginJob(this);
+}
+
+QString EditFileToolPlugin::iconName() const
+{
+    return u"document-edit"_s;
+}
+
+int EditFileToolPlugin::order() const
+{
+    return 32;
+}
+
+#include "editfiletoolplugin.moc"
+#include "moc_editfiletoolplugin.cpp"
