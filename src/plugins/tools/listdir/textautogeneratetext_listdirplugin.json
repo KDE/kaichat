@@ -1,8 +1,26 @@
 {
     "KPlugin": {
         "Description": "This tool plugin allows to list the files of a local directory.",
+        "Description[ca]": "Aquest connector d'eina permet llistar els fitxers d'un directori local.",
+        "Description[cs]": "Tento nástrojový modul umožňuje zobrazit seznam souborů v místním adresáři.",
+        "Description[es]": "Este complemento le permite listar los archivos de un directorio local.",
+        "Description[nl]": "Deze hulpmiddel-plug-in biedt u het weergeven van de bestanden in een lokale map.",
+        "Description[pt_BR]": "Este plugin de ferramenta permite listar os arquivos de um diretório local.",
+        "Description[ru]": "Этот инструмент позволяет получить список файлов в локальной папке.",
+        "Description[sl]": "Ta vtičnik omogoča izpis datotek v lokalnem imeniku.",
+        "Description[tr]": "Bu eklenti, dosya listesini yerel bir dizine yazmanıza olanak tanır.",
+        "Description[uk]": "За допомогою цього додатка можна отримувати список файлів у локальному каталозі.",
         "EnabledByDefault": false,
         "Name": "List Directory",
+        "Name[ca]": "Llista un directori",
+        "Name[cs]": "Seznam adresářů",
+        "Name[es]": "Listar directorio",
+        "Name[nl]": "Map Lijst",
+        "Name[pt_BR]": "Listar diretório",
+        "Name[ru]": "Список файлов",
+        "Name[sl]": "Izpis vsebine imenika",
+        "Name[tr]": "Dizini Listele",
+        "Name[uk]": "Список каталогу",
         "Version": "1.0"
     }
 }

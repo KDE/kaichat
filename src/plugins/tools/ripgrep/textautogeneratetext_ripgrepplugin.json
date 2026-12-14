@@ -2,6 +2,7 @@
     "KPlugin": {
         "Description": "This tool plugin allows to search text in local files with ripgrep.",
         "Description[ca]": "Aquest connector d'eina permet cercar text en fitxers locals amb «ripgrep».",
+        "Description[cs]": "Tento nástrojový modul umožňuje vyhledávat text v lokálních souborech pomocí ripgrep.",
         "Description[es]": "Este complemento le permite buscar texto en archivos locales con ripgrep.",
         "Description[ka]": "ეს დამატება საშუალება გაძლევთ, ეძებოთ ტექსტი ლოკალურ ფაილებში ripgrep-ით.",
         "Description[nl]": "Deze hulpmiddel plug-in biedt u het zoeken van tekst in lokale bestanden met ripgrep.",
@@ -14,6 +15,7 @@
         "EnabledByDefault": false,
         "Name": "Search Text (ripgrep)",
         "Name[ca]": "Cerca un text (ripgrep)",
+        "Name[cs]": "Hledat text (ripgrep)",
         "Name[es]": "Buscar texto (ripgrep)",
         "Name[ka]": "ტექსტის ძებნა (ripgrep)",
         "Name[nl]": "Zoektekst (ripgrep)",
