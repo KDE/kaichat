@@ -1,0 +1,8 @@
+{
+    "KPlugin": {
+        "Description": "This tool plugin allows to execute a shell command.",
+        "EnabledByDefault": false,
+        "Name": "Execute Shell Command",
+        "Version": "1.0"
+    }
+}
