@@ -13,6 +13,4 @@ namespace EditFileToolUtils
 [[nodiscard]] QString propertyNewText();
 [[nodiscard]] QString outputDirectory();
 void setOutputDirectory(const QString &directory);
-// Return the absolute path of the file to edit, or an empty string if it is outside the output directory
-[[nodiscard]] QString outputFilePath(const QString &requestedFileName);
 };

@@ -6,6 +6,7 @@
 
 #include "writefiletoolpluginjob.h"
 #include "kaichat_writefileplugin_debug.h"
+#include "toolplugincommonutils.h"
 #include "writefiletoolutils.h"
 #include <KLocalizedString>
 #include <QFileInfo>
@@ -39,7 +40,7 @@ void WriteFileToolPluginJob::start()
     }
 
     QString out;
-    const QString filePath = WriteFileToolUtils::outputFilePath(fileName);
+    const QString filePath = ToolPluginCommonUtils::outputFilePath(fileName, WriteFileToolUtils::outputDirectory());
     if (filePath.isEmpty()) {
         qCWarning(KAICHAT_WRITEFILE_LOG) << "Refused file name:" << fileName;
         out = i18n("File \"%1\" is not allowed: it must be inside \"%2\".", fileName, WriteFileToolUtils::outputDirectory());

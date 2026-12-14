@@ -7,6 +7,7 @@
 #include "editfiletoolpluginjob.h"
 #include "editfiletoolutils.h"
 #include "kaichat_editfileplugin_debug.h"
+#include "toolplugincommonutils.h"
 #include <KLocalizedString>
 
 using namespace Qt::Literals::StringLiterals;
@@ -40,7 +41,7 @@ void EditFileToolPluginJob::start()
     }
 
     QString out;
-    const QString filePath = EditFileToolUtils::outputFilePath(fileName);
+    const QString filePath = ToolPluginCommonUtils::outputFilePath(fileName, EditFileToolUtils::outputDirectory());
     if (filePath.isEmpty()) {
         qCWarning(KAICHAT_EDITFILE_LOG) << "Refused file name:" << fileName;
         out = i18n("File \"%1\" is not allowed: it must be inside \"%2\".", fileName, EditFileToolUtils::outputDirectory());

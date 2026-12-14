@@ -12,6 +12,4 @@ namespace WriteFileToolUtils
 [[nodiscard]] QString propertyContent();
 [[nodiscard]] QString outputDirectory();
 void setOutputDirectory(const QString &directory);
-// Return the absolute path where to write requestedFileName, or an empty string if it is outside the output directory
-[[nodiscard]] QString outputFilePath(const QString &requestedFileName);
 };

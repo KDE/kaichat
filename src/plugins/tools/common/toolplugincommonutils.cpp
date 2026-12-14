@@ -59,3 +59,23 @@ QString ToolPluginCommonUtils::directoryPath(const QString &rootDirectory, const
     }
     return path;
 }
+
+QString ToolPluginCommonUtils::outputFilePath(const QString &requestedFileName, const QString &outputDirectory)
+{
+    if (requestedFileName.isEmpty()) {
+        return {};
+    }
+    const QString root = QFileInfo(outputDirectory).canonicalFilePath();
+    if (root.isEmpty()) {
+        return {};
+    }
+    const QFileInfo info(QDir(root), requestedFileName);
+    if (info.fileName().isEmpty() || info.isDir() || info.isSymLink()) {
+        return {};
+    }
+    const QString parentDirectory = info.dir().canonicalPath();
+    if (!ToolPluginCommonUtils::isInsideDirectory(root, parentDirectory)) {
+        return {};
+    }
+    return QDir(parentDirectory).filePath(info.fileName());
+}

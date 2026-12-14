@@ -40,23 +40,3 @@ QString EditFileToolUtils::propertyNewText()
 {
     return u"newText"_s;
 }
-
-QString EditFileToolUtils::outputFilePath(const QString &requestedFileName)
-{
-    if (requestedFileName.isEmpty()) {
-        return {};
-    }
-    const QString root = QFileInfo(outputDirectory()).canonicalFilePath();
-    if (root.isEmpty()) {
-        return {};
-    }
-    const QFileInfo info(QDir(root), requestedFileName);
-    if (info.fileName().isEmpty() || info.isDir() || info.isSymLink()) {
-        return {};
-    }
-    const QString parentDirectory = info.dir().canonicalPath();
-    if (!ToolPluginCommonUtils::isInsideDirectory(root, parentDirectory)) {
-        return {};
-    }
-    return QDir(parentDirectory).filePath(info.fileName());
-}
