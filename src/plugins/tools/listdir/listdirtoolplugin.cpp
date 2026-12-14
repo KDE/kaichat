@@ -58,5 +58,12 @@ int ListDirToolPlugin::order() const
     return 35;
 }
 
+#if TEXTAUTOGENERATETEXT_VERSION >= QT_VERSION_CHECK(2, 3, 61)
+TextAutoGenerateText::TextAutoGenerateTextToolPlugin::TextToolRisk ListDirToolPlugin::risk() const
+{
+    return TextToolRisk::ReadOnly;
+}
+#endif
+
 #include "listdirtoolplugin.moc"
 #include "moc_listdirtoolplugin.cpp"

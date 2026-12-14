@@ -5,6 +5,7 @@
 */
 
 #pragma once
+#include "textautogeneratetext_version.h"
 
 #include <QVariant>
 #include <TextAutoGenerateText/TextAutoGenerateTextToolPlugin>
@@ -24,4 +25,7 @@ public:
     [[nodiscard]] QString iconName() const override;
 
     [[nodiscard]] int order() const override;
+#if TEXTAUTOGENERATETEXT_VERSION >= QT_VERSION_CHECK(2, 3, 61)
+    [[nodiscard]] TextAutoGenerateText::TextAutoGenerateTextToolPlugin::TextToolRisk risk() const override;
+#endif
 };

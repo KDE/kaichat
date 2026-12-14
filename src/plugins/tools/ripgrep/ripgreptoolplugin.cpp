@@ -74,5 +74,12 @@ bool RipgrepToolPlugin::isAvailable() const
 }
 #endif
 
+#if TEXTAUTOGENERATETEXT_VERSION >= QT_VERSION_CHECK(2, 3, 61)
+TextAutoGenerateText::TextAutoGenerateTextToolPlugin::TextToolRisk RipgrepToolPlugin::risk() const
+{
+    return TextToolRisk::ReadOnly;
+}
+#endif
+
 #include "moc_ripgreptoolplugin.cpp"
 #include "ripgreptoolplugin.moc"

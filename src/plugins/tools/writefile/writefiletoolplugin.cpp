@@ -66,5 +66,12 @@ int WriteFileToolPlugin::order() const
     return 30;
 }
 
+#if TEXTAUTOGENERATETEXT_VERSION >= QT_VERSION_CHECK(2, 3, 61)
+TextAutoGenerateText::TextAutoGenerateTextToolPlugin::TextToolRisk WriteFileToolPlugin::risk() const
+{
+    return TextToolRisk::Write;
+}
+#endif
+
 #include "moc_writefiletoolplugin.cpp"
 #include "writefiletoolplugin.moc"

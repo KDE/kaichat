@@ -66,5 +66,12 @@ int SearchFileToolPlugin::order() const
     return 25;
 }
 
+#if TEXTAUTOGENERATETEXT_VERSION >= QT_VERSION_CHECK(2, 3, 61)
+TextAutoGenerateText::TextAutoGenerateTextToolPlugin::TextToolRisk SearchFileToolPlugin::risk() const
+{
+    return TextToolRisk::ReadOnly;
+}
+#endif
+
 #include "moc_searchfiletoolplugin.cpp"
 #include "searchfiletoolplugin.moc"

@@ -60,5 +60,12 @@ int ExecuteShellCommandToolPlugin::order() const
     return 40;
 }
 
+#if TEXTAUTOGENERATETEXT_VERSION >= QT_VERSION_CHECK(2, 3, 61)
+TextAutoGenerateText::TextAutoGenerateTextToolPlugin::TextToolRisk ExecuteShellCommandToolPlugin::risk() const
+{
+    return TextToolRisk::Execute;
+}
+#endif
+
 #include "executeshellcommandtoolplugin.moc"
 #include "moc_executeshellcommandtoolplugin.cpp"

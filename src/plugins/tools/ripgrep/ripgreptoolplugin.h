@@ -27,4 +27,7 @@ public:
 #if TEXTAUTOGENERATETEXT_VERSION >= QT_VERSION_CHECK(2, 3, 60)
     [[nodiscard]] bool isAvailable() const override;
 #endif
+#if TEXTAUTOGENERATETEXT_VERSION >= QT_VERSION_CHECK(2, 3, 61)
+    [[nodiscard]] TextAutoGenerateText::TextAutoGenerateTextToolPlugin::TextToolRisk risk() const override;
+#endif
 };

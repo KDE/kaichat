@@ -8,6 +8,7 @@
 #include "executeshellcommandtoolutils.h"
 #include "kaichat_executeshellcommandplugin_debug.h"
 #include <KLocalizedString>
+#include <QProcess>
 
 using namespace Qt::Literals::StringLiterals;
 ExecuteShellCommandToolPluginJob::ExecuteShellCommandToolPluginJob(QObject *parent)

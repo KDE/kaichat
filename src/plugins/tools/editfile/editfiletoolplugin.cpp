@@ -72,5 +72,12 @@ int EditFileToolPlugin::order() const
     return 32;
 }
 
+#if TEXTAUTOGENERATETEXT_VERSION >= QT_VERSION_CHECK(2, 3, 61)
+TextAutoGenerateText::TextAutoGenerateTextToolPlugin::TextToolRisk EditFileToolPlugin::risk() const
+{
+    return TextToolRisk::Write;
+}
+#endif
+
 #include "editfiletoolplugin.moc"
 #include "moc_editfiletoolplugin.cpp"

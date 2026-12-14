@@ -63,4 +63,11 @@ int CurrentDateTimeToolPlugin::order() const
 }
 
 #include "currentdatetimetoolplugin.moc"
+#if TEXTAUTOGENERATETEXT_VERSION >= QT_VERSION_CHECK(2, 3, 61)
+TextAutoGenerateText::TextAutoGenerateTextToolPlugin::TextToolRisk CurrentDateTimeToolPlugin::risk() const
+{
+    return TextToolRisk::ReadOnly;
+}
+#endif
+
 #include "moc_currentdatetimetoolplugin.cpp"
