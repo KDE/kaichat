@@ -12,4 +12,7 @@ namespace ToolPluginCommonUtils
 [[nodiscard]] QString readDirectory(QLatin1StringView groupName, QLatin1StringView key, const QString &defaultDirectory);
 void writeDirectory(QLatin1StringView groupName, QLatin1StringView key, const QString &directory);
 [[nodiscard]] bool isInsideDirectory(const QString &canonicalRoot, const QString &canonicalPath);
+// Return the canonical path of requestedDirectory (relative to rootDirectory, empty means rootDirectory itself),
+// or an empty string if it is not an existing directory inside rootDirectory
+[[nodiscard]] QString directoryPath(const QString &rootDirectory, const QString &requestedDirectory);
 };
