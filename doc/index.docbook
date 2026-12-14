@@ -512,7 +512,7 @@ application was built with the corresponding support. See
 <varlistentry>
 <term><guilabel>Plugins</guilabel></term>
 <listitem><para>Enable or disable the installed plugins and configure the tools the
-model may use.</para></listitem>
+model may use. See <xref linkend="tool-plugins"/>.</para></listitem>
 </varlistentry>
 <varlistentry>
 <term><guilabel>User Feedback</guilabel></term>
@@ -541,6 +541,52 @@ Notifications…</guimenuitem></menuchoice>.</para>
 
 <para>Instances and MCP servers can also be configured outside of the application,
 from the <guilabel>AI</guilabel> module of &systemsettings;.</para>
+
+<sect1 id="tool-plugins">
+<title>Built-in tools</title>
+
+<para>Besides the tools of your MCP servers, &i18n-kapplication; comes with tool
+plugins of its own. They are listed on the <guilabel>Plugins</guilabel> page of the
+configuration dialog, where each of them can be enabled and configured. An enabled
+tool is shown as a button under the input field, like the MCP servers: check it to
+let the model call it while answering your next questions. The tools that read your
+files are disabled by default.</para>
+
+<variablelist>
+<varlistentry>
+<term><guilabel>Current Date Time</guilabel></term>
+<listitem><para>Gives the model the current date, time, or both, formatted
+according to your locale. Models do not know the current date by themselves;
+enable this tool when your question depends on it.</para></listitem>
+</varlistentry>
+<varlistentry>
+<term><guilabel>Search Text (ripgrep)</guilabel></term>
+<listitem><para>Lets the model search a text in your local files with the
+<command>rg</command> program (ripgrep), which must be installed: without it, the
+tool is not offered. The model receives the matching lines with their file name and
+line number. To keep the answer short, at most 20 matches per file are returned,
+long lines are cut, and the whole result is truncated beyond about 16,000
+characters.</para></listitem>
+</varlistentry>
+<varlistentry>
+<term><guilabel>List Directory</guilabel></term>
+<listitem><para>Lets the model list the files and subfolders of a local folder.
+Symbolic links are not listed.</para></listitem>
+</varlistentry>
+</variablelist>
+
+<para>The tools that access your files are limited to one folder. Its configuration
+dialog, opened from the <guilabel>Plugins</guilabel> page, has a <guilabel>Root
+directory</guilabel> field: the model can only search or list this folder and its
+subfolders. It is your home folder by default. A folder asked by the model outside
+of it is refused, including through symbolic links or <filename>..</filename>, and
+the model is told so.</para>
+
+<para>What these tools return is read by the model and, with an online service, sent
+to its provider along with your conversation. Choose the root directory
+accordingly.</para>
+
+</sect1>
 
 <sect1 id="mcp-servers">
 <title>MCP servers</title>
