@@ -6,7 +6,6 @@
 #include "listdirtoolutils.h"
 #include "toolplugincommonutils.h"
 #include <QDir>
-#include <QFileInfo>
 
 using namespace Qt::Literals::StringLiterals;
 namespace
@@ -32,18 +31,5 @@ QString ListDirToolUtils::propertyDirectory()
 
 QString ListDirToolUtils::directoryPath(const QString &requestedDirectory)
 {
-    const QString root = QFileInfo(rootDirectory()).canonicalFilePath();
-    if (root.isEmpty()) {
-        return {};
-    }
-    // An empty directory means the root directory itself
-    const QFileInfo info(QDir(root), requestedDirectory.isEmpty() ? u"."_s : requestedDirectory);
-    if (!info.isDir()) {
-        return {};
-    }
-    const QString path = info.canonicalFilePath();
-    if (!ToolPluginCommonUtils::isInsideDirectory(root, path)) {
-        return {};
-    }
-    return path;
+    return ToolPluginCommonUtils::directoryPath(rootDirectory(), requestedDirectory);
 }

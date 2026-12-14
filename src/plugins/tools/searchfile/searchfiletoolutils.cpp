@@ -33,3 +33,8 @@ void SearchFileToolUtils::setRootDirectory(const QString &directory)
 {
     ToolPluginCommonUtils::writeDirectory(myConfigGroupName, myRootDirectoryKey, directory);
 }
+
+QString SearchFileToolUtils::directoryPath(const QString &requestedDirectory)
+{
+    return ToolPluginCommonUtils::directoryPath(rootDirectory(), requestedDirectory);
+}

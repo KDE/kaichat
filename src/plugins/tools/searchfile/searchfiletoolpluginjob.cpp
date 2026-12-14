@@ -8,6 +8,7 @@
 #include "kaichat_searchfileplugin_debug.h"
 #include "searchfiletoolutils.h"
 #include <KLocalizedString>
+#include <QDirIterator>
 using namespace Qt::Literals::StringLiterals;
 SearchFileToolPluginJob::SearchFileToolPluginJob(QObject *parent)
     : TextAutoGenerateText::TextAutoGenerateTextToolPluginJob{parent}
@@ -25,20 +26,49 @@ void SearchFileToolPluginJob::start()
     }
     Q_EMIT toolInProgress(i18n("Searching files."));
     QString pattern;
-    QString rootDirectory;
+    QString directory;
     for (const auto &resultTool : std::as_const(mToolArguments)) {
         if (resultTool.keyTool == SearchFileToolUtils::propertyPattern()) {
             pattern = resultTool.value;
             qCDebug(KAICHAT_SEARCHFILE_LOG) << "pattern: " << pattern;
         } else if (resultTool.keyTool == SearchFileToolUtils::propertyRootDirectory()) {
-            rootDirectory = resultTool.value;
-            qCDebug(KAICHAT_SEARCHFILE_LOG) << "rootDirectory: " << rootDirectory;
+            directory = resultTool.value;
+            qCDebug(KAICHAT_SEARCHFILE_LOG) << "directory: " << directory;
         }
     }
 
-    // TODO implement file search (pattern in rootDirectory)
+    QString out;
+    const QString directoryPath = SearchFileToolUtils::directoryPath(directory);
+    if (pattern.trimmed().isEmpty()) {
+        out = i18n("No search pattern given.");
+    } else if (directoryPath.isEmpty()) {
+        qCWarning(KAICHAT_SEARCHFILE_LOG) << "Refused directory:" << directory;
+        out = i18n("Directory \"%1\" is not allowed: it must be an existing directory inside \"%2\".", directory, SearchFileToolUtils::rootDirectory());
+    } else {
+        // Max number of result
+        constexpr qsizetype maxResults = 200;
+        QStringList entries;
+        bool truncated = false;
+        QDirIterator it(directoryPath, {pattern}, QDir::Files | QDir::NoSymLinks | QDir::NoDotAndDotDot, QDirIterator::Subdirectories);
+        while (it.hasNext()) {
+            if (entries.size() == maxResults) {
+                truncated = true;
+                break;
+            }
+            entries.append(it.next());
+        }
+        if (entries.isEmpty()) {
+            out = i18n("No file matching \"%1\" found in \"%2\".", pattern, directoryPath);
+        } else {
+            out = entries.join(u'\n');
+            if (truncated) {
+                out += u'\n' + i18n("Only the first %1 results are shown: use a more precise pattern.", maxResults);
+            }
+        }
+    }
+
     const TextAutoGenerateText::TextAutoGenerateTextToolPlugin::TextToolPluginInfo info{
-        .content = i18n("Search file is not implemented yet."),
+        .content = std::move(out),
         .messageUuid = mMessageUuid,
         .chatId = mChatId,
         .toolIdentifier = mToolIdentifier,
