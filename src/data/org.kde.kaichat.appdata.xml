@@ -159,6 +159,7 @@
         <ul>
           <li>Add Search Text Tool Plugin based on rg application</li>
           <li xml:lang="ca">Afegeix un connector d'eina de text de cerca basat en l'aplicació «rg»</li>
+          <li xml:lang="cs">Přidán modul pro vyhledávání textu založený na aplikaci rg</li>
           <li xml:lang="es">Añadir complemento de búsqueda de texto basado en la aplicación rg.</li>
           <li xml:lang="ka">დაემატა rg-ზე დაფუძნებული ტექსტის ძებნის დამატება</li>
           <li xml:lang="nl">Voeg de Zoek-teksthulpmiddel-plug-in toe, gebaseerd op de rg-toepassing.</li>
