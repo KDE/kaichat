@@ -33,10 +33,7 @@ void ExecuteShellCommandToolPluginJob::start()
             qCDebug(KAICHAT_EXECUTESHELLCOMMAND_LOG) << "command: " << command;
         }
     }
-#if 0 // TODO
     auto proc = new QProcess(this);
-    QStringList args{u"--line-number"_s, u"--max-count=20"_s, u"--max-columns=300"_s, u"--no-heading"_s};
-    args << u"--"_s << pattern << searchDirectory;
     proc->setStandardInputFile(QProcess::nullDevice());
     connect(proc, &QProcess::finished, this, [this, proc](int exitCode) {
         QString out;
@@ -55,8 +52,8 @@ void ExecuteShellCommandToolPluginJob::start()
             out = i18n("No match found.");
             break;
         default:
-            out = i18n("Search failed: %1", QString::fromUtf8(proc->readAllStandardError()));
-            qCWarning(KAICHAT_EXECUTESHELLCOMMAND_LOG) << "rg failed with exit code" << exitCode << out;
+            out = i18n("Execute command failed: %1", QString::fromUtf8(proc->readAllStandardError()));
+            qCWarning(KAICHAT_EXECUTESHELLCOMMAND_LOG) << "command failed with exit code" << exitCode << out;
             break;
         }
         Q_EMIT finished(
@@ -78,8 +75,7 @@ void ExecuteShellCommandToolPluginJob::start()
         deleteLater();
     });
 
-    proc->start(rg, args);
-#endif
+    proc->startCommand(command);
 }
 
 #include "moc_executeshellcommandtoolpluginjob.cpp"
