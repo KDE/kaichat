@@ -157,6 +157,7 @@
     <release version="1.1.0" type="snapshot">
       <description>
         <ul>
+          <li>Show list of tools used and result</li>
           <li>Add Search Text Tool Plugin based on rg application</li>
           <li xml:lang="ca">Afegeix un connector d'eina de text de cerca basat en l'aplicació «rg»</li>
           <li xml:lang="cs">Přidán modul pro vyhledávání textu založený na aplikaci rg</li>
