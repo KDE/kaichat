@@ -25,6 +25,11 @@ void RipgrepToolUtils::setRootDirectory(const QString &directory)
     ToolPluginCommonUtils::writeDirectory(myConfigGroupName, myRootDirectoryKey, directory);
 }
 
+QString RipgrepToolUtils::propertyCaseSensitive()
+{
+    return u"caseSensitive"_s;
+}
+
 QString RipgrepToolUtils::propertyPattern()
 {
     return u"pattern"_s;

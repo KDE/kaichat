@@ -41,14 +41,17 @@ void RipgrepToolPluginJob::start()
     }
     QString pattern;
     QString rootDirectory;
+    bool caseSensitive = true;
     for (const auto &resultTool : std::as_const(mToolArguments)) {
         if (resultTool.keyTool == RipgrepToolUtils::propertyPattern()) {
             pattern = resultTool.value;
             qCDebug(KAICHAT_RIPGREP_LOG) << "pattern: " << pattern;
-        }
-        if (resultTool.keyTool == RipgrepToolUtils::propertyRootDirectory()) {
+        } else if (resultTool.keyTool == RipgrepToolUtils::propertyRootDirectory()) {
             rootDirectory = resultTool.value;
             qCDebug(KAICHAT_RIPGREP_LOG) << "rootDirectory: " << rootDirectory;
+        } else if (resultTool.keyTool == RipgrepToolUtils::propertyCaseSensitive()) {
+            caseSensitive = resultTool.value.compare(u"false"_s, Qt::CaseInsensitive) != 0;
+            qCDebug(KAICHAT_RIPGREP_LOG) << "caseSensitive: " << caseSensitive;
         }
     }
 
@@ -70,6 +73,9 @@ void RipgrepToolPluginJob::start()
 
     auto proc = new QProcess(this);
     QStringList args{u"--line-number"_s, u"--max-count=20"_s, u"--max-columns=300"_s, u"--no-heading"_s};
+    if (!caseSensitive) {
+        args << u"--ignore-case"_s;
+    }
     args << u"--"_s << pattern << searchDirectory;
     proc->setStandardInputFile(QProcess::nullDevice());
     connect(proc, &QProcess::finished, this, [this, proc](int exitCode) {

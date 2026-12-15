@@ -12,5 +12,6 @@ namespace RipgrepToolUtils
 [[nodiscard]] QString propertyRootDirectory();
 [[nodiscard]] QString searchDirectory(const QString &requestedDirectory);
 [[nodiscard]] QString rootDirectory();
+[[nodiscard]] QString propertyCaseSensitive();
 void setRootDirectory(const QString &directory);
 };

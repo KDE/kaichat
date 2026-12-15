@@ -30,6 +30,13 @@ RipgrepToolPlugin::RipgrepToolPlugin(QObject *parent, const QVariantList &)
         prop.setName(RipgrepToolUtils::propertyRootDirectory());
         mProperties.append(std::move(prop));
     }
+    {
+        TextAutoGenerateText::TextAutoGenerateTextToolPluginProperty prop;
+        prop.setDescription(kli18n("Execute the search case sensitively. (default is true)"));
+        prop.setName(RipgrepToolUtils::propertyCaseSensitive());
+        prop.setPropertyType(TextAutoGenerateText::TextAutoGenerateTextToolPluginProperty::PropertyType::Boolean);
+        mProperties.append(std::move(prop));
+    }
 
     mRequired = {RipgrepToolUtils::propertyPattern()};
 }
