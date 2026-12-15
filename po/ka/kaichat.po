@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: kaichat\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-14 01:11+0000\n"
-"PO-Revision-Date: 2026-12-12 07:05+0100\n"
+"PO-Revision-Date: 2026-12-14 06:50+0100\n"
 "Last-Translator: Temuri Doghonadze <temuri.doghonadze@gmail.com>\n"
 "Language-Team: Georgian <kde-i18n-doc@kde.org>\n"
 "Language: ka\n"
@@ -357,38 +357,32 @@ msgid "Current date time is %1"
 msgstr "მიმდინარე დრო და თარიღია: %1"
 
 #: plugins/tools/listdir/listdirtoolplugin.cpp:22
-#, fuzzy
-#| msgid "The file name, relative to the configured output directory"
 msgid ""
 "The directory to list, relative to the configured root directory. Empty "
 "means the root directory"
-msgstr "ფაილის სახელი მორგებულ გამოტანის საქაღალდესთან ფარდობით"
+msgstr ""
+"სიის მისაღების საქაღალდე მორგებულ ძირითად საქაღალდესთან ფარდობით. ცარიელი "
+"ნიშნავს ძირითად საქაღალდეს"
 
 #: plugins/tools/listdir/listdirtoolplugin.cpp:32
-#, fuzzy, kde-format
-#| msgctxt "@label:textbox"
-#| msgid "Root directory:"
+#, kde-format
 msgid "List Directory"
-msgstr "ძირითადი საქაღალდე:"
+msgstr "საქაღალდის ჩამონათვალი"
 
 #: plugins/tools/listdir/listdirtoolplugin.cpp:37
-#, fuzzy, kde-format
-#| msgid "Use this tool to write text in a local file"
+#, kde-format
 msgid "Use this tool to list the files of a local directory"
-msgstr "გამოიყენეთ ეს ხელსაწყო ტექსტის ჩასაწერად ლოკალურ ფაილში"
+msgstr "გამოიყენეთ ეს ხელსაწყო ლოკალურ საქაღალდეში ფაილების სიის მისაღებად"
 
 #: plugins/tools/listdir/listdirtoolplugindialog.cpp:17
-#, fuzzy, kde-format
-#| msgid "Configure Write File Tool"
+#, kde-format
 msgid "Configure List Directory Tool"
-msgstr "ფაილში ჩაწერის ხელსაწყოს მორგება"
+msgstr "საქაღალდის ჩამოთვლის ხელსაწყოს მორგება"
 
 #: plugins/tools/listdir/listdirtoolpluginjob.cpp:27
-#, fuzzy, kde-format
-#| msgctxt "@label:textbox"
-#| msgid "Root directory:"
+#, kde-format
 msgid "Listing directory."
-msgstr "ძირითადი საქაღალდე:"
+msgstr "საქაღალდის სია."
 
 #: plugins/tools/listdir/listdirtoolpluginjob.cpp:40
 #: plugins/tools/ripgrep/ripgreptoolpluginjob.cpp:60
@@ -403,7 +397,7 @@ msgstr ""
 #: plugins/tools/listdir/listdirtoolpluginjob.cpp:47
 #, kde-format
 msgid "Directory \"%1\" is empty."
-msgstr ""
+msgstr "საქაღალდე \"%1\" ცარიელია."
 
 #: plugins/tools/listdir/listdirtoolpluginwidget.cpp:11
 #: plugins/tools/ripgrep/ripgreptoolpluginwidget.cpp:12
@@ -414,15 +408,12 @@ msgid "Root directory:"
 msgstr "ძირითადი საქაღალდე:"
 
 #: plugins/tools/listdir/listdirtoolpluginwidget.cpp:12
-#, fuzzy, kde-format
-#| msgctxt "@info:tooltip"
-#| msgid ""
-#| "The model can only write files in this directory and its subdirectories"
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "The model can only list files in this directory and its subdirectories"
 msgstr ""
-"მოდელს, მხოლოდ, ამ საქაღალდეში და მის ქვესაქაღალდეებში შეუძლია ფაილების "
-"ჩაწერა"
+"მოდელს, მხოლოდ, ამ საქაღალდეში და მის ქვესაქაღალდეებში ფაილების სიის მიღება "
+"შეუძლია"
 
 #: plugins/tools/ripgrep/ripgreptoolplugin.cpp:23
 msgid "The text to search"

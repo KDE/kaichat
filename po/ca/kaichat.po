@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: kaichat\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-14 01:11+0000\n"
-"PO-Revision-Date: 2026-12-13 10:52+0100\n"
+"PO-Revision-Date: 2026-12-14 10:02+0100\n"
 "Last-Translator: Josep M. Ferrer <txemaq@gmail.com>\n"
 "Language-Team: Catalan <kde-i18n-ca@kde.org>\n"
 "Language: ca\n"
@@ -396,7 +396,7 @@ msgstr ""
 #: plugins/tools/listdir/listdirtoolpluginjob.cpp:47
 #, kde-format
 msgid "Directory \"%1\" is empty."
-msgstr ""
+msgstr "El directori «%1» està buit."
 
 #: plugins/tools/listdir/listdirtoolpluginwidget.cpp:11
 #: plugins/tools/ripgrep/ripgreptoolpluginwidget.cpp:12
