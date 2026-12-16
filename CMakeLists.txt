@@ -265,7 +265,7 @@ if(TARGET KF6::TextEditTextToSpeech)
 endif()
 
 add_definitions(-DTRANSLATION_DOMAIN="kaichat")
-if(KF6_VERSION VERSION_GREATER_EQUAL "6.33.0")
+if(KF6_VERSION VERSION_GREATER_EQUAL "6.33.0" AND KF6TextAddonsWidgets_VERSION VERSION_GREATER_EQUAL "2.3.50")
     add_compile_definitions(QT_ENABLE_STRICT_MODE_UP_TO=0x060C00)
 else()
     add_definitions(-DQT_NO_JAVA_STYLE_ITERATORS)
