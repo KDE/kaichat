@@ -23,9 +23,7 @@ void ExecuteShellCommandToolPluginWidget::load()
 
 void ExecuteShellCommandToolPluginWidget::save()
 {
-    if (const QString dir = directory(); !dir.isEmpty()) {
-        ExecuteShellCommandToolUtils::setWorkingDirectory(dir);
-    }
+    ExecuteShellCommandToolUtils::setWorkingDirectory(directory());
 }
 
 #include "moc_executeshellcommandtoolpluginwidget.cpp"

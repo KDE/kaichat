@@ -6,7 +6,6 @@
 #include "ripgreptoolpluginwidget.h"
 #include "ripgreptoolutils.h"
 #include <KLocalizedString>
-#include <QDir>
 RipgrepToolPluginWidget::RipgrepToolPluginWidget(TextAutoGenerateText::TextAutoGenerateTextToolPlugin *plugin, QWidget *parent)
     : DirectoryToolPluginWidget(plugin,
                                 i18nc("@label:textbox", "Root directory:"),
@@ -24,8 +23,7 @@ void RipgrepToolPluginWidget::load()
 
 void RipgrepToolPluginWidget::save()
 {
-    const QString dir = directory();
-    RipgrepToolUtils::setRootDirectory(dir.isEmpty() ? QDir::homePath() : dir);
+    RipgrepToolUtils::setRootDirectory(directory());
 }
 
 #include "moc_ripgreptoolpluginwidget.cpp"

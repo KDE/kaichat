@@ -23,9 +23,7 @@ void EditFileToolPluginWidget::load()
 
 void EditFileToolPluginWidget::save()
 {
-    if (const QString dir = directory(); !dir.isEmpty()) {
-        EditFileToolUtils::setOutputDirectory(dir);
-    }
+    EditFileToolUtils::setOutputDirectory(directory());
 }
 
 #include "moc_editfiletoolpluginwidget.cpp"

@@ -10,6 +10,7 @@
 namespace ToolPluginCommonUtils
 {
 [[nodiscard]] QString readDirectory(QLatin1StringView groupName, QLatin1StringView key, const QString &defaultDirectory);
+// An empty directory resets the entry to its default
 void writeDirectory(QLatin1StringView groupName, QLatin1StringView key, const QString &directory);
 [[nodiscard]] bool isInsideDirectory(const QString &canonicalRoot, const QString &canonicalPath);
 // Return the canonical path of requestedDirectory (relative to rootDirectory, empty means rootDirectory itself),

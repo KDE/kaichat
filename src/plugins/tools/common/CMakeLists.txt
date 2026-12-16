@@ -27,3 +27,7 @@ target_link_libraries(
         KF6::KIOWidgets
         KF6::ConfigCore
 )
+
+if(BUILD_TESTING)
+    add_subdirectory(autotests)
+endif()

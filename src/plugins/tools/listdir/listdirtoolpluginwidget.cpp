@@ -23,9 +23,7 @@ void ListDirToolPluginWidget::load()
 
 void ListDirToolPluginWidget::save()
 {
-    if (const QString dir = directory(); !dir.isEmpty()) {
-        ListDirToolUtils::setRootDirectory(dir);
-    }
+    ListDirToolUtils::setRootDirectory(directory());
 }
 
 #include "moc_listdirtoolpluginwidget.cpp"

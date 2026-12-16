@@ -6,7 +6,6 @@
 #include "searchfiletoolpluginwidget.h"
 #include "searchfiletoolutils.h"
 #include <KLocalizedString>
-#include <QDir>
 #include <QVBoxLayout>
 #include <TextAutoGenerateText/TextAutoGenerateToolPluginConfigureWidget>
 using namespace Qt::Literals::StringLiterals;
@@ -27,7 +26,6 @@ void SearchFileToolPluginWidget::load()
 
 void SearchFileToolPluginWidget::save()
 {
-    const QString dir = directory();
-    SearchFileToolUtils::setRootDirectory(dir.isEmpty() ? QDir::homePath() : dir);
+    SearchFileToolUtils::setRootDirectory(directory());
 }
 #include "moc_searchfiletoolpluginwidget.cpp"

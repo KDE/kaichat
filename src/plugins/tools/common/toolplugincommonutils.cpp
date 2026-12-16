@@ -21,7 +21,11 @@ QString ToolPluginCommonUtils::readDirectory(QLatin1StringView groupName, QLatin
 void ToolPluginCommonUtils::writeDirectory(QLatin1StringView groupName, QLatin1StringView key, const QString &directory)
 {
     KConfigGroup group(KSharedConfig::openConfig(), groupName);
-    group.writeEntry(key, directory);
+    if (directory.isEmpty()) {
+        group.revertToDefault(key);
+    } else {
+        group.writeEntry(key, directory);
+    }
 #if KCONFIG_VERSION >= QT_VERSION_CHECK(6, 33, 0)
     group.syncNow();
 #else

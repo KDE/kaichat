@@ -23,9 +23,7 @@ void WriteFileToolPluginWidget::load()
 
 void WriteFileToolPluginWidget::save()
 {
-    if (const QString dir = directory(); !dir.isEmpty()) {
-        WriteFileToolUtils::setOutputDirectory(dir);
-    }
+    WriteFileToolUtils::setOutputDirectory(directory());
 }
 
 #include "moc_writefiletoolpluginwidget.cpp"
