@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kaichat\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-14 01:11+0000\n"
+"POT-Creation-Date: 2026-12-16 01:07+0000\n"
 "PO-Revision-Date: 2026-12-14 07:46+0200\n"
 "Last-Translator: Alexander Yavorsky <kekcuha@gmail.com>\n"
 "Language-Team: Russian <kde-russian@lists.kde.ru>\n"
@@ -353,6 +353,182 @@ msgstr "Текущая дата — %1"
 msgid "Current date time is %1"
 msgstr "Текущие дата и время: %1"
 
+#: plugins/tools/editfile/editfiletoolplugin.cpp:22
+#, fuzzy
+#| msgid "The file name, relative to the configured output directory"
+msgid "The file name, relative to the configured directory"
+msgstr "Имя файла относительно заданной папки вывода"
+
+#: plugins/tools/editfile/editfiletoolplugin.cpp:28
+msgid "The exact text to replace, it must occur exactly once in the file"
+msgstr ""
+
+#: plugins/tools/editfile/editfiletoolplugin.cpp:34
+#, fuzzy
+#| msgid "The text to write in the file"
+msgid "The text to put in its place"
+msgstr "Текст для записи в файл"
+
+#: plugins/tools/editfile/editfiletoolplugin.cpp:46
+#: plugins/tools/writefile/writefiletoolplugin.cpp:40
+#, kde-format
+msgid "Write File"
+msgstr "Запись файла"
+
+#: plugins/tools/editfile/editfiletoolplugin.cpp:51
+#, fuzzy, kde-format
+#| msgid "Use this tool to write text in a local file"
+msgid "Use this tool to replace text in a local file"
+msgstr "Этот инструмент позволяет записывать текст в локальный файл"
+
+#: plugins/tools/editfile/editfiletoolplugindialog.cpp:17
+#, fuzzy, kde-format
+#| msgid "Configure Write File Tool"
+msgid "Configure Edit File Tool"
+msgstr "Настройка инструмента записи файлов"
+
+#: plugins/tools/editfile/editfiletoolpluginjob.cpp:30
+#, fuzzy, kde-format
+#| msgid "Writing file."
+msgid "Editing file."
+msgstr "Запись файла."
+
+#: plugins/tools/editfile/editfiletoolpluginjob.cpp:49
+#: plugins/tools/writefile/writefiletoolpluginjob.cpp:46
+#, kde-format
+msgid "File \"%1\" is not allowed: it must be inside \"%2\"."
+msgstr "Файл «%1» недопустим: он должен находиться внутри «%2»."
+
+#: plugins/tools/editfile/editfiletoolpluginjob.cpp:51
+#, fuzzy, kde-format
+#| msgid "The text to search"
+msgid "The text to replace is empty."
+msgstr "Текст для поиска"
+
+#: plugins/tools/editfile/editfiletoolpluginjob.cpp:55
+#, kde-format
+msgid "File \"%1\" cannot be read: %2."
+msgstr ""
+
+#: plugins/tools/editfile/editfiletoolpluginjob.cpp:62
+#, kde-format
+msgid "The text to replace was not found in \"%1\"."
+msgstr ""
+
+#: plugins/tools/editfile/editfiletoolpluginjob.cpp:64
+#, kde-format
+msgid "The text to replace is not unique in \"%1\": add more context."
+msgstr ""
+
+#: plugins/tools/editfile/editfiletoolpluginjob.cpp:69
+#: plugins/tools/writefile/writefiletoolpluginjob.cpp:53
+#, fuzzy, kde-format
+#| msgid "File \"%1\" is not allowed: it must be inside \"%2\"."
+msgid "File \"%1\" is not writable: %2."
+msgstr "Файл «%1» недопустим: он должен находиться внутри «%2»."
+
+#: plugins/tools/editfile/editfiletoolpluginjob.cpp:71
+#: plugins/tools/writefile/writefiletoolpluginjob.cpp:57
+#, kde-format
+msgid "Could not write all data to file."
+msgstr ""
+
+#: plugins/tools/editfile/editfiletoolpluginjob.cpp:73
+#: plugins/tools/writefile/writefiletoolpluginjob.cpp:60
+#, kde-format
+msgid "Could not finalize the file."
+msgstr ""
+
+#: plugins/tools/editfile/editfiletoolpluginjob.cpp:75
+#: plugins/tools/writefile/writefiletoolpluginjob.cpp:62
+#, fuzzy, kde-format
+#| msgid "Current date is %1"
+msgid "Content saved in \"%1\"."
+msgstr "Текущая дата — %1"
+
+#: plugins/tools/editfile/editfiletoolpluginwidget.cpp:11
+#, fuzzy, kde-format
+#| msgid "List Directory"
+msgctxt "@label:textbox"
+msgid "Directory:"
+msgstr "Список файлов"
+
+#: plugins/tools/editfile/editfiletoolpluginwidget.cpp:12
+#, fuzzy, kde-format
+#| msgctxt "@info:tooltip"
+#| msgid ""
+#| "The model can only list files in this directory and its subdirectories"
+msgctxt "@info:tooltip"
+msgid "The model can only edit files in this directory and its subdirectories"
+msgstr ""
+"Модель может получать список файлов только в этой папке и вложенных в неё "
+"папках"
+
+#: plugins/tools/executeshellcommand/executeshellcommandtoolplugin.cpp:22
+#, fuzzy
+#| msgid "The file name, relative to the configured output directory"
+msgid "The shell command to execute, run in the configured working directory"
+msgstr "Имя файла относительно заданной папки вывода"
+
+#: plugins/tools/executeshellcommand/executeshellcommandtoolplugin.cpp:34
+#, kde-format
+msgid "Execute Shell Command"
+msgstr ""
+
+#: plugins/tools/executeshellcommand/executeshellcommandtoolplugin.cpp:39
+#, kde-format
+msgid "Use this tool to execute a shell command and get its output"
+msgstr ""
+
+#: plugins/tools/executeshellcommand/executeshellcommandtoolplugindialog.cpp:17
+#, fuzzy, kde-format
+#| msgid "Configure Date Time Tool"
+msgid "Configure Execute Shell Command Tool"
+msgstr "Настройка инструмента даты и времени"
+
+#: plugins/tools/executeshellcommand/executeshellcommandtoolpluginjob.cpp:28
+#, kde-format
+msgid "Executing shell command."
+msgstr ""
+
+#: plugins/tools/executeshellcommand/executeshellcommandtoolpluginjob.cpp:47
+#: plugins/tools/ripgrep/ripgreptoolpluginjob.cpp:90
+#, kde-format
+msgid "(Result truncated)"
+msgstr "(Результат обрезан)"
+
+#: plugins/tools/executeshellcommand/executeshellcommandtoolpluginjob.cpp:52
+#: plugins/tools/ripgrep/ripgreptoolpluginjob.cpp:95
+#, kde-format
+msgid "No match found."
+msgstr "Совпадений не найдено."
+
+#: plugins/tools/executeshellcommand/executeshellcommandtoolpluginjob.cpp:55
+#, fuzzy, kde-format
+#| msgid "Search failed: %1"
+msgid "Execute command failed: %1"
+msgstr "Ошибка поиска: %1"
+
+#: plugins/tools/executeshellcommand/executeshellcommandtoolpluginjob.cpp:68
+#: plugins/tools/ripgrep/ripgreptoolpluginjob.cpp:111
+#, kde-format
+msgid "Impossible to start."
+msgstr "Не удалось запустить."
+
+#: plugins/tools/executeshellcommand/executeshellcommandtoolpluginwidget.cpp:11
+#, fuzzy, kde-format
+#| msgctxt "@label:textbox"
+#| msgid "Root directory:"
+msgctxt "@label:textbox"
+msgid "Working directory:"
+msgstr "Корневая папка:"
+
+#: plugins/tools/executeshellcommand/executeshellcommandtoolpluginwidget.cpp:12
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "The shell commands are executed in this directory"
+msgstr ""
+
 #: plugins/tools/listdir/listdirtoolplugin.cpp:22
 msgid ""
 "The directory to list, relative to the configured root directory. Empty "
@@ -382,7 +558,8 @@ msgid "Listing directory."
 msgstr "Получение списка файлов."
 
 #: plugins/tools/listdir/listdirtoolpluginjob.cpp:40
-#: plugins/tools/ripgrep/ripgreptoolpluginjob.cpp:60
+#: plugins/tools/ripgrep/ripgreptoolpluginjob.cpp:63
+#: plugins/tools/searchfile/searchfiletoolpluginjob.cpp:46
 #, kde-format
 msgid ""
 "Directory \"%1\" is not allowed: it must be an existing directory inside "
@@ -419,12 +596,16 @@ msgstr "Текст для поиска"
 msgid "The directory where to search (default: configured root directory)"
 msgstr "Папка для поиска (по умолчанию — заданная корневая папка)"
 
-#: plugins/tools/ripgrep/ripgreptoolplugin.cpp:41
+#: plugins/tools/ripgrep/ripgreptoolplugin.cpp:35
+msgid "Execute the search case sensitively. (default is true)"
+msgstr ""
+
+#: plugins/tools/ripgrep/ripgreptoolplugin.cpp:48
 #, kde-format
 msgid "Search Text"
 msgstr "Поиск текста"
 
-#: plugins/tools/ripgrep/ripgreptoolplugin.cpp:46
+#: plugins/tools/ripgrep/ripgreptoolplugin.cpp:53
 #, kde-format
 msgid "Use this tool to search text in local files"
 msgstr "Этот инструмент позволяет искать текст в локальных файлах"
@@ -444,25 +625,10 @@ msgstr "Поиск текста."
 msgid "rg executable not found."
 msgstr "Исполняемый файл rg не найден."
 
-#: plugins/tools/ripgrep/ripgreptoolpluginjob.cpp:84
-#, kde-format
-msgid "(Result truncated)"
-msgstr "(Результат обрезан)"
-
-#: plugins/tools/ripgrep/ripgreptoolpluginjob.cpp:89
-#, kde-format
-msgid "No match found."
-msgstr "Совпадений не найдено."
-
-#: plugins/tools/ripgrep/ripgreptoolpluginjob.cpp:92
+#: plugins/tools/ripgrep/ripgreptoolpluginjob.cpp:98
 #, kde-format
 msgid "Search failed: %1"
 msgstr "Ошибка поиска: %1"
-
-#: plugins/tools/ripgrep/ripgreptoolpluginjob.cpp:105
-#, kde-format
-msgid "Impossible to start."
-msgstr "Не удалось запустить."
 
 #: plugins/tools/ripgrep/ripgreptoolpluginwidget.cpp:13
 #: plugins/tools/searchfile/searchfiletoolpluginwidget.cpp:16
@@ -495,15 +661,25 @@ msgstr "Этот инструмент позволяет искать локал
 msgid "Configure Search File Tool"
 msgstr "Настройка инструмента поиска файлов"
 
-#: plugins/tools/searchfile/searchfiletoolpluginjob.cpp:26
+#: plugins/tools/searchfile/searchfiletoolpluginjob.cpp:27
 #, kde-format
 msgid "Searching files."
 msgstr "Поиск файлов."
 
-#: plugins/tools/searchfile/searchfiletoolpluginjob.cpp:41
+#: plugins/tools/searchfile/searchfiletoolpluginjob.cpp:43
 #, kde-format
-msgid "Search file is not implemented yet."
-msgstr "Поиск файлов пока не реализован."
+msgid "No search pattern given."
+msgstr ""
+
+#: plugins/tools/searchfile/searchfiletoolpluginjob.cpp:61
+#, kde-format
+msgid "No file matching \"%1\" found in \"%2\"."
+msgstr ""
+
+#: plugins/tools/searchfile/searchfiletoolpluginjob.cpp:65
+#, kde-format
+msgid "Only the first %1 results are shown: use a more precise pattern."
+msgstr ""
 
 #: plugins/tools/writefile/writefiletoolplugin.cpp:22
 msgid "The file name, relative to the configured output directory"
@@ -512,11 +688,6 @@ msgstr "Имя файла относительно заданной папки �
 #: plugins/tools/writefile/writefiletoolplugin.cpp:28
 msgid "The text to write in the file"
 msgstr "Текст для записи в файл"
-
-#: plugins/tools/writefile/writefiletoolplugin.cpp:40
-#, kde-format
-msgid "Write File"
-msgstr "Запись файла"
 
 #: plugins/tools/writefile/writefiletoolplugin.cpp:45
 #, kde-format
@@ -528,20 +699,15 @@ msgstr "Этот инструмент позволяет записывать т
 msgid "Configure Write File Tool"
 msgstr "Настройка инструмента записи файлов"
 
-#: plugins/tools/writefile/writefiletoolpluginjob.cpp:26
+#: plugins/tools/writefile/writefiletoolpluginjob.cpp:30
 #, kde-format
 msgid "Writing file."
 msgstr "Запись файла."
 
-#: plugins/tools/writefile/writefiletoolpluginjob.cpp:42
+#: plugins/tools/writefile/writefiletoolpluginjob.cpp:49
 #, kde-format
-msgid "File \"%1\" is not allowed: it must be inside \"%2\"."
-msgstr "Файл «%1» недопустим: он должен находиться внутри «%2»."
-
-#: plugins/tools/writefile/writefiletoolpluginjob.cpp:45
-#, kde-format
-msgid "Write file is not implemented yet."
-msgstr "Запись файлов пока не реализована."
+msgid "File \"%1\" already exists."
+msgstr ""
 
 #: plugins/tools/writefile/writefiletoolpluginwidget.cpp:11
 #, kde-format
@@ -1074,6 +1240,12 @@ msgstr "Сведения об учётной записи"
 #, kde-format
 msgid "Returns the number of AI instances."
 msgstr "Возвращает количество экземпляров ИИ."
+
+#~ msgid "Search file is not implemented yet."
+#~ msgstr "Поиск файлов пока не реализован."
+
+#~ msgid "Write file is not implemented yet."
+#~ msgstr "Запись файлов пока не реализована."
 
 #~ msgid "List directory is not implemented yet."
 #~ msgstr "Получение списка файлов пока не реализовано."

@@ -849,7 +849,7 @@
 ></term>
 <listitem
 ><para
->Ativa ou desativa os plugins instalados e configura as ferramentas que o modelo pode utilizar.</para
+>Ativa ou desativa os plugins instalados e configura as ferramentas que o modelo pode utilizar. Veja <xref linkend="tool-plugins"/>.</para
 ></listitem>
 </varlistentry>
 <varlistentry>
@@ -902,6 +902,64 @@
 >Instâncias e servidores MCP também podem ser configurados fora do aplicativo, a partir do módulo <guilabel
 >IA</guilabel
 > do &systemsettings;.</para>
+
+<sect1 id="tool-plugins">
+<title
+>Ferramentas integradas</title>
+
+<para
+>Além das ferramentas dos seus servidores MCP, o &i18n-kapplication; conta com seus próprios plugins de ferramentas. Eles estão listados na página <guilabel
+>Plugins</guilabel
+> da janela de configuração, onde cada um pode ser ativado e configurado. Uma ferramenta ativada aparece como um botão abaixo do campo de entrada, assim como os servidores MCP: marque-a para permitir que o modelo a utilize ao responder às suas próximas perguntas. As ferramentas que leem seus arquivos vêm desativadas por padrão.</para>
+
+<variablelist>
+<varlistentry>
+<term
+><guilabel
+>Data e hora atual</guilabel
+></term>
+<listitem
+><para
+>Fornece ao modelo a data atual, a hora atual ou ambos, formatados de acordo com a sua localidade. Por si só, os modelos não sabem qual é a data atual; ative esta ferramenta quando sua pergunta depender dessa informação.</para
+></listitem>
+</varlistentry>
+<varlistentry>
+<term
+><guilabel
+>Buscar texto (ripgrep)</guilabel
+></term>
+<listitem
+><para
+>Permite que o modelo pesquise um texto em seus arquivos locais usando o programa <command
+>rg</command
+> (ripgrep), que deve estar instalado; caso contrário, a ferramenta não é disponibilizada. O modelo recebe as linhas correspondentes, acompanhadas do nome do arquivo e do número da linha. Para manter a resposta concisa, são retornadas, no máximo, 20 correspondências por arquivo, linhas longas são cortadas e o resultado completo é truncado após aproximadamente 16.000 caracteres.</para
+></listitem>
+</varlistentry>
+<varlistentry>
+<term
+><guilabel
+>Listar diretório</guilabel
+></term>
+<listitem
+><para
+>Permite que o modelo liste os arquivos e subpastas de uma pasta local. Links simbólicos não são listados.</para
+></listitem>
+</varlistentry>
+</variablelist>
+
+<para
+>As ferramentas que acessam seus arquivos ficam restritas a uma única pasta. A janela de configuração, acessada a partir da página <guilabel
+>Plugins</guilabel
+>, contém o campo <guilabel
+>Diretório raiz</guilabel
+>: o modelo só pode pesquisar ou listar essa pasta e suas subpastas. Por padrão, trata-se da sua pasta pessoal (home). Caso o modelo solicite uma pasta fora desse diretório — inclusive por meio de links simbólicos ou do uso de <filename
+>..</filename
+> — o acesso é negado, e o modelo é notificado disso.</para>
+
+<para
+>O que essas ferramentas retornam é lido pelo modelo e, por meio de um serviço online, enviado ao seu provedor juntamente com a sua conversa. Escolha o diretório raiz de acordo.</para>
+
+</sect1>
 
 <sect1 id="mcp-servers">
 <title

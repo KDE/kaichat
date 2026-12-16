@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kaichat\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-14 01:11+0000\n"
+"POT-Creation-Date: 2026-12-16 01:07+0000\n"
 "PO-Revision-Date: 2025-08-31 00:45+0000\n"
 "Last-Translator: Automatically generated\n"
 "Language-Team: none\n"
@@ -352,6 +352,160 @@ msgstr ""
 msgid "Current date time is %1"
 msgstr ""
 
+#: plugins/tools/editfile/editfiletoolplugin.cpp:22
+msgid "The file name, relative to the configured directory"
+msgstr ""
+
+#: plugins/tools/editfile/editfiletoolplugin.cpp:28
+msgid "The exact text to replace, it must occur exactly once in the file"
+msgstr ""
+
+#: plugins/tools/editfile/editfiletoolplugin.cpp:34
+msgid "The text to put in its place"
+msgstr ""
+
+#: plugins/tools/editfile/editfiletoolplugin.cpp:46
+#: plugins/tools/writefile/writefiletoolplugin.cpp:40
+#, kde-format
+msgid "Write File"
+msgstr ""
+
+#: plugins/tools/editfile/editfiletoolplugin.cpp:51
+#, kde-format
+msgid "Use this tool to replace text in a local file"
+msgstr ""
+
+#: plugins/tools/editfile/editfiletoolplugindialog.cpp:17
+#, kde-format
+msgid "Configure Edit File Tool"
+msgstr ""
+
+#: plugins/tools/editfile/editfiletoolpluginjob.cpp:30
+#, kde-format
+msgid "Editing file."
+msgstr ""
+
+#: plugins/tools/editfile/editfiletoolpluginjob.cpp:49
+#: plugins/tools/writefile/writefiletoolpluginjob.cpp:46
+#, kde-format
+msgid "File \"%1\" is not allowed: it must be inside \"%2\"."
+msgstr ""
+
+#: plugins/tools/editfile/editfiletoolpluginjob.cpp:51
+#, kde-format
+msgid "The text to replace is empty."
+msgstr ""
+
+#: plugins/tools/editfile/editfiletoolpluginjob.cpp:55
+#, kde-format
+msgid "File \"%1\" cannot be read: %2."
+msgstr ""
+
+#: plugins/tools/editfile/editfiletoolpluginjob.cpp:62
+#, kde-format
+msgid "The text to replace was not found in \"%1\"."
+msgstr ""
+
+#: plugins/tools/editfile/editfiletoolpluginjob.cpp:64
+#, kde-format
+msgid "The text to replace is not unique in \"%1\": add more context."
+msgstr ""
+
+#: plugins/tools/editfile/editfiletoolpluginjob.cpp:69
+#: plugins/tools/writefile/writefiletoolpluginjob.cpp:53
+#, kde-format
+msgid "File \"%1\" is not writable: %2."
+msgstr ""
+
+#: plugins/tools/editfile/editfiletoolpluginjob.cpp:71
+#: plugins/tools/writefile/writefiletoolpluginjob.cpp:57
+#, kde-format
+msgid "Could not write all data to file."
+msgstr ""
+
+#: plugins/tools/editfile/editfiletoolpluginjob.cpp:73
+#: plugins/tools/writefile/writefiletoolpluginjob.cpp:60
+#, kde-format
+msgid "Could not finalize the file."
+msgstr ""
+
+#: plugins/tools/editfile/editfiletoolpluginjob.cpp:75
+#: plugins/tools/writefile/writefiletoolpluginjob.cpp:62
+#, kde-format
+msgid "Content saved in \"%1\"."
+msgstr ""
+
+#: plugins/tools/editfile/editfiletoolpluginwidget.cpp:11
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Directory:"
+msgstr ""
+
+#: plugins/tools/editfile/editfiletoolpluginwidget.cpp:12
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "The model can only edit files in this directory and its subdirectories"
+msgstr ""
+
+#: plugins/tools/executeshellcommand/executeshellcommandtoolplugin.cpp:22
+msgid "The shell command to execute, run in the configured working directory"
+msgstr ""
+
+#: plugins/tools/executeshellcommand/executeshellcommandtoolplugin.cpp:34
+#, kde-format
+msgid "Execute Shell Command"
+msgstr ""
+
+#: plugins/tools/executeshellcommand/executeshellcommandtoolplugin.cpp:39
+#, kde-format
+msgid "Use this tool to execute a shell command and get its output"
+msgstr ""
+
+#: plugins/tools/executeshellcommand/executeshellcommandtoolplugindialog.cpp:17
+#, kde-format
+msgid "Configure Execute Shell Command Tool"
+msgstr ""
+
+#: plugins/tools/executeshellcommand/executeshellcommandtoolpluginjob.cpp:28
+#, kde-format
+msgid "Executing shell command."
+msgstr ""
+
+#: plugins/tools/executeshellcommand/executeshellcommandtoolpluginjob.cpp:47
+#: plugins/tools/ripgrep/ripgreptoolpluginjob.cpp:90
+#, kde-format
+msgid "(Result truncated)"
+msgstr ""
+
+#: plugins/tools/executeshellcommand/executeshellcommandtoolpluginjob.cpp:52
+#: plugins/tools/ripgrep/ripgreptoolpluginjob.cpp:95
+#, kde-format
+msgid "No match found."
+msgstr ""
+
+#: plugins/tools/executeshellcommand/executeshellcommandtoolpluginjob.cpp:55
+#, kde-format
+msgid "Execute command failed: %1"
+msgstr ""
+
+#: plugins/tools/executeshellcommand/executeshellcommandtoolpluginjob.cpp:68
+#: plugins/tools/ripgrep/ripgreptoolpluginjob.cpp:111
+#, kde-format
+msgid "Impossible to start."
+msgstr ""
+
+#: plugins/tools/executeshellcommand/executeshellcommandtoolpluginwidget.cpp:11
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Working directory:"
+msgstr ""
+
+#: plugins/tools/executeshellcommand/executeshellcommandtoolpluginwidget.cpp:12
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "The shell commands are executed in this directory"
+msgstr ""
+
 #: plugins/tools/listdir/listdirtoolplugin.cpp:22
 msgid ""
 "The directory to list, relative to the configured root directory. Empty "
@@ -379,7 +533,8 @@ msgid "Listing directory."
 msgstr ""
 
 #: plugins/tools/listdir/listdirtoolpluginjob.cpp:40
-#: plugins/tools/ripgrep/ripgreptoolpluginjob.cpp:60
+#: plugins/tools/ripgrep/ripgreptoolpluginjob.cpp:63
+#: plugins/tools/searchfile/searchfiletoolpluginjob.cpp:46
 #, kde-format
 msgid ""
 "Directory \"%1\" is not allowed: it must be an existing directory inside "
@@ -413,12 +568,16 @@ msgstr ""
 msgid "The directory where to search (default: configured root directory)"
 msgstr ""
 
-#: plugins/tools/ripgrep/ripgreptoolplugin.cpp:41
+#: plugins/tools/ripgrep/ripgreptoolplugin.cpp:35
+msgid "Execute the search case sensitively. (default is true)"
+msgstr ""
+
+#: plugins/tools/ripgrep/ripgreptoolplugin.cpp:48
 #, kde-format
 msgid "Search Text"
 msgstr ""
 
-#: plugins/tools/ripgrep/ripgreptoolplugin.cpp:46
+#: plugins/tools/ripgrep/ripgreptoolplugin.cpp:53
 #, kde-format
 msgid "Use this tool to search text in local files"
 msgstr ""
@@ -438,24 +597,9 @@ msgstr ""
 msgid "rg executable not found."
 msgstr ""
 
-#: plugins/tools/ripgrep/ripgreptoolpluginjob.cpp:84
-#, kde-format
-msgid "(Result truncated)"
-msgstr ""
-
-#: plugins/tools/ripgrep/ripgreptoolpluginjob.cpp:89
-#, kde-format
-msgid "No match found."
-msgstr ""
-
-#: plugins/tools/ripgrep/ripgreptoolpluginjob.cpp:92
+#: plugins/tools/ripgrep/ripgreptoolpluginjob.cpp:98
 #, kde-format
 msgid "Search failed: %1"
-msgstr ""
-
-#: plugins/tools/ripgrep/ripgreptoolpluginjob.cpp:105
-#, kde-format
-msgid "Impossible to start."
 msgstr ""
 
 #: plugins/tools/ripgrep/ripgreptoolpluginwidget.cpp:13
@@ -488,14 +632,24 @@ msgstr ""
 msgid "Configure Search File Tool"
 msgstr ""
 
-#: plugins/tools/searchfile/searchfiletoolpluginjob.cpp:26
+#: plugins/tools/searchfile/searchfiletoolpluginjob.cpp:27
 #, kde-format
 msgid "Searching files."
 msgstr ""
 
-#: plugins/tools/searchfile/searchfiletoolpluginjob.cpp:41
+#: plugins/tools/searchfile/searchfiletoolpluginjob.cpp:43
 #, kde-format
-msgid "Search file is not implemented yet."
+msgid "No search pattern given."
+msgstr ""
+
+#: plugins/tools/searchfile/searchfiletoolpluginjob.cpp:61
+#, kde-format
+msgid "No file matching \"%1\" found in \"%2\"."
+msgstr ""
+
+#: plugins/tools/searchfile/searchfiletoolpluginjob.cpp:65
+#, kde-format
+msgid "Only the first %1 results are shown: use a more precise pattern."
 msgstr ""
 
 #: plugins/tools/writefile/writefiletoolplugin.cpp:22
@@ -504,11 +658,6 @@ msgstr ""
 
 #: plugins/tools/writefile/writefiletoolplugin.cpp:28
 msgid "The text to write in the file"
-msgstr ""
-
-#: plugins/tools/writefile/writefiletoolplugin.cpp:40
-#, kde-format
-msgid "Write File"
 msgstr ""
 
 #: plugins/tools/writefile/writefiletoolplugin.cpp:45
@@ -521,19 +670,14 @@ msgstr ""
 msgid "Configure Write File Tool"
 msgstr ""
 
-#: plugins/tools/writefile/writefiletoolpluginjob.cpp:26
+#: plugins/tools/writefile/writefiletoolpluginjob.cpp:30
 #, kde-format
 msgid "Writing file."
 msgstr ""
 
-#: plugins/tools/writefile/writefiletoolpluginjob.cpp:42
+#: plugins/tools/writefile/writefiletoolpluginjob.cpp:49
 #, kde-format
-msgid "File \"%1\" is not allowed: it must be inside \"%2\"."
-msgstr ""
-
-#: plugins/tools/writefile/writefiletoolpluginjob.cpp:45
-#, kde-format
-msgid "Write file is not implemented yet."
+msgid "File \"%1\" already exists."
 msgstr ""
 
 #: plugins/tools/writefile/writefiletoolpluginwidget.cpp:11

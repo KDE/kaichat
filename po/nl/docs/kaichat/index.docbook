@@ -835,7 +835,7 @@
 ></term>
 <listitem
 ><para
->Schakel de geïnstalleerde plug-ins in of uit en configureer de hulpmiddelen die het model mag gebruiken.</para
+>Schakel de geïnstalleerde plug-ins in of uit en configureer de hulpmiddelen die het model mag gebruiken. Zie <xref linkend="tool-plugins"/>.</para
 ></listitem>
 </varlistentry>
 <varlistentry>
@@ -888,6 +888,64 @@
 >Exemplaren en MCP-servers kunnen ook buiten de toepassing worden geconfigureerd, vanuit de module <guilabel
 >AI</guilabel
 > van &systemsettings;.</para>
+
+<sect1 id="tool-plugins">
+<title
+>Ingebouwde hulpmiddelen</title>
+
+<para
+>Naast de hulpmiddelen van uw MCP-servers beschikt &i18n-kapplication; over eigen hulpmiddel-plugins. Deze staan ​​vermeld op de pagina <guilabel
+>Plugins</guilabel
+> in het configuratievenster, waar ze elk kunnen worden ingeschakeld en geconfigureerd. Een ingeschakelde hulpmiddel wordt, net als bij de MCP-servers, als een knop onder het invoerveld weergegeven; vink deze aan om het model in staat te stellen het hulpmiddel te gebruiken bij het beantwoorden van uw volgende vragen. Tools die uw bestanden kunnen lezen, zijn standaard uitgeschakeld.</para>
+
+<variablelist>
+<varlistentry>
+<term
+><guilabel
+>Huidige datum/tijd</guilabel
+></term>
+<listitem
+><para
+>Geeft het model de huidige datum/tijd of beide, opgemaakt volgens uw landinstelling. Modellen zijn uit zichzelf niet op de hoogte van de huidige datum; schakel dit hulpmiddel in wanneer uw vraag daarvan afhangt.</para
+></listitem>
+</varlistentry>
+<varlistentry>
+<term
+><guilabel
+>Tekst zoeken (ripgrep)</guilabel
+></term>
+<listitem
+><para
+>Hiermee kan het model tekst in uw lokale bestanden doorzoeken met behulp van het programma `<command
+>rg</command
+>` (ripgrep). Dit programma moet zijn geïnstalleerd; is dat niet het geval, dan is deze functie niet beschikbaar. Het model ontvangt de gevonden regels, inclusief de bijbehorende bestandsnaam en het regelnummer. Om het antwoord beknopt te houden, worden er maximaal 20 treffers per bestand geretourneerd, worden lange regels ingekort en wordt het totale resultaat afgekapt na ongeveer 16.000 tekens.</para
+></listitem>
+</varlistentry>
+<varlistentry>
+<term
+><guilabel
+>Map weergeven</guilabel
+></term>
+<listitem
+><para
+>Hiermee kan het model de bestanden en submappen van een lokale map weergeven. Symbolische koppelingen worden niet vermeld.</para
+></listitem>
+</varlistentry>
+</variablelist>
+
+<para
+>De hulpmiddelen die toegang hebben tot uw bestanden zijn beperkt tot één map. Het configuratievenster, dat kan worden geopend via de pagina <guilabel
+>Plugins</guilabel
+>, bevat een veld <guilabel
+>Hoofdmap</guilabel
+> (hoofdmap): het model kan uitsluitend in deze map en de bijbehorende submappen zoeken of bestanden weergeven. Standaard is dit uw persoonlijke map (home-map). Als het model een map buiten dit bereik opvraagt, wordt dit geweigerd — ook wanneer dit via symbolische koppelingen of <filename
+>..</filename
+> wordt geprobeerd — en wordt het model hiervan op de hoogte gesteld.</para>
+
+<para
+>Wat deze hulpmiddelen opleveren, wordt door het model gelezen en – bij gebruik van een online dienst – samen met uw gesprek naar de aanbieder ervan verstuurd. Kies de hoofdmap dienovereenkomstig.</para>
+
+</sect1>
 
 <sect1 id="mcp-servers">
 <title

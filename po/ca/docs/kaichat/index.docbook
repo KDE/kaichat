@@ -835,7 +835,7 @@
 ></term>
 <listitem
 ><para
->Activa o desactiva els connectors instal·lats i configura les eines que pot utilitzar el model.</para
+>Activa o desactiva els connectors instal·lats i configura les eines que pot utilitzar el model. Vegeu <xref linkend="tool-plugins"/>.</para
 ></listitem>
 </varlistentry>
 <varlistentry>
@@ -888,6 +888,64 @@
 >Les instàncies i els servidors MCP també es poden configurar fora de l'aplicació, des del mòdul d'<guilabel
 >IA</guilabel
 > de l'&systemsettings;.</para>
+
+<sect1 id="tool-plugins">
+<title
+>Eines integrades</title>
+
+<para
+>A més de les eines dels vostres servidors MCP, el &i18n-kapplication; ve amb connectors d'eina propis. Es llisten a la pàgina <guilabel
+>Connectors</guilabel
+> del diàleg de configuració, on cada un d'ells es pot activar i configurar. Una eina activada es mostra com un botó sota el camp d'entrada, com els servidors MCP: marqueu-la per deixar que el model la cridi mentre respon les vostres preguntes següents. Les eines que llegeixen fitxers estan desactivades de manera predeterminada.</para>
+
+<variablelist>
+<varlistentry>
+<term
+><guilabel
+>Data i hora actual</guilabel
+></term>
+<listitem
+><para
+>Dona al model la data, l'hora o tots dos, amb el format segons la vostra configuració regional. Els models no coneixen la data actual per si mateixos; activeu aquesta eina quan la vostra pregunta en depengui.</para
+></listitem>
+</varlistentry>
+<varlistentry>
+<term
+><guilabel
+>Cerca un text (ripgrep)</guilabel
+></term>
+<listitem
+><para
+>Permet que el model cerqui un text en els vostres fitxers locals amb el programa <command
+>rg</command
+> (ripgrep), que s'ha d'instal·lar: sense ell, no s'ofereix l'eina. El model rep les línies coincidents amb el nom de fitxer i número de línia. Per mantenir la resposta curta, es retornen com a màxim 20 coincidències per fitxer, es retallen les línies llargues, i el resultat complet es trunca més enllà d'uns 16.000 caràcters.</para
+></listitem>
+</varlistentry>
+<varlistentry>
+<term
+><guilabel
+>Llista un directori</guilabel
+></term>
+<listitem
+><para
+>Permet al model llistar els fitxers i les subcarpetes d'una carpeta local. Els enllaços simbòlics no es llisten.</para
+></listitem>
+</varlistentry>
+</variablelist>
+
+<para
+>Les eines que accedeixen als vostres fitxers estan limitades a una carpeta. El seu diàleg de configuració, que s'obre des de la pàgina <guilabel
+>Connectors</guilabel
+>, té un camp <guilabel
+>Directori arrel</guilabel
+>: el model només pot cercar o llistar aquesta carpeta i les seves subcarpetes. És la vostra carpeta d'inici predeterminada. Es rebutja tota carpeta externa sol·licitada pel model, fins i tot a través d'enllaços simbòlics o <filename
+>..</filename
+>, i se li diu al model.</para>
+
+<para
+>El que retornen aquestes eines ho llegeix el model i, amb un servei en línia, s'envia al seu proveïdor juntament amb la vostra conversa. Trieu el directori arrel en conseqüència.</para>
+
+</sect1>
 
 <sect1 id="mcp-servers">
 <title

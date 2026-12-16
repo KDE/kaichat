@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kaichat\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-14 01:11+0000\n"
+"POT-Creation-Date: 2026-12-16 01:07+0000\n"
 "PO-Revision-Date: 2026-12-14 10:02+0100\n"
 "Last-Translator: Josep M. Ferrer <txemaq@gmail.com>\n"
 "Language-Team: Catalan <kde-i18n-ca@kde.org>\n"
@@ -355,6 +355,182 @@ msgstr "La data actual és %1"
 msgid "Current date time is %1"
 msgstr "La data i hora actual és %1"
 
+#: plugins/tools/editfile/editfiletoolplugin.cpp:22
+#, fuzzy
+#| msgid "The file name, relative to the configured output directory"
+msgid "The file name, relative to the configured directory"
+msgstr "El nom del fitxer, relatiu al directori de sortida configurat"
+
+#: plugins/tools/editfile/editfiletoolplugin.cpp:28
+msgid "The exact text to replace, it must occur exactly once in the file"
+msgstr ""
+
+#: plugins/tools/editfile/editfiletoolplugin.cpp:34
+#, fuzzy
+#| msgid "The text to write in the file"
+msgid "The text to put in its place"
+msgstr "El text a escriure en el fitxer"
+
+#: plugins/tools/editfile/editfiletoolplugin.cpp:46
+#: plugins/tools/writefile/writefiletoolplugin.cpp:40
+#, kde-format
+msgid "Write File"
+msgstr "Escriu un fitxer"
+
+#: plugins/tools/editfile/editfiletoolplugin.cpp:51
+#, fuzzy, kde-format
+#| msgid "Use this tool to write text in a local file"
+msgid "Use this tool to replace text in a local file"
+msgstr "Utilitzeu aquesta eina per a escriure text en un fitxer local"
+
+#: plugins/tools/editfile/editfiletoolplugindialog.cpp:17
+#, fuzzy, kde-format
+#| msgid "Configure Write File Tool"
+msgid "Configure Edit File Tool"
+msgstr "Configuració de l'eina d'escriptura de fitxer"
+
+#: plugins/tools/editfile/editfiletoolpluginjob.cpp:30
+#, fuzzy, kde-format
+#| msgid "Writing file."
+msgid "Editing file."
+msgstr "S'està escrivint el fitxer."
+
+#: plugins/tools/editfile/editfiletoolpluginjob.cpp:49
+#: plugins/tools/writefile/writefiletoolpluginjob.cpp:46
+#, kde-format
+msgid "File \"%1\" is not allowed: it must be inside \"%2\"."
+msgstr "El fitxer «%1» no està permès: ha d'estar dins de «%2»."
+
+#: plugins/tools/editfile/editfiletoolpluginjob.cpp:51
+#, fuzzy, kde-format
+#| msgid "The text to search"
+msgid "The text to replace is empty."
+msgstr "El text a cercar"
+
+#: plugins/tools/editfile/editfiletoolpluginjob.cpp:55
+#, kde-format
+msgid "File \"%1\" cannot be read: %2."
+msgstr ""
+
+#: plugins/tools/editfile/editfiletoolpluginjob.cpp:62
+#, kde-format
+msgid "The text to replace was not found in \"%1\"."
+msgstr ""
+
+#: plugins/tools/editfile/editfiletoolpluginjob.cpp:64
+#, kde-format
+msgid "The text to replace is not unique in \"%1\": add more context."
+msgstr ""
+
+#: plugins/tools/editfile/editfiletoolpluginjob.cpp:69
+#: plugins/tools/writefile/writefiletoolpluginjob.cpp:53
+#, fuzzy, kde-format
+#| msgid "File \"%1\" is not allowed: it must be inside \"%2\"."
+msgid "File \"%1\" is not writable: %2."
+msgstr "El fitxer «%1» no està permès: ha d'estar dins de «%2»."
+
+#: plugins/tools/editfile/editfiletoolpluginjob.cpp:71
+#: plugins/tools/writefile/writefiletoolpluginjob.cpp:57
+#, kde-format
+msgid "Could not write all data to file."
+msgstr ""
+
+#: plugins/tools/editfile/editfiletoolpluginjob.cpp:73
+#: plugins/tools/writefile/writefiletoolpluginjob.cpp:60
+#, kde-format
+msgid "Could not finalize the file."
+msgstr ""
+
+#: plugins/tools/editfile/editfiletoolpluginjob.cpp:75
+#: plugins/tools/writefile/writefiletoolpluginjob.cpp:62
+#, fuzzy, kde-format
+#| msgid "Current date is %1"
+msgid "Content saved in \"%1\"."
+msgstr "La data actual és %1"
+
+#: plugins/tools/editfile/editfiletoolpluginwidget.cpp:11
+#, fuzzy, kde-format
+#| msgid "List Directory"
+msgctxt "@label:textbox"
+msgid "Directory:"
+msgstr "Llista un directori"
+
+#: plugins/tools/editfile/editfiletoolpluginwidget.cpp:12
+#, fuzzy, kde-format
+#| msgctxt "@info:tooltip"
+#| msgid ""
+#| "The model can only list files in this directory and its subdirectories"
+msgctxt "@info:tooltip"
+msgid "The model can only edit files in this directory and its subdirectories"
+msgstr ""
+"El model només pot llistar fitxers en aquest directori i els seus "
+"subdirectoris"
+
+#: plugins/tools/executeshellcommand/executeshellcommandtoolplugin.cpp:22
+#, fuzzy
+#| msgid "The file name, relative to the configured output directory"
+msgid "The shell command to execute, run in the configured working directory"
+msgstr "El nom del fitxer, relatiu al directori de sortida configurat"
+
+#: plugins/tools/executeshellcommand/executeshellcommandtoolplugin.cpp:34
+#, kde-format
+msgid "Execute Shell Command"
+msgstr ""
+
+#: plugins/tools/executeshellcommand/executeshellcommandtoolplugin.cpp:39
+#, kde-format
+msgid "Use this tool to execute a shell command and get its output"
+msgstr ""
+
+#: plugins/tools/executeshellcommand/executeshellcommandtoolplugindialog.cpp:17
+#, fuzzy, kde-format
+#| msgid "Configure Date Time Tool"
+msgid "Configure Execute Shell Command Tool"
+msgstr "Configuració de l'eina de data i hora"
+
+#: plugins/tools/executeshellcommand/executeshellcommandtoolpluginjob.cpp:28
+#, kde-format
+msgid "Executing shell command."
+msgstr ""
+
+#: plugins/tools/executeshellcommand/executeshellcommandtoolpluginjob.cpp:47
+#: plugins/tools/ripgrep/ripgreptoolpluginjob.cpp:90
+#, kde-format
+msgid "(Result truncated)"
+msgstr "(Resultat truncat)"
+
+#: plugins/tools/executeshellcommand/executeshellcommandtoolpluginjob.cpp:52
+#: plugins/tools/ripgrep/ripgreptoolpluginjob.cpp:95
+#, kde-format
+msgid "No match found."
+msgstr "No s'ha trobat cap coincidència."
+
+#: plugins/tools/executeshellcommand/executeshellcommandtoolpluginjob.cpp:55
+#, fuzzy, kde-format
+#| msgid "Search failed: %1"
+msgid "Execute command failed: %1"
+msgstr "Ha fallat la cerca: %1"
+
+#: plugins/tools/executeshellcommand/executeshellcommandtoolpluginjob.cpp:68
+#: plugins/tools/ripgrep/ripgreptoolpluginjob.cpp:111
+#, kde-format
+msgid "Impossible to start."
+msgstr "Impossible iniciar."
+
+#: plugins/tools/executeshellcommand/executeshellcommandtoolpluginwidget.cpp:11
+#, fuzzy, kde-format
+#| msgctxt "@label:textbox"
+#| msgid "Root directory:"
+msgctxt "@label:textbox"
+msgid "Working directory:"
+msgstr "Directori arrel:"
+
+#: plugins/tools/executeshellcommand/executeshellcommandtoolpluginwidget.cpp:12
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "The shell commands are executed in this directory"
+msgstr ""
+
 #: plugins/tools/listdir/listdirtoolplugin.cpp:22
 msgid ""
 "The directory to list, relative to the configured root directory. Empty "
@@ -384,7 +560,8 @@ msgid "Listing directory."
 msgstr "S'està llistant el directori."
 
 #: plugins/tools/listdir/listdirtoolpluginjob.cpp:40
-#: plugins/tools/ripgrep/ripgreptoolpluginjob.cpp:60
+#: plugins/tools/ripgrep/ripgreptoolpluginjob.cpp:63
+#: plugins/tools/searchfile/searchfiletoolpluginjob.cpp:46
 #, kde-format
 msgid ""
 "Directory \"%1\" is not allowed: it must be an existing directory inside "
@@ -423,12 +600,16 @@ msgid "The directory where to search (default: configured root directory)"
 msgstr ""
 "El directori a on cercar (predeterminat: el directori arrel configurat)"
 
-#: plugins/tools/ripgrep/ripgreptoolplugin.cpp:41
+#: plugins/tools/ripgrep/ripgreptoolplugin.cpp:35
+msgid "Execute the search case sensitively. (default is true)"
+msgstr ""
+
+#: plugins/tools/ripgrep/ripgreptoolplugin.cpp:48
 #, kde-format
 msgid "Search Text"
 msgstr "Cerca el text"
 
-#: plugins/tools/ripgrep/ripgreptoolplugin.cpp:46
+#: plugins/tools/ripgrep/ripgreptoolplugin.cpp:53
 #, kde-format
 msgid "Use this tool to search text in local files"
 msgstr "Utilitzeu aquesta eina per a cercar text en fitxers locals"
@@ -448,25 +629,10 @@ msgstr "S'està cercant el text."
 msgid "rg executable not found."
 msgstr "No s'ha trobat l'executable «rg»."
 
-#: plugins/tools/ripgrep/ripgreptoolpluginjob.cpp:84
-#, kde-format
-msgid "(Result truncated)"
-msgstr "(Resultat truncat)"
-
-#: plugins/tools/ripgrep/ripgreptoolpluginjob.cpp:89
-#, kde-format
-msgid "No match found."
-msgstr "No s'ha trobat cap coincidència."
-
-#: plugins/tools/ripgrep/ripgreptoolpluginjob.cpp:92
+#: plugins/tools/ripgrep/ripgreptoolpluginjob.cpp:98
 #, kde-format
 msgid "Search failed: %1"
 msgstr "Ha fallat la cerca: %1"
-
-#: plugins/tools/ripgrep/ripgreptoolpluginjob.cpp:105
-#, kde-format
-msgid "Impossible to start."
-msgstr "Impossible iniciar."
 
 #: plugins/tools/ripgrep/ripgreptoolpluginwidget.cpp:13
 #: plugins/tools/searchfile/searchfiletoolpluginwidget.cpp:16
@@ -498,15 +664,25 @@ msgstr "Utilitzeu aquesta eina per a cercar fitxers locals per nom"
 msgid "Configure Search File Tool"
 msgstr "Configuració de l'eina de cerca de fitxers"
 
-#: plugins/tools/searchfile/searchfiletoolpluginjob.cpp:26
+#: plugins/tools/searchfile/searchfiletoolpluginjob.cpp:27
 #, kde-format
 msgid "Searching files."
 msgstr "S'estan cercant fitxers."
 
-#: plugins/tools/searchfile/searchfiletoolpluginjob.cpp:41
+#: plugins/tools/searchfile/searchfiletoolpluginjob.cpp:43
 #, kde-format
-msgid "Search file is not implemented yet."
-msgstr "La cerca de fitxer encara no està implementada."
+msgid "No search pattern given."
+msgstr ""
+
+#: plugins/tools/searchfile/searchfiletoolpluginjob.cpp:61
+#, kde-format
+msgid "No file matching \"%1\" found in \"%2\"."
+msgstr ""
+
+#: plugins/tools/searchfile/searchfiletoolpluginjob.cpp:65
+#, kde-format
+msgid "Only the first %1 results are shown: use a more precise pattern."
+msgstr ""
 
 #: plugins/tools/writefile/writefiletoolplugin.cpp:22
 msgid "The file name, relative to the configured output directory"
@@ -515,11 +691,6 @@ msgstr "El nom del fitxer, relatiu al directori de sortida configurat"
 #: plugins/tools/writefile/writefiletoolplugin.cpp:28
 msgid "The text to write in the file"
 msgstr "El text a escriure en el fitxer"
-
-#: plugins/tools/writefile/writefiletoolplugin.cpp:40
-#, kde-format
-msgid "Write File"
-msgstr "Escriu un fitxer"
 
 #: plugins/tools/writefile/writefiletoolplugin.cpp:45
 #, kde-format
@@ -531,20 +702,15 @@ msgstr "Utilitzeu aquesta eina per a escriure text en un fitxer local"
 msgid "Configure Write File Tool"
 msgstr "Configuració de l'eina d'escriptura de fitxer"
 
-#: plugins/tools/writefile/writefiletoolpluginjob.cpp:26
+#: plugins/tools/writefile/writefiletoolpluginjob.cpp:30
 #, kde-format
 msgid "Writing file."
 msgstr "S'està escrivint el fitxer."
 
-#: plugins/tools/writefile/writefiletoolpluginjob.cpp:42
+#: plugins/tools/writefile/writefiletoolpluginjob.cpp:49
 #, kde-format
-msgid "File \"%1\" is not allowed: it must be inside \"%2\"."
-msgstr "El fitxer «%1» no està permès: ha d'estar dins de «%2»."
-
-#: plugins/tools/writefile/writefiletoolpluginjob.cpp:45
-#, kde-format
-msgid "Write file is not implemented yet."
-msgstr "L'escriptura de fitxer encara no està implementada."
+msgid "File \"%1\" already exists."
+msgstr ""
 
 #: plugins/tools/writefile/writefiletoolpluginwidget.cpp:11
 #, kde-format
@@ -1073,6 +1239,12 @@ msgstr "Informació del compte"
 #, kde-format
 msgid "Returns the number of AI instances."
 msgstr "Retorna el nombre d'instàncies d'IA."
+
+#~ msgid "Search file is not implemented yet."
+#~ msgstr "La cerca de fitxer encara no està implementada."
+
+#~ msgid "Write file is not implemented yet."
+#~ msgstr "L'escriptura de fitxer encara no està implementada."
 
 #~| msgid "Write file is not implemented yet."
 #~ msgid "List directory is not implemented yet."
