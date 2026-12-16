@@ -1,8 +1,20 @@
 {
     "KPlugin": {
         "Description": "This tool plugin allows to replace text in a local file.",
+        "Description[ca]": "Aquest connector d'eina permet substituir text en un fitxer local.",
+        "Description[es]": "Este complemento permite sustituir texto en un archivo local.",
+        "Description[nl]": "Deze hulpmiddelplug-in biedt u het vervangen van tekst in een lokaal bestand.",
+        "Description[pt_BR]": "Este plugin de ferramenta permite substituir texto em um arquivo local.",
+        "Description[sl]": "Ta vtičnik omogoča zamenjavo besedila v lokalni datoteki.",
+        "Description[tr]": "Bu eklenti, yerel bir dosyadaki metni başkasıyla değiştirmenize olanak tanır",
         "EnabledByDefault": false,
         "Name": "Edit File",
+        "Name[ca]": "Edita un fitxer",
+        "Name[es]": "Editar archivo",
+        "Name[nl]": "Bestand bewerken",
+        "Name[pt_BR]": "Editar arquivo",
+        "Name[sl]": "Uredi datoteko",
+        "Name[tr]": "Dosyayı Düzenle",
         "Version": "1.0"
     }
 }

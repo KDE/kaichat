@@ -1,8 +1,20 @@
 {
     "KPlugin": {
         "Description": "This tool plugin allows to execute a shell command.",
+        "Description[ca]": "Aquest connector d'eina permet executar una ordre de l'intèrpret d'ordres.",
+        "Description[es]": "Este complemento permite ejecutar órdenes del intérprete.",
+        "Description[nl]": "Deze hulpmiddelplug-in biedt het uitvoeren van een shell-commando.",
+        "Description[pt_BR]": "Este plugin de ferramenta permite executar um comando de shell.",
+        "Description[sl]": "Ta vtičnik orodja omogoča izvedbo ukaza shella.",
+        "Description[tr]": "Bu eklenti, bir kabuk komutunu yürütmenize olanak tanır",
         "EnabledByDefault": false,
         "Name": "Execute Shell Command",
+        "Name[ca]": "Executa una ordre de l'intèrpret d'ordres",
+        "Name[es]": "Ejecutar orden del intérprete",
+        "Name[nl]": "Shellcommando uitvoeren",
+        "Name[pt_BR]": "Executar comando do shell",
+        "Name[sl]": "Izvedi ukaz v shellu",
+        "Name[tr]": "Kabuk Komutu Yürüt",
         "Version": "1.0"
     }
 }
