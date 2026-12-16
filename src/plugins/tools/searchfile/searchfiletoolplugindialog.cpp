@@ -22,10 +22,15 @@ SearchFileToolPluginDialog::SearchFileToolPluginDialog(TextAutoGenerateText::Tex
     mSearchFileToolPluginWidget->setObjectName(u"mSearchFileToolPluginWidget"_s);
     mainLayout->addWidget(mSearchFileToolPluginWidget);
 
-    auto button = new QDialogButtonBox(QDialogButtonBox::Close, this);
+    auto button = new QDialogButtonBox(QDialogButtonBox::Ok | QDialogButtonBox::Cancel, this);
     button->setObjectName(u"button"_s);
     mainLayout->addWidget(button);
+    connect(button, &QDialogButtonBox::accepted, this, [this]() {
+        mSearchFileToolPluginWidget->save();
+        accept();
+    });
     connect(button, &QDialogButtonBox::rejected, this, &SearchFileToolPluginDialog::reject);
+    mSearchFileToolPluginWidget->load();
 }
 
 SearchFileToolPluginDialog::~SearchFileToolPluginDialog() = default;
