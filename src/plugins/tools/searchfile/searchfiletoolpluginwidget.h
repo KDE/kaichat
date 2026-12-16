@@ -17,6 +17,6 @@ public:
     explicit SearchFileToolPluginWidget(TextAutoGenerateText::TextAutoGenerateTextToolPlugin *plugin, QWidget *parent = nullptr);
     ~SearchFileToolPluginWidget() override;
 
-    void load();
-    void save();
+    void load() override;
+    void save() override;
 };

@@ -12,8 +12,6 @@ target_sources(
     PRIVATE
         executeshellcommandtoolplugin.h
         executeshellcommandtoolplugin.cpp
-        executeshellcommandtoolplugindialog.h
-        executeshellcommandtoolplugindialog.cpp
         executeshellcommandtoolpluginwidget.h
         executeshellcommandtoolpluginwidget.cpp
         executeshellcommandtoolpluginjob.h

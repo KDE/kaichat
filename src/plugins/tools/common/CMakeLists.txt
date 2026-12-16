@@ -11,6 +11,8 @@ set_target_properties(
 target_sources(
     kaichattoolplugincommon
     PRIVATE
+        directorytoolplugindialog.h
+        directorytoolplugindialog.cpp
         directorytoolpluginwidget.h
         directorytoolpluginwidget.cpp
         toolplugincommonutils.h

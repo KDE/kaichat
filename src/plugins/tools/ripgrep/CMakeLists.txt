@@ -12,8 +12,6 @@ target_sources(
     PRIVATE
         ripgreptoolplugin.h
         ripgreptoolplugin.cpp
-        ripgreptoolplugindialog.h
-        ripgreptoolplugindialog.cpp
         ripgreptoolpluginwidget.h
         ripgreptoolpluginwidget.cpp
         ripgreptoolpluginjob.h

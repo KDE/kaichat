@@ -12,8 +12,6 @@ target_sources(
     PRIVATE
         listdirtoolplugin.h
         listdirtoolplugin.cpp
-        listdirtoolplugindialog.h
-        listdirtoolplugindialog.cpp
         listdirtoolpluginwidget.h
         listdirtoolpluginwidget.cpp
         listdirtoolpluginjob.h

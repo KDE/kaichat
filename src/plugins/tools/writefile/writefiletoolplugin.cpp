@@ -5,8 +5,9 @@
 */
 
 #include "writefiletoolplugin.h"
-#include "writefiletoolplugindialog.h"
+#include "directorytoolplugindialog.h"
 #include "writefiletoolpluginjob.h"
+#include "writefiletoolpluginwidget.h"
 #include "writefiletoolutils.h"
 #include <KLocalizedString>
 #include <KPluginFactory>
@@ -47,7 +48,7 @@ QString WriteFileToolPlugin::description() const
 
 void WriteFileToolPlugin::showConfigureDialog(QWidget *parent)
 {
-    WriteFileToolPluginDialog dlg(this, parent);
+    DirectoryToolPluginDialog dlg(this, new WriteFileToolPluginWidget(this), parent);
     dlg.exec();
 }
 

@@ -5,8 +5,9 @@
 */
 
 #include "searchfiletoolplugin.h"
-#include "searchfiletoolplugindialog.h"
+#include "directorytoolplugindialog.h"
 #include "searchfiletoolpluginjob.h"
+#include "searchfiletoolpluginwidget.h"
 #include "searchfiletoolutils.h"
 #include <KLocalizedString>
 #include <KPluginFactory>
@@ -47,7 +48,7 @@ QString SearchFileToolPlugin::description() const
 
 void SearchFileToolPlugin::showConfigureDialog(QWidget *parent)
 {
-    SearchFileToolPluginDialog dlg(this, parent);
+    DirectoryToolPluginDialog dlg(this, new SearchFileToolPluginWidget(this), parent);
     dlg.exec();
 }
 

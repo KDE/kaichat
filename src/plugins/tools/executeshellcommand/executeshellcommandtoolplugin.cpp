@@ -5,8 +5,9 @@
 */
 
 #include "executeshellcommandtoolplugin.h"
-#include "executeshellcommandtoolplugindialog.h"
+#include "directorytoolplugindialog.h"
 #include "executeshellcommandtoolpluginjob.h"
+#include "executeshellcommandtoolpluginwidget.h"
 #include "executeshellcommandtoolutils.h"
 #include <KLocalizedString>
 #include <KPluginFactory>
@@ -41,7 +42,7 @@ QString ExecuteShellCommandToolPlugin::description() const
 
 void ExecuteShellCommandToolPlugin::showConfigureDialog(QWidget *parent)
 {
-    ExecuteShellCommandToolPluginDialog dlg(this, parent);
+    DirectoryToolPluginDialog dlg(this, new ExecuteShellCommandToolPluginWidget(this), parent);
     dlg.exec();
 }
 

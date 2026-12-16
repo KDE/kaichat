@@ -5,8 +5,9 @@
 */
 
 #include "ripgreptoolplugin.h"
-#include "ripgreptoolplugindialog.h"
+#include "directorytoolplugindialog.h"
 #include "ripgreptoolpluginjob.h"
+#include "ripgreptoolpluginwidget.h"
 #include "ripgreptoolutils.h"
 #include <KLocalizedString>
 #include <KPluginFactory>
@@ -55,7 +56,7 @@ QString RipgrepToolPlugin::description() const
 
 void RipgrepToolPlugin::showConfigureDialog(QWidget *parent)
 {
-    RipgrepToolPluginDialog dlg(this, parent);
+    DirectoryToolPluginDialog dlg(this, new RipgrepToolPluginWidget(this), parent);
     dlg.exec();
 }
 

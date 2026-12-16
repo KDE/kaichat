@@ -5,8 +5,9 @@
 */
 
 #include "listdirtoolplugin.h"
-#include "listdirtoolplugindialog.h"
+#include "directorytoolplugindialog.h"
 #include "listdirtoolpluginjob.h"
+#include "listdirtoolpluginwidget.h"
 #include "listdirtoolutils.h"
 #include <KLocalizedString>
 #include <KPluginFactory>
@@ -39,7 +40,7 @@ QString ListDirToolPlugin::description() const
 
 void ListDirToolPlugin::showConfigureDialog(QWidget *parent)
 {
-    ListDirToolPluginDialog dlg(this, parent);
+    DirectoryToolPluginDialog dlg(this, new ListDirToolPluginWidget(this), parent);
     dlg.exec();
 }
 

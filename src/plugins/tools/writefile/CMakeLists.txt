@@ -12,8 +12,6 @@ target_sources(
     PRIVATE
         writefiletoolplugin.h
         writefiletoolplugin.cpp
-        writefiletoolplugindialog.h
-        writefiletoolplugindialog.cpp
         writefiletoolpluginwidget.h
         writefiletoolpluginwidget.cpp
         writefiletoolpluginjob.h

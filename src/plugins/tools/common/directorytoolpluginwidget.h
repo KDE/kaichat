@@ -24,6 +24,9 @@ public:
     void setDirectory(const QString &directory);
     [[nodiscard]] QString directory() const;
 
+    virtual void load() = 0;
+    virtual void save() = 0;
+
 private:
     TextAutoGenerateText::TextAutoGenerateToolPluginConfigureWidget *const mConfigureWidget;
     KUrlRequester *const mDirectory;

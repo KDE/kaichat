@@ -12,6 +12,6 @@ public:
     explicit ListDirToolPluginWidget(TextAutoGenerateText::TextAutoGenerateTextToolPlugin *plugin, QWidget *parent = nullptr);
     ~ListDirToolPluginWidget() override;
 
-    void load();
-    void save();
+    void load() override;
+    void save() override;
 };

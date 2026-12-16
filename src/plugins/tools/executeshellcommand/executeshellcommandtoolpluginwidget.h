@@ -12,6 +12,6 @@ public:
     explicit ExecuteShellCommandToolPluginWidget(TextAutoGenerateText::TextAutoGenerateTextToolPlugin *plugin, QWidget *parent = nullptr);
     ~ExecuteShellCommandToolPluginWidget() override;
 
-    void load();
-    void save();
+    void load() override;
+    void save() override;
 };

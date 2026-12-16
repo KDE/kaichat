@@ -12,6 +12,6 @@ public:
     explicit WriteFileToolPluginWidget(TextAutoGenerateText::TextAutoGenerateTextToolPlugin *plugin, QWidget *parent = nullptr);
     ~WriteFileToolPluginWidget() override;
 
-    void load();
-    void save();
+    void load() override;
+    void save() override;
 };

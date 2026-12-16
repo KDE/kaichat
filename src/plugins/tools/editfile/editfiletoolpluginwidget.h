@@ -12,6 +12,6 @@ public:
     explicit EditFileToolPluginWidget(TextAutoGenerateText::TextAutoGenerateTextToolPlugin *plugin, QWidget *parent = nullptr);
     ~EditFileToolPluginWidget() override;
 
-    void load();
-    void save();
+    void load() override;
+    void save() override;
 };

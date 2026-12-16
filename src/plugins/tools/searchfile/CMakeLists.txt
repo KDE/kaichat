@@ -12,8 +12,6 @@ target_sources(
     PRIVATE
         searchfiletoolplugin.h
         searchfiletoolplugin.cpp
-        searchfiletoolplugindialog.h
-        searchfiletoolplugindialog.cpp
         searchfiletoolpluginwidget.h
         searchfiletoolpluginwidget.cpp
         searchfiletoolpluginjob.h

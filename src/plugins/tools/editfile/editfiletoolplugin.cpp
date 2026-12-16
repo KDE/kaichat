@@ -5,8 +5,9 @@
 */
 
 #include "editfiletoolplugin.h"
-#include "editfiletoolplugindialog.h"
+#include "directorytoolplugindialog.h"
 #include "editfiletoolpluginjob.h"
+#include "editfiletoolpluginwidget.h"
 #include "editfiletoolutils.h"
 #include <KLocalizedString>
 #include <KPluginFactory>
@@ -53,7 +54,7 @@ QString EditFileToolPlugin::description() const
 
 void EditFileToolPlugin::showConfigureDialog(QWidget *parent)
 {
-    EditFileToolPluginDialog dlg(this, parent);
+    DirectoryToolPluginDialog dlg(this, new EditFileToolPluginWidget(this), parent);
     dlg.exec();
 }
 

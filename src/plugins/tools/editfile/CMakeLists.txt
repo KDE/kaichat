@@ -12,8 +12,6 @@ target_sources(
     PRIVATE
         editfiletoolplugin.h
         editfiletoolplugin.cpp
-        editfiletoolplugindialog.h
-        editfiletoolplugindialog.cpp
         editfiletoolpluginwidget.h
         editfiletoolpluginwidget.cpp
         editfiletoolpluginjob.h
