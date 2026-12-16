@@ -1,0 +1,17 @@
+/*
+  SPDX-FileCopyrightText: 2026 Laurent Montel <montel@kde.org>
+
+  SPDX-License-Identifier: GPL-2.0-or-later
+*/
+#pragma once
+#include "directorytoolpluginwidget.h"
+class ReadFileToolPluginWidget : public DirectoryToolPluginWidget
+{
+    Q_OBJECT
+public:
+    explicit ReadFileToolPluginWidget(TextAutoGenerateText::TextAutoGenerateTextToolPlugin *plugin, QWidget *parent = nullptr);
+    ~ReadFileToolPluginWidget() override;
+
+    void load() override;
+    void save() override;
+};

@@ -64,6 +64,27 @@ QString ToolPluginCommonUtils::directoryPath(const QString &rootDirectory, const
     return path;
 }
 
+QString ToolPluginCommonUtils::existingFilePath(const QString &rootDirectory, const QString &requestedFileName)
+{
+    if (requestedFileName.isEmpty()) {
+        return {};
+    }
+    const QString root = QFileInfo(rootDirectory).canonicalFilePath();
+    if (root.isEmpty()) {
+        return {};
+    }
+    const QFileInfo info(QDir(root), requestedFileName);
+    if (!info.isFile()) {
+        return {};
+    }
+    // Resolve symlinks and ".." so the model can't escape the root directory
+    const QString path = info.canonicalFilePath();
+    if (!isInsideDirectory(root, path)) {
+        return {};
+    }
+    return path;
+}
+
 QString ToolPluginCommonUtils::outputFilePath(const QString &requestedFileName, const QString &outputDirectory)
 {
     if (requestedFileName.isEmpty()) {

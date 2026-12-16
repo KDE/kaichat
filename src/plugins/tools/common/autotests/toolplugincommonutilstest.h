@@ -20,4 +20,8 @@ private Q_SLOTS:
     void shouldReturnDefaultDirectoryWhenNothingIsWritten();
     void shouldReturnWrittenDirectory();
     void shouldReturnDefaultDirectoryAfterWritingEmptyDirectory();
+    void shouldReturnExistingFilePathInsideRoot();
+    void shouldRefuseExistingFilePathOutsideRoot();
+    void shouldRefuseExistingFilePathForDirectoryOrMissingFile();
+    void shouldRefuseExistingFilePathThroughSymlinkOutsideRoot();
 };
