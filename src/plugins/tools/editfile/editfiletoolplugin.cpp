@@ -17,7 +17,7 @@ using namespace Qt::Literals::StringLiterals;
 EditFileToolPlugin::EditFileToolPlugin(QObject *parent, const QVariantList &)
     : TextAutoGenerateTextToolPlugin{parent}
 {
-    mToolNameId = "write_file_tool"_ba;
+    mToolNameId = "edit_file_tool"_ba;
     {
         TextAutoGenerateText::TextAutoGenerateTextToolPluginProperty prop;
         prop.setDescription(kli18n("The file name, relative to the configured directory"));
@@ -44,7 +44,7 @@ EditFileToolPlugin::~EditFileToolPlugin() = default;
 
 QString EditFileToolPlugin::displayName() const
 {
-    return i18n("Write File");
+    return i18n("Edit File");
 }
 
 QString EditFileToolPlugin::description() const
