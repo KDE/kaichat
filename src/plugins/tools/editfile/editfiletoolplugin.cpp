@@ -80,5 +80,12 @@ TextAutoGenerateText::TextAutoGenerateTextToolPlugin::TextToolRisk EditFileToolP
 }
 #endif
 
+#if TEXTAUTOGENERATETEXT_VERSION >= QT_VERSION_CHECK(2, 3, 63)
+TextAutoGenerateText::TextAutoGenerateTextToolPlugin::TextToolCategory EditFileToolPlugin::toolCategory() const
+{
+    return TextToolCategory::File;
+}
+#endif
+
 #include "editfiletoolplugin.moc"
 #include "moc_editfiletoolplugin.cpp"

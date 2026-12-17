@@ -74,5 +74,12 @@ TextAutoGenerateText::TextAutoGenerateTextToolPlugin::TextToolRisk WriteFileTool
 }
 #endif
 
+#if TEXTAUTOGENERATETEXT_VERSION >= QT_VERSION_CHECK(2, 3, 63)
+TextAutoGenerateText::TextAutoGenerateTextToolPlugin::TextToolCategory WriteFileToolPlugin::toolCategory() const
+{
+    return TextToolCategory::File;
+}
+#endif
+
 #include "moc_writefiletoolplugin.cpp"
 #include "writefiletoolplugin.moc"

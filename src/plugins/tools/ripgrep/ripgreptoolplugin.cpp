@@ -89,5 +89,12 @@ TextAutoGenerateText::TextAutoGenerateTextToolPlugin::TextToolRisk RipgrepToolPl
 }
 #endif
 
+#if TEXTAUTOGENERATETEXT_VERSION >= QT_VERSION_CHECK(2, 3, 63)
+TextAutoGenerateText::TextAutoGenerateTextToolPlugin::TextToolCategory RipgrepToolPlugin::toolCategory() const
+{
+    return TextToolCategory::File;
+}
+#endif
+
 #include "moc_ripgreptoolplugin.cpp"
 #include "ripgreptoolplugin.moc"

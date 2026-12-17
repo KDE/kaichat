@@ -68,5 +68,12 @@ TextAutoGenerateText::TextAutoGenerateTextToolPlugin::TextToolRisk ExecuteShellC
 }
 #endif
 
+#if TEXTAUTOGENERATETEXT_VERSION >= QT_VERSION_CHECK(2, 3, 63)
+TextAutoGenerateText::TextAutoGenerateTextToolPlugin::TextToolCategory ExecuteShellCommandToolPlugin::toolCategory() const
+{
+    return TextToolCategory::System;
+}
+#endif
+
 #include "executeshellcommandtoolplugin.moc"
 #include "moc_executeshellcommandtoolplugin.cpp"

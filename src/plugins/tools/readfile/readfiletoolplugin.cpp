@@ -82,5 +82,12 @@ TextAutoGenerateText::TextAutoGenerateTextToolPlugin::TextToolRisk ReadFileToolP
 }
 #endif
 
+#if TEXTAUTOGENERATETEXT_VERSION >= QT_VERSION_CHECK(2, 3, 63)
+TextAutoGenerateText::TextAutoGenerateTextToolPlugin::TextToolCategory ReadFileToolPlugin::toolCategory() const
+{
+    return TextToolCategory::File;
+}
+#endif
+
 #include "moc_readfiletoolplugin.cpp"
 #include "readfiletoolplugin.moc"

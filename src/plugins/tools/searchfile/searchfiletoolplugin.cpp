@@ -74,5 +74,12 @@ TextAutoGenerateText::TextAutoGenerateTextToolPlugin::TextToolRisk SearchFileToo
 }
 #endif
 
+#if TEXTAUTOGENERATETEXT_VERSION >= QT_VERSION_CHECK(2, 3, 63)
+TextAutoGenerateText::TextAutoGenerateTextToolPlugin::TextToolCategory SearchFileToolPlugin::toolCategory() const
+{
+    return TextToolCategory::File;
+}
+#endif
+
 #include "moc_searchfiletoolplugin.cpp"
 #include "searchfiletoolplugin.moc"

@@ -66,5 +66,12 @@ TextAutoGenerateText::TextAutoGenerateTextToolPlugin::TextToolRisk ListDirToolPl
 }
 #endif
 
+#if TEXTAUTOGENERATETEXT_VERSION >= QT_VERSION_CHECK(2, 3, 63)
+TextAutoGenerateText::TextAutoGenerateTextToolPlugin::TextToolCategory ListDirToolPlugin::toolCategory() const
+{
+    return TextToolCategory::File;
+}
+#endif
+
 #include "listdirtoolplugin.moc"
 #include "moc_listdirtoolplugin.cpp"
