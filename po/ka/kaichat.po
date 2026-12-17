@@ -7,8 +7,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kaichat\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-16 01:07+0000\n"
-"PO-Revision-Date: 2026-12-14 06:50+0100\n"
+"POT-Creation-Date: 2026-12-17 01:04+0000\n"
+"PO-Revision-Date: 2026-12-16 19:31+0100\n"
 "Last-Translator: Temuri Doghonadze <temuri.doghonadze@gmail.com>\n"
 "Language-Team: Georgian <kde-i18n-doc@kde.org>\n"
 "Language: ka\n"
@@ -356,45 +356,35 @@ msgstr "მიმდინარე თარიღია %1"
 msgid "Current date time is %1"
 msgstr "მიმდინარე დრო და თარიღია: %1"
 
-#: plugins/tools/editfile/editfiletoolplugin.cpp:22
-#, fuzzy
-#| msgid "The file name, relative to the configured output directory"
+#: plugins/tools/editfile/editfiletoolplugin.cpp:23
 msgid "The file name, relative to the configured directory"
-msgstr "ფაილის სახელი მორგებულ გამოტანის საქაღალდესთან ფარდობით"
+msgstr "ფაილის სახელი მორგებულ საქაღალდესთან ფარდობით"
 
-#: plugins/tools/editfile/editfiletoolplugin.cpp:28
+#: plugins/tools/editfile/editfiletoolplugin.cpp:29
 msgid "The exact text to replace, it must occur exactly once in the file"
 msgstr ""
+"ზუსტი ტექსტი, რომელიც უნდა შეიცვალოს. ის ფაილში, ზუსტად, ერთხელ უნდა "
+"ჩნდებოდეს"
 
-#: plugins/tools/editfile/editfiletoolplugin.cpp:34
-#, fuzzy
-#| msgid "The text to write in the file"
+#: plugins/tools/editfile/editfiletoolplugin.cpp:35
 msgid "The text to put in its place"
-msgstr "ფაილში ჩასაწერი ტექსტი"
+msgstr "ტექსტი, რომელიც მის ადგილას უნდა ჩაისვას"
 
-#: plugins/tools/editfile/editfiletoolplugin.cpp:46
-#: plugins/tools/writefile/writefiletoolplugin.cpp:40
-#, kde-format
-msgid "Write File"
+#: plugins/tools/editfile/editfiletoolplugin.cpp:47
+#, fuzzy, kde-format
+#| msgid "Write File"
+msgid "Edit File"
 msgstr "ფაილში ჩაწერა"
 
-#: plugins/tools/editfile/editfiletoolplugin.cpp:51
-#, fuzzy, kde-format
-#| msgid "Use this tool to write text in a local file"
+#: plugins/tools/editfile/editfiletoolplugin.cpp:52
+#, kde-format
 msgid "Use this tool to replace text in a local file"
-msgstr "გამოიყენეთ ეს ხელსაწყო ტექსტის ჩასაწერად ლოკალურ ფაილში"
-
-#: plugins/tools/editfile/editfiletoolplugindialog.cpp:17
-#, fuzzy, kde-format
-#| msgid "Configure Write File Tool"
-msgid "Configure Edit File Tool"
-msgstr "ფაილში ჩაწერის ხელსაწყოს მორგება"
+msgstr "გამოიყენეთ ეს ხელსაწყო ლოკალურ ფაილში ტექსტის ჩასანაცვლებლად"
 
 #: plugins/tools/editfile/editfiletoolpluginjob.cpp:30
-#, fuzzy, kde-format
-#| msgid "Writing file."
+#, kde-format
 msgid "Editing file."
-msgstr "ფაილის ჩაწერა."
+msgstr "ფაილის ჩასწორება."
 
 #: plugins/tools/editfile/editfiletoolpluginjob.cpp:49
 #: plugins/tools/writefile/writefiletoolpluginjob.cpp:46
@@ -403,96 +393,85 @@ msgid "File \"%1\" is not allowed: it must be inside \"%2\"."
 msgstr "ფაილი \"%1\" დაშვებული არაა: უნდა იყოს \"%2\"-ში."
 
 #: plugins/tools/editfile/editfiletoolpluginjob.cpp:51
-#, fuzzy, kde-format
-#| msgid "The text to search"
+#, kde-format
 msgid "The text to replace is empty."
-msgstr "მოსაძებნი ტექსტი"
+msgstr "ჩასანაცვლებელი ტექსტი ცარიელია."
 
 #: plugins/tools/editfile/editfiletoolpluginjob.cpp:55
+#: plugins/tools/readfile/readfiletoolpluginjob.cpp:59
 #, kde-format
 msgid "File \"%1\" cannot be read: %2."
-msgstr ""
+msgstr "ფაილის \"%1\" წაკითხვა შეუძლებელია: %2."
 
 #: plugins/tools/editfile/editfiletoolpluginjob.cpp:62
 #, kde-format
 msgid "The text to replace was not found in \"%1\"."
-msgstr ""
+msgstr "\"%1\"-ში ჩასანაცვლებელი ტექსტი აღმოჩენილი არაა."
 
 #: plugins/tools/editfile/editfiletoolpluginjob.cpp:64
 #, kde-format
 msgid "The text to replace is not unique in \"%1\": add more context."
 msgstr ""
+"\"%1\"-ში ჩასანაცვლებელი ტექსტი უნიკალური არაა: დაამატეთ მეტი კონტექსტი."
 
 #: plugins/tools/editfile/editfiletoolpluginjob.cpp:69
 #: plugins/tools/writefile/writefiletoolpluginjob.cpp:53
-#, fuzzy, kde-format
-#| msgid "File \"%1\" is not allowed: it must be inside \"%2\"."
+#, kde-format
 msgid "File \"%1\" is not writable: %2."
-msgstr "ფაილი \"%1\" დაშვებული არაა: უნდა იყოს \"%2\"-ში."
+msgstr "ფაილი \"%1\" ჩაწერადი არაა: %2."
 
 #: plugins/tools/editfile/editfiletoolpluginjob.cpp:71
 #: plugins/tools/writefile/writefiletoolpluginjob.cpp:57
 #, kde-format
 msgid "Could not write all data to file."
-msgstr ""
+msgstr "მონაცემების ფაილში სრულად ჩაწერის შეცდომა."
 
 #: plugins/tools/editfile/editfiletoolpluginjob.cpp:73
 #: plugins/tools/writefile/writefiletoolpluginjob.cpp:60
 #, kde-format
 msgid "Could not finalize the file."
-msgstr ""
+msgstr "ფაილის დასრულების შეცდომა."
 
 #: plugins/tools/editfile/editfiletoolpluginjob.cpp:75
 #: plugins/tools/writefile/writefiletoolpluginjob.cpp:62
-#, fuzzy, kde-format
-#| msgid "Current date is %1"
+#, kde-format
 msgid "Content saved in \"%1\"."
-msgstr "მიმდინარე თარიღია %1"
+msgstr "შემცველობა შენახულია \"%1\"-ში."
 
 #: plugins/tools/editfile/editfiletoolpluginwidget.cpp:11
-#, fuzzy, kde-format
-#| msgid "List Directory"
+#, kde-format
 msgctxt "@label:textbox"
 msgid "Directory:"
-msgstr "საქაღალდის ჩამონათვალი"
+msgstr "საქაღალდე:"
 
 #: plugins/tools/editfile/editfiletoolpluginwidget.cpp:12
-#, fuzzy, kde-format
-#| msgctxt "@info:tooltip"
-#| msgid ""
-#| "The model can only list files in this directory and its subdirectories"
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "The model can only edit files in this directory and its subdirectories"
 msgstr ""
-"მოდელს, მხოლოდ, ამ საქაღალდეში და მის ქვესაქაღალდეებში ფაილების სიის მიღება "
-"შეუძლია"
+"მოდელს, მხოლოდ, ამ საქაღალდეში და მის ქვესაქაღალდეებში არსებული ფაილების "
+"ჩასწორება შეუძლია"
 
-#: plugins/tools/executeshellcommand/executeshellcommandtoolplugin.cpp:22
-#, fuzzy
-#| msgid "The file name, relative to the configured output directory"
+#: plugins/tools/executeshellcommand/executeshellcommandtoolplugin.cpp:23
 msgid "The shell command to execute, run in the configured working directory"
-msgstr "ფაილის სახელი მორგებულ გამოტანის საქაღალდესთან ფარდობით"
+msgstr "გარსის შესასრულებელი ბრძანება. გაეშვება მორგებულ სამუშაო საქაღალდეში"
 
-#: plugins/tools/executeshellcommand/executeshellcommandtoolplugin.cpp:34
+#: plugins/tools/executeshellcommand/executeshellcommandtoolplugin.cpp:35
 #, kde-format
 msgid "Execute Shell Command"
-msgstr ""
+msgstr "გარსის ბრძანების შესრულება"
 
-#: plugins/tools/executeshellcommand/executeshellcommandtoolplugin.cpp:39
+#: plugins/tools/executeshellcommand/executeshellcommandtoolplugin.cpp:40
 #, kde-format
 msgid "Use this tool to execute a shell command and get its output"
 msgstr ""
-
-#: plugins/tools/executeshellcommand/executeshellcommandtoolplugindialog.cpp:17
-#, fuzzy, kde-format
-#| msgid "Configure Date Time Tool"
-msgid "Configure Execute Shell Command Tool"
-msgstr "თარიღისა და დროის ხელსაწყოს მორგება"
+"გამოიყენებთ ეს ხელსაწყო გარსის ბრძანების შესასრულებლად და მისი გამონატანის "
+"მისაღებად"
 
 #: plugins/tools/executeshellcommand/executeshellcommandtoolpluginjob.cpp:28
 #, kde-format
 msgid "Executing shell command."
-msgstr ""
+msgstr "სრულდება გარსის ბრძანება."
 
 #: plugins/tools/executeshellcommand/executeshellcommandtoolpluginjob.cpp:47
 #: plugins/tools/ripgrep/ripgreptoolpluginjob.cpp:90
@@ -507,10 +486,9 @@ msgid "No match found."
 msgstr "დამთხვევების გარეშე."
 
 #: plugins/tools/executeshellcommand/executeshellcommandtoolpluginjob.cpp:55
-#, fuzzy, kde-format
-#| msgid "Search failed: %1"
+#, kde-format
 msgid "Execute command failed: %1"
-msgstr "ძებნა ჩავარდა: %1"
+msgstr "ბრძანების შესრულება ჩავარდა: %1"
 
 #: plugins/tools/executeshellcommand/executeshellcommandtoolpluginjob.cpp:68
 #: plugins/tools/ripgrep/ripgreptoolpluginjob.cpp:111
@@ -519,20 +497,18 @@ msgid "Impossible to start."
 msgstr "დაწყება შეუძლებელია."
 
 #: plugins/tools/executeshellcommand/executeshellcommandtoolpluginwidget.cpp:11
-#, fuzzy, kde-format
-#| msgctxt "@label:textbox"
-#| msgid "Root directory:"
+#, kde-format
 msgctxt "@label:textbox"
 msgid "Working directory:"
-msgstr "ძირითადი საქაღალდე:"
+msgstr "სამუშაო საქაღალდე:"
 
 #: plugins/tools/executeshellcommand/executeshellcommandtoolpluginwidget.cpp:12
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "The shell commands are executed in this directory"
-msgstr ""
+msgstr "გარსის ბრძანებები ამ საქაღალდეში სრულდება"
 
-#: plugins/tools/listdir/listdirtoolplugin.cpp:22
+#: plugins/tools/listdir/listdirtoolplugin.cpp:23
 msgid ""
 "The directory to list, relative to the configured root directory. Empty "
 "means the root directory"
@@ -540,20 +516,15 @@ msgstr ""
 "სიის მისაღების საქაღალდე მორგებულ ძირითად საქაღალდესთან ფარდობით. ცარიელი "
 "ნიშნავს ძირითად საქაღალდეს"
 
-#: plugins/tools/listdir/listdirtoolplugin.cpp:32
+#: plugins/tools/listdir/listdirtoolplugin.cpp:33
 #, kde-format
 msgid "List Directory"
 msgstr "საქაღალდის ჩამონათვალი"
 
-#: plugins/tools/listdir/listdirtoolplugin.cpp:37
+#: plugins/tools/listdir/listdirtoolplugin.cpp:38
 #, kde-format
 msgid "Use this tool to list the files of a local directory"
 msgstr "გამოიყენეთ ეს ხელსაწყო ლოკალურ საქაღალდეში ფაილების სიის მისაღებად"
-
-#: plugins/tools/listdir/listdirtoolplugindialog.cpp:17
-#, kde-format
-msgid "Configure List Directory Tool"
-msgstr "საქაღალდის ჩამოთვლის ხელსაწყოს მორგება"
 
 #: plugins/tools/listdir/listdirtoolpluginjob.cpp:27
 #, kde-format
@@ -577,8 +548,9 @@ msgid "Directory \"%1\" is empty."
 msgstr "საქაღალდე \"%1\" ცარიელია."
 
 #: plugins/tools/listdir/listdirtoolpluginwidget.cpp:11
-#: plugins/tools/ripgrep/ripgreptoolpluginwidget.cpp:12
-#: plugins/tools/searchfile/searchfiletoolpluginwidget.cpp:15
+#: plugins/tools/readfile/readfiletoolpluginwidget.cpp:11
+#: plugins/tools/ripgrep/ripgreptoolpluginwidget.cpp:11
+#: plugins/tools/searchfile/searchfiletoolpluginwidget.cpp:14
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Root directory:"
@@ -592,33 +564,111 @@ msgstr ""
 "მოდელს, მხოლოდ, ამ საქაღალდეში და მის ქვესაქაღალდეებში ფაილების სიის მიღება "
 "შეუძლია"
 
-#: plugins/tools/ripgrep/ripgreptoolplugin.cpp:23
+#: plugins/tools/readfile/readfiletoolplugin.cpp:23
+#, fuzzy
+#| msgid "The file name, relative to the configured directory"
+msgid "The file name, relative to the configured root directory"
+msgstr "ფაილის სახელი მორგებულ საქაღალდესთან ფარდობით"
+
+#: plugins/tools/readfile/readfiletoolplugin.cpp:29
+msgid "The first line to read, counted from 1. (default is 1)"
+msgstr ""
+
+#: plugins/tools/readfile/readfiletoolplugin.cpp:36
+msgid "The maximum number of lines to read. (default is 1000)"
+msgstr ""
+
+#: plugins/tools/readfile/readfiletoolplugin.cpp:49
+#, fuzzy, kde-format
+#| msgid "Search File"
+msgid "Read File"
+msgstr "ფაილის მოძებნა"
+
+#: plugins/tools/readfile/readfiletoolplugin.cpp:54
+#, fuzzy, kde-format
+#| msgid "Use this tool to replace text in a local file"
+msgid "Use this tool to read the content of a local text file"
+msgstr "გამოიყენეთ ეს ხელსაწყო ლოკალურ ფაილში ტექსტის ჩასანაცვლებლად"
+
+#: plugins/tools/readfile/readfiletoolpluginjob.cpp:28
+#, fuzzy, kde-format
+#| msgid "Editing file."
+msgid "Reading file."
+msgstr "ფაილის ჩასწორება."
+
+#: plugins/tools/readfile/readfiletoolpluginjob.cpp:53
+#, fuzzy, kde-format
+#| msgid ""
+#| "Directory \"%1\" is not allowed: it must be an existing directory inside "
+#| "\"%2\"."
+msgid "File \"%1\" is not allowed: it must be an existing file inside \"%2\"."
+msgstr ""
+"საქაღალდე \"%1\" დაშვებული არაა: უნდა იყოს არსებული საქაღალდე \"%2\"-ის "
+"შიგნით."
+
+#: plugins/tools/readfile/readfiletoolpluginjob.cpp:57
+#, fuzzy, kde-format
+#| msgid "File \"%1\" cannot be read: %2."
+msgid "File \"%1\" is too big to be read."
+msgstr "ფაილის \"%1\" წაკითხვა შეუძლებელია: %2."
+
+#: plugins/tools/readfile/readfiletoolpluginjob.cpp:63
+#, fuzzy, kde-format
+#| msgid "File \"%1\" is not writable: %2."
+msgid "File \"%1\" is a binary file."
+msgstr "ფაილი \"%1\" ჩაწერადი არაა: %2."
+
+#: plugins/tools/readfile/readfiletoolpluginjob.cpp:67
+#, fuzzy, kde-format
+#| msgid "Directory \"%1\" is empty."
+msgid "File \"%1\" is empty."
+msgstr "საქაღალდე \"%1\" ცარიელია."
+
+#: plugins/tools/readfile/readfiletoolpluginjob.cpp:69
+#, kde-format
+msgid "Offset %1 is past the end of \"%2\", which has %3 lines."
+msgstr ""
+
+#: plugins/tools/readfile/readfiletoolpluginjob.cpp:74
+#, kde-format
+msgid "[Lines %1 to %2 of %3 shown. Use offset and limit to read other lines.]"
+msgstr ""
+
+#: plugins/tools/readfile/readfiletoolpluginwidget.cpp:12
+#, fuzzy, kde-format
+#| msgctxt "@info:tooltip"
+#| msgid ""
+#| "The model can only edit files in this directory and its subdirectories"
+msgctxt "@info:tooltip"
+msgid "The model can only read files in this directory and its subdirectories"
+msgstr ""
+"მოდელს, მხოლოდ, ამ საქაღალდეში და მის ქვესაქაღალდეებში არსებული ფაილების "
+"ჩასწორება შეუძლია"
+
+#: plugins/tools/ripgrep/ripgreptoolplugin.cpp:24
 msgid "The text to search"
 msgstr "მოსაძებნი ტექსტი"
 
-#: plugins/tools/ripgrep/ripgreptoolplugin.cpp:29
+#: plugins/tools/ripgrep/ripgreptoolplugin.cpp:30
 msgid "The directory where to search (default: configured root directory)"
 msgstr ""
 "საქაღალდე, სადაც ძებნა მოხდება (ნაგულისხმევი: მორგებული ძირითადი საქაღალდე)"
 
-#: plugins/tools/ripgrep/ripgreptoolplugin.cpp:35
+#: plugins/tools/ripgrep/ripgreptoolplugin.cpp:36
 msgid "Execute the search case sensitively. (default is true)"
 msgstr ""
+"ძებნის შესრულება მხედრული/მთავრული ასოების გათვალისწინებით. (ნაგულისხმევად - "
+"ჭეშმარიტი)"
 
-#: plugins/tools/ripgrep/ripgreptoolplugin.cpp:48
+#: plugins/tools/ripgrep/ripgreptoolplugin.cpp:49
 #, kde-format
 msgid "Search Text"
 msgstr "ტექსტის ძებნა"
 
-#: plugins/tools/ripgrep/ripgreptoolplugin.cpp:53
+#: plugins/tools/ripgrep/ripgreptoolplugin.cpp:54
 #, kde-format
 msgid "Use this tool to search text in local files"
 msgstr "გამოიყენეთ ეს ხელსაწყო, რომ ეძებოთ ტექსტი ლოკალურ ფაილებში ripgrep-ით"
-
-#: plugins/tools/ripgrep/ripgreptoolplugindialog.cpp:17
-#, kde-format
-msgid "Configure Search Text Tool"
-msgstr "ტექსტის ძებნის ხელსაწყოს მორგება"
 
 #: plugins/tools/ripgrep/ripgreptoolpluginjob.cpp:28
 #, kde-format
@@ -635,35 +685,30 @@ msgstr "გამშვები ფაილი rg აღმოჩენილ�
 msgid "Search failed: %1"
 msgstr "ძებნა ჩავარდა: %1"
 
-#: plugins/tools/ripgrep/ripgreptoolpluginwidget.cpp:13
-#: plugins/tools/searchfile/searchfiletoolpluginwidget.cpp:16
+#: plugins/tools/ripgrep/ripgreptoolpluginwidget.cpp:12
+#: plugins/tools/searchfile/searchfiletoolpluginwidget.cpp:15
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "The model can only search in this directory and its subdirectories"
 msgstr "მოდელს, მხოლოდ, ამ საქაღალდეში და მის ქვესაქაღალდეებში შეუძლია ძებნა"
 
-#: plugins/tools/searchfile/searchfiletoolplugin.cpp:22
+#: plugins/tools/searchfile/searchfiletoolplugin.cpp:23
 msgid "The file name or wildcard pattern to search (for example \"*.cpp\")"
 msgstr "მოსაძებნი ფაილის სახელი ან ვაილდკარდის ნიმუში (მაგ: \"*.cpp\")"
 
-#: plugins/tools/searchfile/searchfiletoolplugin.cpp:28
+#: plugins/tools/searchfile/searchfiletoolplugin.cpp:29
 msgid "The directory where to search"
 msgstr "საქაღალდე, სადაც ძებნა მოხდება"
 
-#: plugins/tools/searchfile/searchfiletoolplugin.cpp:40
+#: plugins/tools/searchfile/searchfiletoolplugin.cpp:41
 #, kde-format
 msgid "Search File"
 msgstr "ფაილის მოძებნა"
 
-#: plugins/tools/searchfile/searchfiletoolplugin.cpp:45
+#: plugins/tools/searchfile/searchfiletoolplugin.cpp:46
 #, kde-format
 msgid "Use this tool to search local files by name"
 msgstr "გამოიყენეთ ეს ხელსაწყო ლოკალური ფაილების სახელით მოსაძებნად"
-
-#: plugins/tools/searchfile/searchfiletoolplugindialog.cpp:17
-#, kde-format
-msgid "Configure Search File Tool"
-msgstr "ფაილის ძებნის ხელსაწყოს მორგება"
 
 #: plugins/tools/searchfile/searchfiletoolpluginjob.cpp:27
 #, kde-format
@@ -673,35 +718,35 @@ msgstr "ფაილების ძებნა."
 #: plugins/tools/searchfile/searchfiletoolpluginjob.cpp:43
 #, kde-format
 msgid "No search pattern given."
-msgstr ""
+msgstr "ძებნის ნიმუში მოცემული არაა."
 
 #: plugins/tools/searchfile/searchfiletoolpluginjob.cpp:61
 #, kde-format
 msgid "No file matching \"%1\" found in \"%2\"."
-msgstr ""
+msgstr "\"%2\"-ში ფაილი, რომელიც \"%1\"-ს ემთხვევა, აღმოჩენილი არაა."
 
 #: plugins/tools/searchfile/searchfiletoolpluginjob.cpp:65
 #, kde-format
 msgid "Only the first %1 results are shown: use a more precise pattern."
-msgstr ""
+msgstr "ნაჩვენებია, მხოლოდ, პირველი %1 შედეგი: გამოიყენეთ უფრო ზუსტი ნიმუში."
 
-#: plugins/tools/writefile/writefiletoolplugin.cpp:22
+#: plugins/tools/writefile/writefiletoolplugin.cpp:23
 msgid "The file name, relative to the configured output directory"
 msgstr "ფაილის სახელი მორგებულ გამოტანის საქაღალდესთან ფარდობით"
 
-#: plugins/tools/writefile/writefiletoolplugin.cpp:28
+#: plugins/tools/writefile/writefiletoolplugin.cpp:29
 msgid "The text to write in the file"
 msgstr "ფაილში ჩასაწერი ტექსტი"
 
-#: plugins/tools/writefile/writefiletoolplugin.cpp:45
+#: plugins/tools/writefile/writefiletoolplugin.cpp:41
+#, kde-format
+msgid "Write File"
+msgstr "ფაილში ჩაწერა"
+
+#: plugins/tools/writefile/writefiletoolplugin.cpp:46
 #, kde-format
 msgid "Use this tool to write text in a local file"
 msgstr "გამოიყენეთ ეს ხელსაწყო ტექსტის ჩასაწერად ლოკალურ ფაილში"
-
-#: plugins/tools/writefile/writefiletoolplugindialog.cpp:17
-#, kde-format
-msgid "Configure Write File Tool"
-msgstr "ფაილში ჩაწერის ხელსაწყოს მორგება"
 
 #: plugins/tools/writefile/writefiletoolpluginjob.cpp:30
 #, kde-format
@@ -711,7 +756,7 @@ msgstr "ფაილის ჩაწერა."
 #: plugins/tools/writefile/writefiletoolpluginjob.cpp:49
 #, kde-format
 msgid "File \"%1\" already exists."
-msgstr ""
+msgstr "ფაილი \"%1\" უკვე არსებობს."
 
 #: plugins/tools/writefile/writefiletoolpluginwidget.cpp:11
 #, kde-format
@@ -1241,6 +1286,24 @@ msgstr "ანგარიშის ინფორმაცია"
 #, kde-format
 msgid "Returns the number of AI instances."
 msgstr "აბრუნებს ხი-ის გაშვებული ასლების რაოდენობას."
+
+#~ msgid "Configure Edit File Tool"
+#~ msgstr "ფაილის ჩასწორების ხელსაწყოს მორგება"
+
+#~ msgid "Configure Execute Shell Command Tool"
+#~ msgstr "გარსის ბრძანების შესრულების ხელსაწყოს მორგება"
+
+#~ msgid "Configure List Directory Tool"
+#~ msgstr "საქაღალდის ჩამოთვლის ხელსაწყოს მორგება"
+
+#~ msgid "Configure Search Text Tool"
+#~ msgstr "ტექსტის ძებნის ხელსაწყოს მორგება"
+
+#~ msgid "Configure Search File Tool"
+#~ msgstr "ფაილის ძებნის ხელსაწყოს მორგება"
+
+#~ msgid "Configure Write File Tool"
+#~ msgstr "ფაილში ჩაწერის ხელსაწყოს მორგება"
 
 #~ msgid "Search file is not implemented yet."
 #~ msgstr "ფაილების ძებნა ჯერ განხორციელებული არაა."

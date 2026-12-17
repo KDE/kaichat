@@ -6,8 +6,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kaichat\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-16 01:07+0000\n"
-"PO-Revision-Date: 2026-12-14 07:21+0100\n"
+"POT-Creation-Date: 2026-12-17 01:04+0000\n"
+"PO-Revision-Date: 2026-12-16 09:27+0100\n"
 "Last-Translator: Matjaž Jeran <matjaz.jeran@amis.net>\n"
 "Language-Team: Slovenian <lugos-slo@lugos.si>\n"
 "Language: sl\n"
@@ -354,45 +354,35 @@ msgstr "Trenutni datum je %1"
 msgid "Current date time is %1"
 msgstr "Trenutni datum in čas je %1"
 
-#: plugins/tools/editfile/editfiletoolplugin.cpp:22
-#, fuzzy
-#| msgid "The file name, relative to the configured output directory"
+#: plugins/tools/editfile/editfiletoolplugin.cpp:23
 msgid "The file name, relative to the configured directory"
-msgstr "Ime datoteke glede na konfigurirani izhodni imenik"
+msgstr "Ime datoteke relativno glede na konfigurirani imenik"
 
-#: plugins/tools/editfile/editfiletoolplugin.cpp:28
+#: plugins/tools/editfile/editfiletoolplugin.cpp:29
 msgid "The exact text to replace, it must occur exactly once in the file"
 msgstr ""
+"Točno besedilo, ki ga je treba zamenjati; v datoteki se mora pojaviti "
+"natanko enkrat"
 
-#: plugins/tools/editfile/editfiletoolplugin.cpp:34
-#, fuzzy
-#| msgid "The text to write in the file"
+#: plugins/tools/editfile/editfiletoolplugin.cpp:35
 msgid "The text to put in its place"
-msgstr "Besedilo, ki ga je treba zapisati v datoteko"
+msgstr "Besedilo, ki ga je treba vstaviti na njegovo mesto"
 
-#: plugins/tools/editfile/editfiletoolplugin.cpp:46
-#: plugins/tools/writefile/writefiletoolplugin.cpp:40
-#, kde-format
-msgid "Write File"
+#: plugins/tools/editfile/editfiletoolplugin.cpp:47
+#, fuzzy, kde-format
+#| msgid "Write File"
+msgid "Edit File"
 msgstr "Zapiši datoteko"
 
-#: plugins/tools/editfile/editfiletoolplugin.cpp:51
-#, fuzzy, kde-format
-#| msgid "Use this tool to write text in a local file"
+#: plugins/tools/editfile/editfiletoolplugin.cpp:52
+#, kde-format
 msgid "Use this tool to replace text in a local file"
-msgstr "Uporabite to orodje za zapisovanje besedila v lokalno datoteko"
-
-#: plugins/tools/editfile/editfiletoolplugindialog.cpp:17
-#, fuzzy, kde-format
-#| msgid "Configure Write File Tool"
-msgid "Configure Edit File Tool"
-msgstr "Konfiguriraj orodje za zapisovanje datotek"
+msgstr "Uporabite to orodje za zamenjavo besedila v lokalni datoteki"
 
 #: plugins/tools/editfile/editfiletoolpluginjob.cpp:30
-#, fuzzy, kde-format
-#| msgid "Writing file."
+#, kde-format
 msgid "Editing file."
-msgstr "Zapisovanje datoteke."
+msgstr "Urejanje datoteke."
 
 #: plugins/tools/editfile/editfiletoolpluginjob.cpp:49
 #: plugins/tools/writefile/writefiletoolpluginjob.cpp:46
@@ -401,94 +391,82 @@ msgid "File \"%1\" is not allowed: it must be inside \"%2\"."
 msgstr "Datoteka \"%1\" ni dovoljena: biti mora znotraj \"%2\"."
 
 #: plugins/tools/editfile/editfiletoolpluginjob.cpp:51
-#, fuzzy, kde-format
-#| msgid "The text to search"
+#, kde-format
 msgid "The text to replace is empty."
-msgstr "Besedilo za iskanje"
+msgstr "Besedilo, ki ga je treba zamenjati, je prazno."
 
 #: plugins/tools/editfile/editfiletoolpluginjob.cpp:55
+#: plugins/tools/readfile/readfiletoolpluginjob.cpp:59
 #, kde-format
 msgid "File \"%1\" cannot be read: %2."
-msgstr ""
+msgstr "Datoteke \"%1\" ni mogoče prebrati: %2."
 
 #: plugins/tools/editfile/editfiletoolpluginjob.cpp:62
 #, kde-format
 msgid "The text to replace was not found in \"%1\"."
-msgstr ""
+msgstr "Besedila za zamenjavo v \"%1\" ni bilo mogoče najti."
 
 #: plugins/tools/editfile/editfiletoolpluginjob.cpp:64
 #, kde-format
 msgid "The text to replace is not unique in \"%1\": add more context."
-msgstr ""
+msgstr "Besedilo za zamenjavo v \"%1\" ni enolično: dodajte več konteksta."
 
 #: plugins/tools/editfile/editfiletoolpluginjob.cpp:69
 #: plugins/tools/writefile/writefiletoolpluginjob.cpp:53
-#, fuzzy, kde-format
-#| msgid "File \"%1\" is not allowed: it must be inside \"%2\"."
+#, kde-format
 msgid "File \"%1\" is not writable: %2."
-msgstr "Datoteka \"%1\" ni dovoljena: biti mora znotraj \"%2\"."
+msgstr "Datoteke \"%1\" ni mogoče zapisovati: %2."
 
 #: plugins/tools/editfile/editfiletoolpluginjob.cpp:71
 #: plugins/tools/writefile/writefiletoolpluginjob.cpp:57
 #, kde-format
 msgid "Could not write all data to file."
-msgstr ""
+msgstr "Vseh podatkov ni bilo mogoče zapisati v datoteko."
 
 #: plugins/tools/editfile/editfiletoolpluginjob.cpp:73
 #: plugins/tools/writefile/writefiletoolpluginjob.cpp:60
 #, kde-format
 msgid "Could not finalize the file."
-msgstr ""
+msgstr "Datoteke ni bilo mogoče dokončati."
 
 #: plugins/tools/editfile/editfiletoolpluginjob.cpp:75
 #: plugins/tools/writefile/writefiletoolpluginjob.cpp:62
-#, fuzzy, kde-format
-#| msgid "Current date is %1"
+#, kde-format
 msgid "Content saved in \"%1\"."
-msgstr "Trenutni datum je %1"
+msgstr "Vsebina je shranjena v \"%1\"."
 
 #: plugins/tools/editfile/editfiletoolpluginwidget.cpp:11
-#, fuzzy, kde-format
-#| msgid "List Directory"
+#, kde-format
 msgctxt "@label:textbox"
 msgid "Directory:"
-msgstr "Izpis vsebine imenika"
+msgstr "Imenik:"
 
 #: plugins/tools/editfile/editfiletoolpluginwidget.cpp:12
-#, fuzzy, kde-format
-#| msgctxt "@info:tooltip"
-#| msgid ""
-#| "The model can only list files in this directory and its subdirectories"
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "The model can only edit files in this directory and its subdirectories"
-msgstr "Model lahko le izpiše datoteke v tem imeniku in njegovih podimenikih"
+msgstr "Model lahko ureja datoteke samo v tem imeniku in njegovih podimenikih"
 
-#: plugins/tools/executeshellcommand/executeshellcommandtoolplugin.cpp:22
-#, fuzzy
-#| msgid "The file name, relative to the configured output directory"
+#: plugins/tools/executeshellcommand/executeshellcommandtoolplugin.cpp:23
 msgid "The shell command to execute, run in the configured working directory"
-msgstr "Ime datoteke glede na konfigurirani izhodni imenik"
+msgstr ""
+"Ukaz shella, ki naj se izvede; izvaja se v nastavljenem delovnem imeniku"
 
-#: plugins/tools/executeshellcommand/executeshellcommandtoolplugin.cpp:34
+#: plugins/tools/executeshellcommand/executeshellcommandtoolplugin.cpp:35
 #, kde-format
 msgid "Execute Shell Command"
-msgstr ""
+msgstr "Izvedi shellov ukaz"
 
-#: plugins/tools/executeshellcommand/executeshellcommandtoolplugin.cpp:39
+#: plugins/tools/executeshellcommand/executeshellcommandtoolplugin.cpp:40
 #, kde-format
 msgid "Use this tool to execute a shell command and get its output"
 msgstr ""
-
-#: plugins/tools/executeshellcommand/executeshellcommandtoolplugindialog.cpp:17
-#, fuzzy, kde-format
-#| msgid "Configure Date Time Tool"
-msgid "Configure Execute Shell Command Tool"
-msgstr "Konfiguriraj orodje za datum in čas"
+"Uporabite to orodje za izvedbo ukaza v shellu in pridobitev njegovega izpisa"
 
 #: plugins/tools/executeshellcommand/executeshellcommandtoolpluginjob.cpp:28
 #, kde-format
 msgid "Executing shell command."
-msgstr ""
+msgstr "Izvajanje ukaza v shellu."
 
 #: plugins/tools/executeshellcommand/executeshellcommandtoolpluginjob.cpp:47
 #: plugins/tools/ripgrep/ripgreptoolpluginjob.cpp:90
@@ -503,10 +481,9 @@ msgid "No match found."
 msgstr "Ni najdenega ujemanja."
 
 #: plugins/tools/executeshellcommand/executeshellcommandtoolpluginjob.cpp:55
-#, fuzzy, kde-format
-#| msgid "Search failed: %1"
+#, kde-format
 msgid "Execute command failed: %1"
-msgstr "Iskanje ni uspelo: %1"
+msgstr "Izvedba ukaza ni uspela: %1"
 
 #: plugins/tools/executeshellcommand/executeshellcommandtoolpluginjob.cpp:68
 #: plugins/tools/ripgrep/ripgreptoolpluginjob.cpp:111
@@ -515,20 +492,18 @@ msgid "Impossible to start."
 msgstr "Nemogoče zagnati."
 
 #: plugins/tools/executeshellcommand/executeshellcommandtoolpluginwidget.cpp:11
-#, fuzzy, kde-format
-#| msgctxt "@label:textbox"
-#| msgid "Root directory:"
+#, kde-format
 msgctxt "@label:textbox"
 msgid "Working directory:"
-msgstr "Korenski imenik:"
+msgstr "Delovni imenik:"
 
 #: plugins/tools/executeshellcommand/executeshellcommandtoolpluginwidget.cpp:12
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "The shell commands are executed in this directory"
-msgstr ""
+msgstr "Ukazi shella se izvajajo v tem imeniku"
 
-#: plugins/tools/listdir/listdirtoolplugin.cpp:22
+#: plugins/tools/listdir/listdirtoolplugin.cpp:23
 msgid ""
 "The directory to list, relative to the configured root directory. Empty "
 "means the root directory"
@@ -536,20 +511,15 @@ msgstr ""
 "Imenik za izpis, glede na nastavljeni korenski imenik. Prazna vrednost "
 "pomeni korenski imenik"
 
-#: plugins/tools/listdir/listdirtoolplugin.cpp:32
+#: plugins/tools/listdir/listdirtoolplugin.cpp:33
 #, kde-format
 msgid "List Directory"
 msgstr "Izpis vsebine imenika"
 
-#: plugins/tools/listdir/listdirtoolplugin.cpp:37
+#: plugins/tools/listdir/listdirtoolplugin.cpp:38
 #, kde-format
 msgid "Use this tool to list the files of a local directory"
 msgstr "Uporabite to orodje za izpis datotek v lokalnem imeniku"
-
-#: plugins/tools/listdir/listdirtoolplugindialog.cpp:17
-#, kde-format
-msgid "Configure List Directory Tool"
-msgstr "Konfiguriraj orodje za izpis vsebine imenika"
 
 #: plugins/tools/listdir/listdirtoolpluginjob.cpp:27
 #, kde-format
@@ -571,8 +541,9 @@ msgid "Directory \"%1\" is empty."
 msgstr "Imenik \"%1\" je prazen."
 
 #: plugins/tools/listdir/listdirtoolpluginwidget.cpp:11
-#: plugins/tools/ripgrep/ripgreptoolpluginwidget.cpp:12
-#: plugins/tools/searchfile/searchfiletoolpluginwidget.cpp:15
+#: plugins/tools/readfile/readfiletoolpluginwidget.cpp:11
+#: plugins/tools/ripgrep/ripgreptoolpluginwidget.cpp:11
+#: plugins/tools/searchfile/searchfiletoolpluginwidget.cpp:14
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Root directory:"
@@ -584,33 +555,106 @@ msgctxt "@info:tooltip"
 msgid "The model can only list files in this directory and its subdirectories"
 msgstr "Model lahko le izpiše datoteke v tem imeniku in njegovih podimenikih"
 
-#: plugins/tools/ripgrep/ripgreptoolplugin.cpp:23
+#: plugins/tools/readfile/readfiletoolplugin.cpp:23
+#, fuzzy
+#| msgid "The file name, relative to the configured directory"
+msgid "The file name, relative to the configured root directory"
+msgstr "Ime datoteke relativno glede na konfigurirani imenik"
+
+#: plugins/tools/readfile/readfiletoolplugin.cpp:29
+msgid "The first line to read, counted from 1. (default is 1)"
+msgstr ""
+
+#: plugins/tools/readfile/readfiletoolplugin.cpp:36
+msgid "The maximum number of lines to read. (default is 1000)"
+msgstr ""
+
+#: plugins/tools/readfile/readfiletoolplugin.cpp:49
+#, fuzzy, kde-format
+#| msgid "Search File"
+msgid "Read File"
+msgstr "Išči datoteko"
+
+#: plugins/tools/readfile/readfiletoolplugin.cpp:54
+#, fuzzy, kde-format
+#| msgid "Use this tool to replace text in a local file"
+msgid "Use this tool to read the content of a local text file"
+msgstr "Uporabite to orodje za zamenjavo besedila v lokalni datoteki"
+
+#: plugins/tools/readfile/readfiletoolpluginjob.cpp:28
+#, fuzzy, kde-format
+#| msgid "Editing file."
+msgid "Reading file."
+msgstr "Urejanje datoteke."
+
+#: plugins/tools/readfile/readfiletoolpluginjob.cpp:53
+#, fuzzy, kde-format
+#| msgid ""
+#| "Directory \"%1\" is not allowed: it must be an existing directory inside "
+#| "\"%2\"."
+msgid "File \"%1\" is not allowed: it must be an existing file inside \"%2\"."
+msgstr "Imenik \"%1\" ni dovoljen: biti mora obstoječi imenik znotraj \"%2\"."
+
+#: plugins/tools/readfile/readfiletoolpluginjob.cpp:57
+#, fuzzy, kde-format
+#| msgid "File \"%1\" cannot be read: %2."
+msgid "File \"%1\" is too big to be read."
+msgstr "Datoteke \"%1\" ni mogoče prebrati: %2."
+
+#: plugins/tools/readfile/readfiletoolpluginjob.cpp:63
+#, fuzzy, kde-format
+#| msgid "File \"%1\" is not writable: %2."
+msgid "File \"%1\" is a binary file."
+msgstr "Datoteke \"%1\" ni mogoče zapisovati: %2."
+
+#: plugins/tools/readfile/readfiletoolpluginjob.cpp:67
+#, fuzzy, kde-format
+#| msgid "Directory \"%1\" is empty."
+msgid "File \"%1\" is empty."
+msgstr "Imenik \"%1\" je prazen."
+
+#: plugins/tools/readfile/readfiletoolpluginjob.cpp:69
+#, kde-format
+msgid "Offset %1 is past the end of \"%2\", which has %3 lines."
+msgstr ""
+
+#: plugins/tools/readfile/readfiletoolpluginjob.cpp:74
+#, kde-format
+msgid "[Lines %1 to %2 of %3 shown. Use offset and limit to read other lines.]"
+msgstr ""
+
+#: plugins/tools/readfile/readfiletoolpluginwidget.cpp:12
+#, fuzzy, kde-format
+#| msgctxt "@info:tooltip"
+#| msgid ""
+#| "The model can only edit files in this directory and its subdirectories"
+msgctxt "@info:tooltip"
+msgid "The model can only read files in this directory and its subdirectories"
+msgstr "Model lahko ureja datoteke samo v tem imeniku in njegovih podimenikih"
+
+#: plugins/tools/ripgrep/ripgreptoolplugin.cpp:24
 msgid "The text to search"
 msgstr "Besedilo za iskanje"
 
-#: plugins/tools/ripgrep/ripgreptoolplugin.cpp:29
+#: plugins/tools/ripgrep/ripgreptoolplugin.cpp:30
 msgid "The directory where to search (default: configured root directory)"
 msgstr ""
 "Imenik, v katerem naj poteka iskanje (privzeto: konfiguriran korenski imenik)"
 
-#: plugins/tools/ripgrep/ripgreptoolplugin.cpp:35
+#: plugins/tools/ripgrep/ripgreptoolplugin.cpp:36
 msgid "Execute the search case sensitively. (default is true)"
 msgstr ""
+"Izvedite iskanje z upoštevanjem malih/velikih črk. (privzeto je »true«)"
 
-#: plugins/tools/ripgrep/ripgreptoolplugin.cpp:48
+#: plugins/tools/ripgrep/ripgreptoolplugin.cpp:49
 #, kde-format
 msgid "Search Text"
 msgstr "Iskano besedilo"
 
-#: plugins/tools/ripgrep/ripgreptoolplugin.cpp:53
+#: plugins/tools/ripgrep/ripgreptoolplugin.cpp:54
 #, kde-format
 msgid "Use this tool to search text in local files"
 msgstr "Uporabite to orodje za iskanje besedila v lokalnih datotekah"
-
-#: plugins/tools/ripgrep/ripgreptoolplugindialog.cpp:17
-#, kde-format
-msgid "Configure Search Text Tool"
-msgstr "Konfiguriraj orodje za iskanje besedila"
 
 #: plugins/tools/ripgrep/ripgreptoolpluginjob.cpp:28
 #, kde-format
@@ -627,36 +671,31 @@ msgstr "izvedljive datoteke rg ni mogoče najti."
 msgid "Search failed: %1"
 msgstr "Iskanje ni uspelo: %1"
 
-#: plugins/tools/ripgrep/ripgreptoolpluginwidget.cpp:13
-#: plugins/tools/searchfile/searchfiletoolpluginwidget.cpp:16
+#: plugins/tools/ripgrep/ripgreptoolpluginwidget.cpp:12
+#: plugins/tools/searchfile/searchfiletoolpluginwidget.cpp:15
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "The model can only search in this directory and its subdirectories"
 msgstr "Model lahko išče le v tem imeniku in njegovih podimenikih"
 
-#: plugins/tools/searchfile/searchfiletoolplugin.cpp:22
+#: plugins/tools/searchfile/searchfiletoolplugin.cpp:23
 msgid "The file name or wildcard pattern to search (for example \"*.cpp\")"
 msgstr ""
 "Ime datoteke ali vzorec z nadomestnimi znaki za iskanje (na primer \"*.cpp\")"
 
-#: plugins/tools/searchfile/searchfiletoolplugin.cpp:28
+#: plugins/tools/searchfile/searchfiletoolplugin.cpp:29
 msgid "The directory where to search"
 msgstr "Imenik, v katerem iskati"
 
-#: plugins/tools/searchfile/searchfiletoolplugin.cpp:40
+#: plugins/tools/searchfile/searchfiletoolplugin.cpp:41
 #, kde-format
 msgid "Search File"
 msgstr "Išči datoteko"
 
-#: plugins/tools/searchfile/searchfiletoolplugin.cpp:45
+#: plugins/tools/searchfile/searchfiletoolplugin.cpp:46
 #, kde-format
 msgid "Use this tool to search local files by name"
 msgstr "Uporabite to orodje za iskanje lokalnih datotek po imenu"
-
-#: plugins/tools/searchfile/searchfiletoolplugindialog.cpp:17
-#, kde-format
-msgid "Configure Search File Tool"
-msgstr "Konfiguriraj orodje za iskanje datotek"
 
 #: plugins/tools/searchfile/searchfiletoolpluginjob.cpp:27
 #, kde-format
@@ -666,35 +705,35 @@ msgstr "Iskanje datotek."
 #: plugins/tools/searchfile/searchfiletoolpluginjob.cpp:43
 #, kde-format
 msgid "No search pattern given."
-msgstr ""
+msgstr "Ni danega iskalnega vzorca."
 
 #: plugins/tools/searchfile/searchfiletoolpluginjob.cpp:61
 #, kde-format
 msgid "No file matching \"%1\" found in \"%2\"."
-msgstr ""
+msgstr "Ni najdene datoteke, ki bi ustrezala \"%1\" v \"%2\"."
 
 #: plugins/tools/searchfile/searchfiletoolpluginjob.cpp:65
 #, kde-format
 msgid "Only the first %1 results are shown: use a more precise pattern."
-msgstr ""
+msgstr "Prikazanih je le prvih %1 rezultatov: uporabite natančnejši vzorec."
 
-#: plugins/tools/writefile/writefiletoolplugin.cpp:22
+#: plugins/tools/writefile/writefiletoolplugin.cpp:23
 msgid "The file name, relative to the configured output directory"
 msgstr "Ime datoteke glede na konfigurirani izhodni imenik"
 
-#: plugins/tools/writefile/writefiletoolplugin.cpp:28
+#: plugins/tools/writefile/writefiletoolplugin.cpp:29
 msgid "The text to write in the file"
 msgstr "Besedilo, ki ga je treba zapisati v datoteko"
 
-#: plugins/tools/writefile/writefiletoolplugin.cpp:45
+#: plugins/tools/writefile/writefiletoolplugin.cpp:41
+#, kde-format
+msgid "Write File"
+msgstr "Zapiši datoteko"
+
+#: plugins/tools/writefile/writefiletoolplugin.cpp:46
 #, kde-format
 msgid "Use this tool to write text in a local file"
 msgstr "Uporabite to orodje za zapisovanje besedila v lokalno datoteko"
-
-#: plugins/tools/writefile/writefiletoolplugindialog.cpp:17
-#, kde-format
-msgid "Configure Write File Tool"
-msgstr "Konfiguriraj orodje za zapisovanje datotek"
 
 #: plugins/tools/writefile/writefiletoolpluginjob.cpp:30
 #, kde-format
@@ -704,7 +743,7 @@ msgstr "Zapisovanje datoteke."
 #: plugins/tools/writefile/writefiletoolpluginjob.cpp:49
 #, kde-format
 msgid "File \"%1\" already exists."
-msgstr ""
+msgstr "Datoteka \"%1\" že obstaja."
 
 #: plugins/tools/writefile/writefiletoolpluginwidget.cpp:11
 #, kde-format
@@ -1236,6 +1275,24 @@ msgstr "Podatki o računu"
 #, kde-format
 msgid "Returns the number of AI instances."
 msgstr "Vrne število pojavkov umetne inteligence."
+
+#~ msgid "Configure Edit File Tool"
+#~ msgstr "Konfiguriraj orodje za urejanje datotek"
+
+#~ msgid "Configure Execute Shell Command Tool"
+#~ msgstr "Konfiguriraj orodje za izvajanje ukazov v shellu"
+
+#~ msgid "Configure List Directory Tool"
+#~ msgstr "Konfiguriraj orodje za izpis vsebine imenika"
+
+#~ msgid "Configure Search Text Tool"
+#~ msgstr "Konfiguriraj orodje za iskanje besedila"
+
+#~ msgid "Configure Search File Tool"
+#~ msgstr "Konfiguriraj orodje za iskanje datotek"
+
+#~ msgid "Configure Write File Tool"
+#~ msgstr "Konfiguriraj orodje za zapisovanje datotek"
 
 #~ msgid "Search file is not implemented yet."
 #~ msgstr "Iskanje datoteke še ni implementirano."

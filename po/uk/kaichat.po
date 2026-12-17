@@ -6,8 +6,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kaichat\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-16 01:07+0000\n"
-"PO-Revision-Date: 2026-12-14 10:07+0200\n"
+"POT-Creation-Date: 2026-12-17 01:04+0000\n"
+"PO-Revision-Date: 2026-12-16 11:55+0200\n"
 "Last-Translator: Yuri Chornoivan <yurchor@ukr.net>\n"
 "Language-Team: Ukrainian <trans-uk@lists.fedoraproject.org>\n"
 "Language: uk\n"
@@ -354,45 +354,33 @@ msgstr "Поточна дата: %1"
 msgid "Current date time is %1"
 msgstr "Поточна дата і час: %1"
 
-#: plugins/tools/editfile/editfiletoolplugin.cpp:22
-#, fuzzy
-#| msgid "The file name, relative to the configured output directory"
+#: plugins/tools/editfile/editfiletoolplugin.cpp:23
 msgid "The file name, relative to the configured directory"
-msgstr "Назва файла, відносно налаштованого каталогу виведення даних"
+msgstr "Назва файла, відносно налаштованого каталогу"
 
-#: plugins/tools/editfile/editfiletoolplugin.cpp:28
+#: plugins/tools/editfile/editfiletoolplugin.cpp:29
 msgid "The exact text to replace, it must occur exactly once in the file"
-msgstr ""
+msgstr "Точний текст для заміни, він має траплятися точно один раз у файлі"
 
-#: plugins/tools/editfile/editfiletoolplugin.cpp:34
-#, fuzzy
-#| msgid "The text to write in the file"
+#: plugins/tools/editfile/editfiletoolplugin.cpp:35
 msgid "The text to put in its place"
-msgstr "Текст, який слід записати до файла"
+msgstr "Текст, який слід записати на його місце"
 
-#: plugins/tools/editfile/editfiletoolplugin.cpp:46
-#: plugins/tools/writefile/writefiletoolplugin.cpp:40
-#, kde-format
-msgid "Write File"
+#: plugins/tools/editfile/editfiletoolplugin.cpp:47
+#, fuzzy, kde-format
+#| msgid "Write File"
+msgid "Edit File"
 msgstr "Записати файл"
 
-#: plugins/tools/editfile/editfiletoolplugin.cpp:51
-#, fuzzy, kde-format
-#| msgid "Use this tool to write text in a local file"
+#: plugins/tools/editfile/editfiletoolplugin.cpp:52
+#, kde-format
 msgid "Use this tool to replace text in a local file"
-msgstr "Скористайтеся цим інструментом для запису тексту до локального файла"
-
-#: plugins/tools/editfile/editfiletoolplugindialog.cpp:17
-#, fuzzy, kde-format
-#| msgid "Configure Write File Tool"
-msgid "Configure Edit File Tool"
-msgstr "Налаштовування інструменту запису файлів"
+msgstr "Скористайтеся цим інструментом для заміни тексту у локальному файлі"
 
 #: plugins/tools/editfile/editfiletoolpluginjob.cpp:30
-#, fuzzy, kde-format
-#| msgid "Writing file."
+#, kde-format
 msgid "Editing file."
-msgstr "Запис файла."
+msgstr "Редагування файла."
 
 #: plugins/tools/editfile/editfiletoolpluginjob.cpp:49
 #: plugins/tools/writefile/writefiletoolpluginjob.cpp:46
@@ -401,96 +389,83 @@ msgid "File \"%1\" is not allowed: it must be inside \"%2\"."
 msgstr "Не можна використовувати файл «%1»: файл має зберігатися у «%2»."
 
 #: plugins/tools/editfile/editfiletoolpluginjob.cpp:51
-#, fuzzy, kde-format
-#| msgid "The text to search"
+#, kde-format
 msgid "The text to replace is empty."
-msgstr "Текст, який слід знайти"
+msgstr "Текст для заміни порожній."
 
 #: plugins/tools/editfile/editfiletoolpluginjob.cpp:55
+#: plugins/tools/readfile/readfiletoolpluginjob.cpp:59
 #, kde-format
 msgid "File \"%1\" cannot be read: %2."
-msgstr ""
+msgstr "Не вдалося прочитати файл «%1»: %2."
 
 #: plugins/tools/editfile/editfiletoolpluginjob.cpp:62
 #, kde-format
 msgid "The text to replace was not found in \"%1\"."
-msgstr ""
+msgstr "Текст для заміни не було знайдено у «%1»."
 
 #: plugins/tools/editfile/editfiletoolpluginjob.cpp:64
 #, kde-format
 msgid "The text to replace is not unique in \"%1\": add more context."
-msgstr ""
+msgstr "Текст для заміни не є унікальним у «%1»: додайте більше контексту."
 
 #: plugins/tools/editfile/editfiletoolpluginjob.cpp:69
 #: plugins/tools/writefile/writefiletoolpluginjob.cpp:53
-#, fuzzy, kde-format
-#| msgid "File \"%1\" is not allowed: it must be inside \"%2\"."
+#, kde-format
 msgid "File \"%1\" is not writable: %2."
-msgstr "Не можна використовувати файл «%1»: файл має зберігатися у «%2»."
+msgstr "Файл «%1» непридатний до запису: %2."
 
 #: plugins/tools/editfile/editfiletoolpluginjob.cpp:71
 #: plugins/tools/writefile/writefiletoolpluginjob.cpp:57
 #, kde-format
 msgid "Could not write all data to file."
-msgstr ""
+msgstr "Не вдалося записати до файла всі дані."
 
 #: plugins/tools/editfile/editfiletoolpluginjob.cpp:73
 #: plugins/tools/writefile/writefiletoolpluginjob.cpp:60
 #, kde-format
 msgid "Could not finalize the file."
-msgstr ""
+msgstr "Не вдалося завершити запис файла."
 
 #: plugins/tools/editfile/editfiletoolpluginjob.cpp:75
 #: plugins/tools/writefile/writefiletoolpluginjob.cpp:62
-#, fuzzy, kde-format
-#| msgid "Current date is %1"
+#, kde-format
 msgid "Content saved in \"%1\"."
-msgstr "Поточна дата: %1"
+msgstr "Дані збережено до «%1»."
 
 #: plugins/tools/editfile/editfiletoolpluginwidget.cpp:11
-#, fuzzy, kde-format
-#| msgid "List Directory"
+#, kde-format
 msgctxt "@label:textbox"
 msgid "Directory:"
-msgstr "Список каталогу"
+msgstr "Каталог:"
 
 #: plugins/tools/editfile/editfiletoolpluginwidget.cpp:12
-#, fuzzy, kde-format
-#| msgctxt "@info:tooltip"
-#| msgid ""
-#| "The model can only list files in this directory and its subdirectories"
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "The model can only edit files in this directory and its subdirectories"
 msgstr ""
-"Модель може лише отримувати список файлів у цьому каталозі та його "
-"підкаталогах"
+"Модель може редагувати лише файли у цьому каталозі та його підкаталогах"
 
-#: plugins/tools/executeshellcommand/executeshellcommandtoolplugin.cpp:22
-#, fuzzy
-#| msgid "The file name, relative to the configured output directory"
+#: plugins/tools/executeshellcommand/executeshellcommandtoolplugin.cpp:23
 msgid "The shell command to execute, run in the configured working directory"
-msgstr "Назва файла, відносно налаштованого каталогу виведення даних"
+msgstr "Команда оболонки, яку слід виконати у налаштованому робочому каталозі"
 
-#: plugins/tools/executeshellcommand/executeshellcommandtoolplugin.cpp:34
+#: plugins/tools/executeshellcommand/executeshellcommandtoolplugin.cpp:35
 #, kde-format
 msgid "Execute Shell Command"
-msgstr ""
+msgstr "Виконати команду оболонки"
 
-#: plugins/tools/executeshellcommand/executeshellcommandtoolplugin.cpp:39
+#: plugins/tools/executeshellcommand/executeshellcommandtoolplugin.cpp:40
 #, kde-format
 msgid "Use this tool to execute a shell command and get its output"
 msgstr ""
-
-#: plugins/tools/executeshellcommand/executeshellcommandtoolplugindialog.cpp:17
-#, fuzzy, kde-format
-#| msgid "Configure Date Time Tool"
-msgid "Configure Execute Shell Command Tool"
-msgstr "Інструмент налаштовування дати і часу"
+"Скористайтеся цим інструментом для виконання команди оболонки і отримання "
+"виведених даних"
 
 #: plugins/tools/executeshellcommand/executeshellcommandtoolpluginjob.cpp:28
 #, kde-format
 msgid "Executing shell command."
-msgstr ""
+msgstr "Виконання команди оболонки."
 
 #: plugins/tools/executeshellcommand/executeshellcommandtoolpluginjob.cpp:47
 #: plugins/tools/ripgrep/ripgreptoolpluginjob.cpp:90
@@ -505,10 +480,9 @@ msgid "No match found."
 msgstr "Збігів не знайдено."
 
 #: plugins/tools/executeshellcommand/executeshellcommandtoolpluginjob.cpp:55
-#, fuzzy, kde-format
-#| msgid "Search failed: %1"
+#, kde-format
 msgid "Execute command failed: %1"
-msgstr "Помилка пошуку: %1"
+msgstr "Не вдалося виконати команду: %1"
 
 #: plugins/tools/executeshellcommand/executeshellcommandtoolpluginjob.cpp:68
 #: plugins/tools/ripgrep/ripgreptoolpluginjob.cpp:111
@@ -517,20 +491,18 @@ msgid "Impossible to start."
 msgstr "Неможливо запустити."
 
 #: plugins/tools/executeshellcommand/executeshellcommandtoolpluginwidget.cpp:11
-#, fuzzy, kde-format
-#| msgctxt "@label:textbox"
-#| msgid "Root directory:"
+#, kde-format
 msgctxt "@label:textbox"
 msgid "Working directory:"
-msgstr "Кореневий каталог:"
+msgstr "Робочий каталог:"
 
 #: plugins/tools/executeshellcommand/executeshellcommandtoolpluginwidget.cpp:12
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "The shell commands are executed in this directory"
-msgstr ""
+msgstr "Команди оболонки буде виконано у цьому каталозі"
 
-#: plugins/tools/listdir/listdirtoolplugin.cpp:22
+#: plugins/tools/listdir/listdirtoolplugin.cpp:23
 msgid ""
 "The directory to list, relative to the configured root directory. Empty "
 "means the root directory"
@@ -538,22 +510,17 @@ msgstr ""
 "Каталог списку файлів відносно налаштованого кореневого каталогу. Порожнє "
 "значення — кореневий каталог"
 
-#: plugins/tools/listdir/listdirtoolplugin.cpp:32
+#: plugins/tools/listdir/listdirtoolplugin.cpp:33
 #, kde-format
 msgid "List Directory"
 msgstr "Список каталогу"
 
-#: plugins/tools/listdir/listdirtoolplugin.cpp:37
+#: plugins/tools/listdir/listdirtoolplugin.cpp:38
 #, kde-format
 msgid "Use this tool to list the files of a local directory"
 msgstr ""
 "Скористайтеся цим інструментом для отримання списку файлів у локальному "
 "каталозі"
-
-#: plugins/tools/listdir/listdirtoolplugindialog.cpp:17
-#, kde-format
-msgid "Configure List Directory Tool"
-msgstr "Налаштовування інструменту списку каталогу"
 
 #: plugins/tools/listdir/listdirtoolpluginjob.cpp:27
 #, kde-format
@@ -577,8 +544,9 @@ msgid "Directory \"%1\" is empty."
 msgstr "Каталог «%1» порожній."
 
 #: plugins/tools/listdir/listdirtoolpluginwidget.cpp:11
-#: plugins/tools/ripgrep/ripgreptoolpluginwidget.cpp:12
-#: plugins/tools/searchfile/searchfiletoolpluginwidget.cpp:15
+#: plugins/tools/readfile/readfiletoolpluginwidget.cpp:11
+#: plugins/tools/ripgrep/ripgreptoolpluginwidget.cpp:11
+#: plugins/tools/searchfile/searchfiletoolpluginwidget.cpp:14
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Root directory:"
@@ -592,32 +560,107 @@ msgstr ""
 "Модель може лише отримувати список файлів у цьому каталозі та його "
 "підкаталогах"
 
-#: plugins/tools/ripgrep/ripgreptoolplugin.cpp:23
+#: plugins/tools/readfile/readfiletoolplugin.cpp:23
+#, fuzzy
+#| msgid "The file name, relative to the configured directory"
+msgid "The file name, relative to the configured root directory"
+msgstr "Назва файла, відносно налаштованого каталогу"
+
+#: plugins/tools/readfile/readfiletoolplugin.cpp:29
+msgid "The first line to read, counted from 1. (default is 1)"
+msgstr ""
+
+#: plugins/tools/readfile/readfiletoolplugin.cpp:36
+msgid "The maximum number of lines to read. (default is 1000)"
+msgstr ""
+
+#: plugins/tools/readfile/readfiletoolplugin.cpp:49
+#, fuzzy, kde-format
+#| msgid "Search File"
+msgid "Read File"
+msgstr "Пошук файла"
+
+#: plugins/tools/readfile/readfiletoolplugin.cpp:54
+#, fuzzy, kde-format
+#| msgid "Use this tool to replace text in a local file"
+msgid "Use this tool to read the content of a local text file"
+msgstr "Скористайтеся цим інструментом для заміни тексту у локальному файлі"
+
+#: plugins/tools/readfile/readfiletoolpluginjob.cpp:28
+#, fuzzy, kde-format
+#| msgid "Editing file."
+msgid "Reading file."
+msgstr "Редагування файла."
+
+#: plugins/tools/readfile/readfiletoolpluginjob.cpp:53
+#, fuzzy, kde-format
+#| msgid ""
+#| "Directory \"%1\" is not allowed: it must be an existing directory inside "
+#| "\"%2\"."
+msgid "File \"%1\" is not allowed: it must be an existing file inside \"%2\"."
+msgstr ""
+"Не можна використовувати каталог «%1»: каталогом має бути наявний каталог у "
+"«%2»."
+
+#: plugins/tools/readfile/readfiletoolpluginjob.cpp:57
+#, fuzzy, kde-format
+#| msgid "File \"%1\" cannot be read: %2."
+msgid "File \"%1\" is too big to be read."
+msgstr "Не вдалося прочитати файл «%1»: %2."
+
+#: plugins/tools/readfile/readfiletoolpluginjob.cpp:63
+#, fuzzy, kde-format
+#| msgid "File \"%1\" is not writable: %2."
+msgid "File \"%1\" is a binary file."
+msgstr "Файл «%1» непридатний до запису: %2."
+
+#: plugins/tools/readfile/readfiletoolpluginjob.cpp:67
+#, fuzzy, kde-format
+#| msgid "Directory \"%1\" is empty."
+msgid "File \"%1\" is empty."
+msgstr "Каталог «%1» порожній."
+
+#: plugins/tools/readfile/readfiletoolpluginjob.cpp:69
+#, kde-format
+msgid "Offset %1 is past the end of \"%2\", which has %3 lines."
+msgstr ""
+
+#: plugins/tools/readfile/readfiletoolpluginjob.cpp:74
+#, kde-format
+msgid "[Lines %1 to %2 of %3 shown. Use offset and limit to read other lines.]"
+msgstr ""
+
+#: plugins/tools/readfile/readfiletoolpluginwidget.cpp:12
+#, fuzzy, kde-format
+#| msgctxt "@info:tooltip"
+#| msgid ""
+#| "The model can only edit files in this directory and its subdirectories"
+msgctxt "@info:tooltip"
+msgid "The model can only read files in this directory and its subdirectories"
+msgstr ""
+"Модель може редагувати лише файли у цьому каталозі та його підкаталогах"
+
+#: plugins/tools/ripgrep/ripgreptoolplugin.cpp:24
 msgid "The text to search"
 msgstr "Текст, який слід знайти"
 
-#: plugins/tools/ripgrep/ripgreptoolplugin.cpp:29
+#: plugins/tools/ripgrep/ripgreptoolplugin.cpp:30
 msgid "The directory where to search (default: configured root directory)"
 msgstr "Каталог для пошуку (типове значення: налаштований кореневий каталог)"
 
-#: plugins/tools/ripgrep/ripgreptoolplugin.cpp:35
+#: plugins/tools/ripgrep/ripgreptoolplugin.cpp:36
 msgid "Execute the search case sensitively. (default is true)"
-msgstr ""
+msgstr "Виконати пошук із врахуванням регістру символів. (типово увімкнено)"
 
-#: plugins/tools/ripgrep/ripgreptoolplugin.cpp:48
+#: plugins/tools/ripgrep/ripgreptoolplugin.cpp:49
 #, kde-format
 msgid "Search Text"
 msgstr "Пошук тексту"
 
-#: plugins/tools/ripgrep/ripgreptoolplugin.cpp:53
+#: plugins/tools/ripgrep/ripgreptoolplugin.cpp:54
 #, kde-format
 msgid "Use this tool to search text in local files"
 msgstr "Скористайтеся цим інструментом для пошуку тексту у локальних файлах"
-
-#: plugins/tools/ripgrep/ripgreptoolplugindialog.cpp:17
-#, kde-format
-msgid "Configure Search Text Tool"
-msgstr "Налаштовування інструменту пошуку тексту"
 
 #: plugins/tools/ripgrep/ripgreptoolpluginjob.cpp:28
 #, kde-format
@@ -634,36 +677,31 @@ msgstr "Не знайдено виконуваного файла rg."
 msgid "Search failed: %1"
 msgstr "Помилка пошуку: %1"
 
-#: plugins/tools/ripgrep/ripgreptoolpluginwidget.cpp:13
-#: plugins/tools/searchfile/searchfiletoolpluginwidget.cpp:16
+#: plugins/tools/ripgrep/ripgreptoolpluginwidget.cpp:12
+#: plugins/tools/searchfile/searchfiletoolpluginwidget.cpp:15
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "The model can only search in this directory and its subdirectories"
 msgstr ""
 "Модель може виконувати пошук лише у цьому каталозі та його підкаталогах."
 
-#: plugins/tools/searchfile/searchfiletoolplugin.cpp:22
+#: plugins/tools/searchfile/searchfiletoolplugin.cpp:23
 msgid "The file name or wildcard pattern to search (for example \"*.cpp\")"
 msgstr "Назва файла або взірець для пошуку (приклад: «*.cpp»)"
 
-#: plugins/tools/searchfile/searchfiletoolplugin.cpp:28
+#: plugins/tools/searchfile/searchfiletoolplugin.cpp:29
 msgid "The directory where to search"
 msgstr "Каталог для пошуку"
 
-#: plugins/tools/searchfile/searchfiletoolplugin.cpp:40
+#: plugins/tools/searchfile/searchfiletoolplugin.cpp:41
 #, kde-format
 msgid "Search File"
 msgstr "Пошук файла"
 
-#: plugins/tools/searchfile/searchfiletoolplugin.cpp:45
+#: plugins/tools/searchfile/searchfiletoolplugin.cpp:46
 #, kde-format
 msgid "Use this tool to search local files by name"
 msgstr "Скористайтеся цим інструментом для пошуку локальних файлів за назвою"
-
-#: plugins/tools/searchfile/searchfiletoolplugindialog.cpp:17
-#, kde-format
-msgid "Configure Search File Tool"
-msgstr "Налаштовування інструменту пошуку файлів"
 
 #: plugins/tools/searchfile/searchfiletoolpluginjob.cpp:27
 #, kde-format
@@ -673,35 +711,35 @@ msgstr "Пошук файлів."
 #: plugins/tools/searchfile/searchfiletoolpluginjob.cpp:43
 #, kde-format
 msgid "No search pattern given."
-msgstr ""
+msgstr "Не задано взірця для пошуку."
 
 #: plugins/tools/searchfile/searchfiletoolpluginjob.cpp:61
 #, kde-format
 msgid "No file matching \"%1\" found in \"%2\"."
-msgstr ""
+msgstr "У «%2» не знайдено файла за взірцем «%1»."
 
 #: plugins/tools/searchfile/searchfiletoolpluginjob.cpp:65
 #, kde-format
 msgid "Only the first %1 results are shown: use a more precise pattern."
-msgstr ""
+msgstr "Показано лише перші %1 результатів: скористайтеся точнішим взірцем."
 
-#: plugins/tools/writefile/writefiletoolplugin.cpp:22
+#: plugins/tools/writefile/writefiletoolplugin.cpp:23
 msgid "The file name, relative to the configured output directory"
 msgstr "Назва файла, відносно налаштованого каталогу виведення даних"
 
-#: plugins/tools/writefile/writefiletoolplugin.cpp:28
+#: plugins/tools/writefile/writefiletoolplugin.cpp:29
 msgid "The text to write in the file"
 msgstr "Текст, який слід записати до файла"
 
-#: plugins/tools/writefile/writefiletoolplugin.cpp:45
+#: plugins/tools/writefile/writefiletoolplugin.cpp:41
+#, kde-format
+msgid "Write File"
+msgstr "Записати файл"
+
+#: plugins/tools/writefile/writefiletoolplugin.cpp:46
 #, kde-format
 msgid "Use this tool to write text in a local file"
 msgstr "Скористайтеся цим інструментом для запису тексту до локального файла"
-
-#: plugins/tools/writefile/writefiletoolplugindialog.cpp:17
-#, kde-format
-msgid "Configure Write File Tool"
-msgstr "Налаштовування інструменту запису файлів"
 
 #: plugins/tools/writefile/writefiletoolpluginjob.cpp:30
 #, kde-format
@@ -711,7 +749,7 @@ msgstr "Запис файла."
 #: plugins/tools/writefile/writefiletoolpluginjob.cpp:49
 #, kde-format
 msgid "File \"%1\" already exists."
-msgstr ""
+msgstr "Файл «%1» вже існує."
 
 #: plugins/tools/writefile/writefiletoolpluginwidget.cpp:11
 #, kde-format
@@ -1243,6 +1281,26 @@ msgstr "Дані щодо облікового запису"
 #, kde-format
 msgid "Returns the number of AI instances."
 msgstr "Повертає кількість екземплярів ШІ."
+
+#~| msgid "Configure Write File Tool"
+#~ msgid "Configure Edit File Tool"
+#~ msgstr "Налаштовування інструменту редагування файлів"
+
+#~| msgid "Configure Date Time Tool"
+#~ msgid "Configure Execute Shell Command Tool"
+#~ msgstr "Налаштувати інструмент виконання команд оболонки"
+
+#~ msgid "Configure List Directory Tool"
+#~ msgstr "Налаштовування інструменту списку каталогу"
+
+#~ msgid "Configure Search Text Tool"
+#~ msgstr "Налаштовування інструменту пошуку тексту"
+
+#~ msgid "Configure Search File Tool"
+#~ msgstr "Налаштовування інструменту пошуку файлів"
+
+#~ msgid "Configure Write File Tool"
+#~ msgstr "Налаштовування інструменту запису файлів"
 
 #~ msgid "Search file is not implemented yet."
 #~ msgstr "Пошук файлів ще не реалізовано."
