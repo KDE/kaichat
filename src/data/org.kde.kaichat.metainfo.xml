@@ -158,6 +158,13 @@
       <description>
         <ul>
           <li>Show list of tools used and result</li>
+          <li xml:lang="ca">Mostra la llista d'eines usades i el resultat</li>
+          <li xml:lang="ka">გამოყენებული ხელსაწყოებისა და შედეგის ჩვენება</li>
+          <li xml:lang="nl">Toon een lijst met gebruikte hulpmiddelen en het resultaat.</li>
+          <li xml:lang="pt-BR">Exibe a lista de ferramentas utilizadas e resultados</li>
+          <li xml:lang="ru">Показ списка использованных инструментов и результата</li>
+          <li xml:lang="sl">Prikaži seznam uporabljenih orodij in rezultat</li>
+          <li xml:lang="uk">Показати список використаних інструментів і результат</li>
           <li>Add Search Text Tool Plugin based on rg application</li>
           <li xml:lang="ca">Afegeix un connector d'eina de text de cerca basat en l'aplicació «rg»</li>
           <li xml:lang="cs">Přidán modul pro vyhledávání textu založený na aplikaci rg</li>
