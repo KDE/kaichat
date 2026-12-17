@@ -125,6 +125,9 @@ void ToolPluginCommonUtilsTest::shouldRefuseExistingFilePathForDirectoryOrMissin
 
 void ToolPluginCommonUtilsTest::shouldRefuseExistingFilePathThroughSymlinkOutsideRoot()
 {
+#ifdef Q_OS_WIN
+    QSKIP("QFile::link() creates a .lnk shortcut on Windows, not a symlink");
+#endif
     // GIVEN
     QTemporaryDir parent;
     QVERIFY(parent.isValid());
