@@ -39,6 +39,9 @@ void KAIChatRunnerTest::cleanupTestCase()
     // RunnerManager deletes the runner and its thread with deleteLater(): destroy it while the event loop can still run.
     const QPointer<KRunner::AbstractRunner> runnerPtr(runner);
     const QPointer<QThread> threadPtr(runner->thread());
+    // RunnerManager connects these after quitting the thread, so they can miss QThread::finished
+    connect(threadPtr, &QThread::finished, threadPtr, &QObject::deleteLater);
+    connect(threadPtr, &QThread::finished, runnerPtr, &QObject::deleteLater);
     runner = nullptr;
     manager.reset();
     QTRY_VERIFY(runnerPtr.isNull());
