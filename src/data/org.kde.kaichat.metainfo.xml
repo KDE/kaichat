@@ -159,12 +159,15 @@
         <ul>
           <li>Show list of tools used and result</li>
           <li xml:lang="ca">Mostra la llista d'eines usades i el resultat</li>
+          <li xml:lang="es">Mostrar la lista de herramientas usadas y el resultado</li>
           <li xml:lang="ka">გამოყენებული ხელსაწყოებისა და შედეგის ჩვენება</li>
           <li xml:lang="nl">Toon een lijst met gebruikte hulpmiddelen en het resultaat.</li>
           <li xml:lang="pt-BR">Exibe a lista de ferramentas utilizadas e resultados</li>
           <li xml:lang="ru">Показ списка использованных инструментов и результата</li>
           <li xml:lang="sl">Prikaži seznam uporabljenih orodij in rezultat</li>
+          <li xml:lang="tr">Sonucu ve kullanılan araçların listesini göster</li>
           <li xml:lang="uk">Показати список використаних інструментів і результат</li>
+          <li xml:lang="zh-CN">显示所用工具列表及结果</li>
           <li>Add Search Text Tool Plugin based on rg application</li>
           <li xml:lang="ca">Afegeix un connector d'eina de text de cerca basat en l'aplicació «rg»</li>
           <li xml:lang="cs">Přidán modul pro vyhledávání textu založený na aplikaci rg</li>
@@ -177,6 +180,7 @@
           <li xml:lang="sl">Dodaj vtičnik orodja za iskanje besedila, ki temelji na aplikaciji rg</li>
           <li xml:lang="tr">rg uygulamasını temel alarak metin arama aracını ekle</li>
           <li xml:lang="uk">Додано додаток інструменту пошуку тексту на основі програми rg</li>
+          <li xml:lang="zh-CN">添加基于 rg 应用的搜索文本工具插件</li>
           <li>Add Purpose plugin</li>
           <li xml:lang="ar">أضيف ملحق Purpose</li>
           <li xml:lang="ca">Afegeix el connector Purpose</li>
