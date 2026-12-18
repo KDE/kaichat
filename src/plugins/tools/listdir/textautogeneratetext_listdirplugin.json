@@ -1,6 +1,7 @@
 {
     "KPlugin": {
         "Description": "This tool plugin allows to list the files of a local directory.",
+        "Description[ar]": "يتيح ملحق الأداة هذا سرد ملفات مجلد محلي.",
         "Description[ca]": "Aquest connector d'eina permet llistar els fitxers d'un directori local.",
         "Description[cs]": "Tento nástrojový modul umožňuje zobrazit seznam souborů v místním adresáři.",
         "Description[es]": "Este complemento le permite listar los archivos de un directorio local.",
@@ -11,8 +12,10 @@
         "Description[sl]": "Ta vtičnik omogoča izpis datotek v lokalnem imeniku.",
         "Description[tr]": "Bu eklenti, dosya listesini yerel bir dizine yazmanıza olanak tanır.",
         "Description[uk]": "За допомогою цього додатка можна отримувати список файлів у локальному каталозі.",
+        "Description[zh_CN]": "此工具插件可列出本地目录的文件。",
         "EnabledByDefault": false,
         "Name": "List Directory",
+        "Name[ar]": "سرد المجلد",
         "Name[ca]": "Llista un directori",
         "Name[cs]": "Seznam adresářů",
         "Name[es]": "Listar directorio",
@@ -23,6 +26,7 @@
         "Name[sl]": "Izpis vsebine imenika",
         "Name[tr]": "Dizini Listele",
         "Name[uk]": "Список каталогу",
+        "Name[zh_CN]": "列出目录",
         "Version": "1.0"
     }
 }

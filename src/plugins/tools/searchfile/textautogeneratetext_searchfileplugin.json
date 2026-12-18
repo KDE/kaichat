@@ -1,6 +1,7 @@
 {
     "KPlugin": {
         "Description": "This tool plugin allows to search files by name.",
+        "Description[ar]": "يتيح ملحق الأداة هذا البحث عن الملفات بالاسم.",
         "Description[ca]": "Aquest connector d'eina permet cercar fitxers per nom.",
         "Description[cs]": "Tento modul umožňuje vyhledávat soubory podle názvu.",
         "Description[es]": "Este complemento le permite buscar archivos por su nombre.",
@@ -12,8 +13,10 @@
         "Description[sl]": "Ta vtičnik omogoča iskanje datotek po imenu.",
         "Description[tr]": "Bu eklenti, dosyaları ara göre aramanıza olanak tanır.",
         "Description[uk]": "За допомогою цього додатка можна шукати файли за назвою.",
+        "Description[zh_CN]": "此工具插件可按名称搜索文件。",
         "EnabledByDefault": false,
         "Name": "Search File",
+        "Name[ar]": "بحث عن ملف",
         "Name[ca]": "Cerca un fitxer",
         "Name[cs]": "Hledat soubor",
         "Name[es]": "Buscar archivo",
@@ -25,6 +28,7 @@
         "Name[sl]": "Išči datoteko",
         "Name[tr]": "Dosya Ara",
         "Name[uk]": "Пошук файла",
+        "Name[zh_CN]": "搜索文件",
         "Version": "1.0"
     }
 }

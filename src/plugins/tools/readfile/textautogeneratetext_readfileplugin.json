@@ -1,8 +1,28 @@
 {
     "KPlugin": {
         "Description": "This tool plugin allows to read a local file.",
+        "Description[ca]": "Aquest connector d'eina permet llegir un fitxer local.",
+        "Description[es]": "Este complemento permite leer un archivo local.",
+        "Description[ka]": "ეს დამატება ლოკალური ფაილის წაკითხვის საშუალებას გაძლევთ.",
+        "Description[nl]": "Deze hulpmiddelplug-in biedt u het lezen van een lokaal bestand.",
+        "Description[pt_BR]": "Este plugin de ferramenta permite ler um arquivo local.",
+        "Description[ru]": "Этот инструмент позволяет читать локальный файл.",
+        "Description[sl]": "Ta vtičnik omogoča branje lokalne datoteke.",
+        "Description[tr]": "Bu eklenti, yerel bir dosyayı okumaya olanak tanır.",
+        "Description[uk]": "За допомогою цього додатка можна читати дані з локального файла.",
+        "Description[zh_CN]": "此工具插件可读取本地文件。",
         "EnabledByDefault": false,
         "Name": "Read File",
+        "Name[ca]": "Llegeix un fitxer",
+        "Name[es]": "Leer archivo",
+        "Name[ka]": "ფაილის წაკითხვა",
+        "Name[nl]": "Lees bestand",
+        "Name[pt_BR]": "Ler arquivo",
+        "Name[ru]": "Чтение файла",
+        "Name[sl]": "Beri datoteko",
+        "Name[tr]": "Dosya Oku",
+        "Name[uk]": "Читання файла",
+        "Name[zh_CN]": "读取文件",
         "Version": "1.0"
     }
 }

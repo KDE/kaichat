@@ -10,6 +10,7 @@
         "Description[sl]": "Ta vtičnik omogoča zamenjavo besedila v lokalni datoteki.",
         "Description[tr]": "Bu eklenti, yerel bir dosyadaki metni başkasıyla değiştirmenize olanak tanır",
         "Description[uk]": "За допомогою цього додатка можна замінювати текст у локальному файлі.",
+        "Description[zh_CN]": "此工具插件可替换本地文件中的文本。",
         "EnabledByDefault": false,
         "Name": "Edit File",
         "Name[ca]": "Edita un fitxer",
@@ -21,6 +22,7 @@
         "Name[sl]": "Uredi datoteko",
         "Name[tr]": "Dosyayı Düzenle",
         "Name[uk]": "Редагувати файл",
+        "Name[zh_CN]": "编辑文件",
         "Version": "1.0"
     }
 }

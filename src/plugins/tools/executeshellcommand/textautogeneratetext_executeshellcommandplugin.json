@@ -10,6 +10,7 @@
         "Description[sl]": "Ta vtičnik orodja omogoča izvedbo ukaza shella.",
         "Description[tr]": "Bu eklenti, bir kabuk komutunu yürütmenize olanak tanır",
         "Description[uk]": "За допомогою цього додатка можна виконувати команди оболонки.",
+        "Description[zh_CN]": "此工具插件可执行 shell 命令。",
         "EnabledByDefault": false,
         "Name": "Execute Shell Command",
         "Name[ca]": "Executa una ordre de l'intèrpret d'ordres",
@@ -21,6 +22,7 @@
         "Name[sl]": "Izvedi ukaz v shellu",
         "Name[tr]": "Kabuk Komutu Yürüt",
         "Name[uk]": "Виконати команду оболонки",
+        "Name[zh_CN]": "执行 Shell 命令",
         "Version": "1.0"
     }
 }
