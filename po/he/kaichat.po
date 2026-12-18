@@ -210,7 +210,7 @@ msgstr "הפעלת התוכנית Ollama"
 #, kde-format
 msgctxt "@info:shell"
 msgid "Replace an existing instance."
-msgstr ""
+msgstr "החלפת עותק קיים."
 
 #: core/kaichatcommandlineparser.cpp:67
 #, kde-format

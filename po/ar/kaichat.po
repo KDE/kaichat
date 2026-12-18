@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: kaichat\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-17 01:04+0000\n"
-"PO-Revision-Date: 2026-12-10 09:52+0400\n"
+"PO-Revision-Date: 2026-12-17 10:48+0400\n"
 "Last-Translator: Zayed Al-Saidi <zayed.alsaidi@gmail.com>\n"
 "Language-Team: ar\n"
 "Language: ar\n"
@@ -388,7 +388,7 @@ msgstr ""
 #: plugins/tools/writefile/writefiletoolpluginjob.cpp:46
 #, kde-format
 msgid "File \"%1\" is not allowed: it must be inside \"%2\"."
-msgstr ""
+msgstr "الملف \"%1\" غير مسموح به: يجب أن يكون داخل \"%2\"."
 
 #: plugins/tools/editfile/editfiletoolpluginjob.cpp:51
 #, fuzzy, kde-format
@@ -472,13 +472,13 @@ msgstr ""
 #: plugins/tools/ripgrep/ripgreptoolpluginjob.cpp:90
 #, kde-format
 msgid "(Result truncated)"
-msgstr ""
+msgstr "(النتيجة مقتطعة)"
 
 #: plugins/tools/executeshellcommand/executeshellcommandtoolpluginjob.cpp:52
 #: plugins/tools/ripgrep/ripgreptoolpluginjob.cpp:95
 #, kde-format
 msgid "No match found."
-msgstr ""
+msgstr "لم يُعثر على تطابق."
 
 #: plugins/tools/executeshellcommand/executeshellcommandtoolpluginjob.cpp:55
 #, kde-format
@@ -489,7 +489,7 @@ msgstr ""
 #: plugins/tools/ripgrep/ripgreptoolpluginjob.cpp:111
 #, kde-format
 msgid "Impossible to start."
-msgstr ""
+msgstr "تعذّر البدء."
 
 #: plugins/tools/executeshellcommand/executeshellcommandtoolpluginwidget.cpp:11
 #, kde-format
@@ -508,22 +508,22 @@ msgid ""
 "The directory to list, relative to the configured root directory. Empty "
 "means the root directory"
 msgstr ""
+"الدليل المراد سرده، نسبةً إلى الدليل الجذر المضبوط. فارغ يعني الدليل الجذر"
 
 #: plugins/tools/listdir/listdirtoolplugin.cpp:33
 #, kde-format
 msgid "List Directory"
-msgstr ""
+msgstr "سرد الدليل"
 
 #: plugins/tools/listdir/listdirtoolplugin.cpp:38
-#, fuzzy, kde-format
-#| msgid "Use this tool to get current date time"
+#, kde-format
 msgid "Use this tool to list the files of a local directory"
-msgstr "اِستخدم هذه الأداة لِجلب الوقت والتاريخ الحالي"
+msgstr "استخدم هذه الأداة لسرد ملفات دليل محلي"
 
 #: plugins/tools/listdir/listdirtoolpluginjob.cpp:27
 #, kde-format
 msgid "Listing directory."
-msgstr ""
+msgstr "سرد الدليل."
 
 #: plugins/tools/listdir/listdirtoolpluginjob.cpp:40
 #: plugins/tools/ripgrep/ripgreptoolpluginjob.cpp:63
@@ -532,12 +532,12 @@ msgstr ""
 msgid ""
 "Directory \"%1\" is not allowed: it must be an existing directory inside "
 "\"%2\"."
-msgstr ""
+msgstr "الدليل \"%1\" غير مسموح به: يجب أن يكون دليلًا موجودًا داخل \"%2\"."
 
 #: plugins/tools/listdir/listdirtoolpluginjob.cpp:47
 #, kde-format
 msgid "Directory \"%1\" is empty."
-msgstr ""
+msgstr "الدليل \"%1\" فارغ."
 
 #: plugins/tools/listdir/listdirtoolpluginwidget.cpp:11
 #: plugins/tools/readfile/readfiletoolpluginwidget.cpp:11
@@ -546,13 +546,13 @@ msgstr ""
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Root directory:"
-msgstr ""
+msgstr "الدليل الجذر:"
 
 #: plugins/tools/listdir/listdirtoolpluginwidget.cpp:12
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "The model can only list files in this directory and its subdirectories"
-msgstr ""
+msgstr "يمكن للنموذج سرد الملفات في هذا الدليل وأدلته الفرعية فقط"
 
 #: plugins/tools/readfile/readfiletoolplugin.cpp:23
 msgid "The file name, relative to the configured root directory"
@@ -619,78 +619,71 @@ msgid "The model can only read files in this directory and its subdirectories"
 msgstr ""
 
 #: plugins/tools/ripgrep/ripgreptoolplugin.cpp:24
-#, fuzzy
-#| msgid "Text to Speech"
 msgid "The text to search"
-msgstr "تحويل النص إلى كلام"
+msgstr "النص المراد البحث عنه"
 
 #: plugins/tools/ripgrep/ripgreptoolplugin.cpp:30
 msgid "The directory where to search (default: configured root directory)"
-msgstr ""
+msgstr "الدليل الذي سيُبحث فيه (المبدئي: الدليل الجذر المضبوط)"
 
 #: plugins/tools/ripgrep/ripgreptoolplugin.cpp:36
 msgid "Execute the search case sensitively. (default is true)"
 msgstr ""
 
 #: plugins/tools/ripgrep/ripgreptoolplugin.cpp:49
-#, fuzzy, kde-format
-#| msgid "Speech to Text"
+#, kde-format
 msgid "Search Text"
-msgstr "تحويل الكلام إلى نص"
+msgstr "بحث النص"
 
 #: plugins/tools/ripgrep/ripgreptoolplugin.cpp:54
-#, fuzzy, kde-format
-#| msgid "Use this tool to get current date time"
+#, kde-format
 msgid "Use this tool to search text in local files"
-msgstr "اِستخدم هذه الأداة لِجلب الوقت والتاريخ الحالي"
+msgstr "استخدم هذه الأداة للبحث عن نص في الملفات المحلية"
 
 #: plugins/tools/ripgrep/ripgreptoolpluginjob.cpp:28
-#, fuzzy, kde-format
-#| msgctxt "@action"
-#| msgid "Search in Database…"
+#, kde-format
 msgid "Searching text."
-msgstr "البحث في قاعدة البيانات…"
+msgstr "البحث عن النص."
 
 #: plugins/tools/ripgrep/ripgreptoolpluginjob.cpp:32
 #, kde-format
 msgid "rg executable not found."
-msgstr ""
+msgstr "لم يُعثر على الملف التنفيذي rg."
 
 #: plugins/tools/ripgrep/ripgreptoolpluginjob.cpp:98
 #, kde-format
 msgid "Search failed: %1"
-msgstr ""
+msgstr "فشل البحث: %1"
 
 #: plugins/tools/ripgrep/ripgreptoolpluginwidget.cpp:12
 #: plugins/tools/searchfile/searchfiletoolpluginwidget.cpp:15
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "The model can only search in this directory and its subdirectories"
-msgstr ""
+msgstr "يمكن للنموذج البحث في هذا الدليل وأدلته الفرعية فقط"
 
 #: plugins/tools/searchfile/searchfiletoolplugin.cpp:23
 msgid "The file name or wildcard pattern to search (for example \"*.cpp\")"
-msgstr ""
+msgstr "اسم الملف أو نمط حرف البدل المراد البحث عنه (مثل \"*.cpp\")"
 
 #: plugins/tools/searchfile/searchfiletoolplugin.cpp:29
 msgid "The directory where to search"
-msgstr ""
+msgstr "الدليل الذي سيُبحث فيه"
 
 #: plugins/tools/searchfile/searchfiletoolplugin.cpp:41
 #, kde-format
 msgid "Search File"
-msgstr ""
+msgstr "بحث الملف"
 
 #: plugins/tools/searchfile/searchfiletoolplugin.cpp:46
-#, fuzzy, kde-format
-#| msgid "Use this tool to get current date time"
+#, kde-format
 msgid "Use this tool to search local files by name"
-msgstr "اِستخدم هذه الأداة لِجلب الوقت والتاريخ الحالي"
+msgstr "استخدم هذه الأداة للبحث عن الملفات المحلية بالاسم"
 
 #: plugins/tools/searchfile/searchfiletoolpluginjob.cpp:27
 #, kde-format
 msgid "Searching files."
-msgstr ""
+msgstr "البحث عن الملفات."
 
 #: plugins/tools/searchfile/searchfiletoolpluginjob.cpp:43
 #, kde-format
@@ -709,27 +702,26 @@ msgstr ""
 
 #: plugins/tools/writefile/writefiletoolplugin.cpp:23
 msgid "The file name, relative to the configured output directory"
-msgstr ""
+msgstr "اسم الملف، نسبةً إلى دليل الإخراج المضبوط"
 
 #: plugins/tools/writefile/writefiletoolplugin.cpp:29
 msgid "The text to write in the file"
-msgstr ""
+msgstr "النص المراد كتابته في الملف"
 
 #: plugins/tools/writefile/writefiletoolplugin.cpp:41
 #, kde-format
 msgid "Write File"
-msgstr ""
+msgstr "كتابة ملف"
 
 #: plugins/tools/writefile/writefiletoolplugin.cpp:46
-#, fuzzy, kde-format
-#| msgid "Use this tool to get current date time"
+#, kde-format
 msgid "Use this tool to write text in a local file"
-msgstr "اِستخدم هذه الأداة لِجلب الوقت والتاريخ الحالي"
+msgstr "استخدم هذه الأداة لكتابة نص في ملف محلي"
 
 #: plugins/tools/writefile/writefiletoolpluginjob.cpp:30
 #, kde-format
 msgid "Writing file."
-msgstr ""
+msgstr "كتابة الملف."
 
 #: plugins/tools/writefile/writefiletoolpluginjob.cpp:49
 #, kde-format
@@ -740,13 +732,13 @@ msgstr ""
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Output directory:"
-msgstr ""
+msgstr "مجلد الإخراج:"
 
 #: plugins/tools/writefile/writefiletoolpluginwidget.cpp:12
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "The model can only write files in this directory and its subdirectories"
-msgstr ""
+msgstr "يمكن للنموذج كتابة الملفات في هذا المجلد ومجلداته الفرعية فقط"
 
 #: runner/kaichatrunner.cpp:72
 #, kde-format

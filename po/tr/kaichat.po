@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: kaichat\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-17 01:04+0000\n"
-"PO-Revision-Date: 2026-12-15 20:24+0300\n"
+"PO-Revision-Date: 2026-12-17 21:40+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -354,38 +354,31 @@ msgid "Current date time is %1"
 msgstr "Geçerli tarih ve zaman %1"
 
 #: plugins/tools/editfile/editfiletoolplugin.cpp:23
-#, fuzzy
-#| msgid "The file name, relative to the configured output directory"
 msgid "The file name, relative to the configured directory"
-msgstr "Yapılandırılmış çıktı dizinine göreli olarak dosya adı"
+msgstr "Yapılandırılmış dizine göreli olarak dosya adı"
 
 #: plugins/tools/editfile/editfiletoolplugin.cpp:29
 msgid "The exact text to replace, it must occur exactly once in the file"
-msgstr ""
+msgstr "Değiştirilecek tam metin; dosyada yalnızca bir kez görülmelidir"
 
 #: plugins/tools/editfile/editfiletoolplugin.cpp:35
-#, fuzzy
-#| msgid "The text to write in the file"
 msgid "The text to put in its place"
-msgstr "Dosyaya yazılacak metin"
+msgstr "Yerine konulacak metin"
 
 #: plugins/tools/editfile/editfiletoolplugin.cpp:47
-#, fuzzy, kde-format
-#| msgid "Write File"
+#, kde-format
 msgid "Edit File"
-msgstr "Dosyaya Yaz"
+msgstr "Dosyayı Düzenle"
 
 #: plugins/tools/editfile/editfiletoolplugin.cpp:52
-#, fuzzy, kde-format
-#| msgid "Use this tool to write text in a local file"
+#, kde-format
 msgid "Use this tool to replace text in a local file"
-msgstr "Yerel bir dosyaya metin yazmak için bu aracı kullanın"
+msgstr "Yerel bir dosyadaki metinde değişiklik yapmak için bu aracı kullanın"
 
 #: plugins/tools/editfile/editfiletoolpluginjob.cpp:30
-#, fuzzy, kde-format
-#| msgid "Writing file."
+#, kde-format
 msgid "Editing file."
-msgstr "Dosyaya yazılıyor…"
+msgstr "Dosya düzenleniyor…"
 
 #: plugins/tools/editfile/editfiletoolpluginjob.cpp:49
 #: plugins/tools/writefile/writefiletoolpluginjob.cpp:46
@@ -394,89 +387,80 @@ msgid "File \"%1\" is not allowed: it must be inside \"%2\"."
 msgstr "“%1” dosyasına izin verilmiyor: “%2” içinde olmalıdır."
 
 #: plugins/tools/editfile/editfiletoolpluginjob.cpp:51
-#, fuzzy, kde-format
-#| msgid "The text to search"
+#, kde-format
 msgid "The text to replace is empty."
-msgstr "Aranacak metin"
+msgstr "Değiştirilecek metin boş."
 
 #: plugins/tools/editfile/editfiletoolpluginjob.cpp:55
 #: plugins/tools/readfile/readfiletoolpluginjob.cpp:59
 #, kde-format
 msgid "File \"%1\" cannot be read: %2."
-msgstr ""
+msgstr "“%1” dosyası okunamadı: %2."
 
 #: plugins/tools/editfile/editfiletoolpluginjob.cpp:62
 #, kde-format
 msgid "The text to replace was not found in \"%1\"."
-msgstr ""
+msgstr "Değiştirilecek metin, “%1” içinde bulunamadı."
 
 #: plugins/tools/editfile/editfiletoolpluginjob.cpp:64
 #, kde-format
 msgid "The text to replace is not unique in \"%1\": add more context."
-msgstr ""
+msgstr "Değiştirilecek metin, “%1” içinde benzersiz değil: Ek bağlam ekleyin."
 
 #: plugins/tools/editfile/editfiletoolpluginjob.cpp:69
 #: plugins/tools/writefile/writefiletoolpluginjob.cpp:53
-#, fuzzy, kde-format
-#| msgid "File \"%1\" is not allowed: it must be inside \"%2\"."
+#, kde-format
 msgid "File \"%1\" is not writable: %2."
-msgstr "“%1” dosyasına izin verilmiyor: “%2” içinde olmalıdır."
+msgstr "“%1” dosyası yazılabilir değil: %2."
 
 #: plugins/tools/editfile/editfiletoolpluginjob.cpp:71
 #: plugins/tools/writefile/writefiletoolpluginjob.cpp:57
 #, kde-format
 msgid "Could not write all data to file."
-msgstr ""
+msgstr "Tüm veri, dosyaya yazılamadı."
 
 #: plugins/tools/editfile/editfiletoolpluginjob.cpp:73
 #: plugins/tools/writefile/writefiletoolpluginjob.cpp:60
 #, kde-format
 msgid "Could not finalize the file."
-msgstr ""
+msgstr "Dosya finalize edilemedi."
 
 #: plugins/tools/editfile/editfiletoolpluginjob.cpp:75
 #: plugins/tools/writefile/writefiletoolpluginjob.cpp:62
-#, fuzzy, kde-format
-#| msgid "Current date is %1"
+#, kde-format
 msgid "Content saved in \"%1\"."
-msgstr "Geçerli tarih %1"
+msgstr "Bağlam, “%1” içine kaydedildi."
 
 #: plugins/tools/editfile/editfiletoolpluginwidget.cpp:11
-#, fuzzy, kde-format
-#| msgid "List Directory"
+#, kde-format
 msgctxt "@label:textbox"
 msgid "Directory:"
-msgstr "Dizini Listele"
+msgstr "Dizin:"
 
 #: plugins/tools/editfile/editfiletoolpluginwidget.cpp:12
-#, fuzzy, kde-format
-#| msgctxt "@info:tooltip"
-#| msgid ""
-#| "The model can only list files in this directory and its subdirectories"
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "The model can only edit files in this directory and its subdirectories"
-msgstr "Model yalnızca bu dizinde ve alt dizinlerinde listeleme yapabilir."
+msgstr "Model yalnızca bu dizinde ve alt dizinlerinde düzenleme yapabilir."
 
 #: plugins/tools/executeshellcommand/executeshellcommandtoolplugin.cpp:23
-#, fuzzy
-#| msgid "The file name, relative to the configured output directory"
 msgid "The shell command to execute, run in the configured working directory"
-msgstr "Yapılandırılmış çıktı dizinine göreli olarak dosya adı"
+msgstr "Yürütülecek kabuk komutu, yapılandırılmış çalışma dizininde çalıştırın"
 
 #: plugins/tools/executeshellcommand/executeshellcommandtoolplugin.cpp:35
 #, kde-format
 msgid "Execute Shell Command"
-msgstr ""
+msgstr "Kabuk Komutu Yürüt"
 
 #: plugins/tools/executeshellcommand/executeshellcommandtoolplugin.cpp:40
 #, kde-format
 msgid "Use this tool to execute a shell command and get its output"
-msgstr ""
+msgstr "Bir kabuk komutunu yürütmek ve çıktısını almak için bu aracı kullanın"
 
 #: plugins/tools/executeshellcommand/executeshellcommandtoolpluginjob.cpp:28
 #, kde-format
 msgid "Executing shell command."
-msgstr ""
+msgstr "Kabuk komutu yürütülüyor…"
 
 #: plugins/tools/executeshellcommand/executeshellcommandtoolpluginjob.cpp:47
 #: plugins/tools/ripgrep/ripgreptoolpluginjob.cpp:90
@@ -491,10 +475,9 @@ msgid "No match found."
 msgstr "Eşleşme yok."
 
 #: plugins/tools/executeshellcommand/executeshellcommandtoolpluginjob.cpp:55
-#, fuzzy, kde-format
-#| msgid "Search failed: %1"
+#, kde-format
 msgid "Execute command failed: %1"
-msgstr "Arama başarısız: %1"
+msgstr "Komut yürütülemedi: %1"
 
 #: plugins/tools/executeshellcommand/executeshellcommandtoolpluginjob.cpp:68
 #: plugins/tools/ripgrep/ripgreptoolpluginjob.cpp:111
@@ -503,18 +486,16 @@ msgid "Impossible to start."
 msgstr "Başlamak olanaksız."
 
 #: plugins/tools/executeshellcommand/executeshellcommandtoolpluginwidget.cpp:11
-#, fuzzy, kde-format
-#| msgctxt "@label:textbox"
-#| msgid "Root directory:"
+#, kde-format
 msgctxt "@label:textbox"
 msgid "Working directory:"
-msgstr "Kök dizini:"
+msgstr "Çalışma dizini:"
 
 #: plugins/tools/executeshellcommand/executeshellcommandtoolpluginwidget.cpp:12
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "The shell commands are executed in this directory"
-msgstr ""
+msgstr "Kabuk komutları, bu dizinde yürütülürler"
 
 #: plugins/tools/listdir/listdirtoolplugin.cpp:23
 msgid ""
@@ -570,82 +551,70 @@ msgid "The model can only list files in this directory and its subdirectories"
 msgstr "Model yalnızca bu dizinde ve alt dizinlerinde listeleme yapabilir."
 
 #: plugins/tools/readfile/readfiletoolplugin.cpp:23
-#, fuzzy
-#| msgid "The file name, relative to the configured output directory"
 msgid "The file name, relative to the configured root directory"
-msgstr "Yapılandırılmış çıktı dizinine göreli olarak dosya adı"
+msgstr "Yapılandırılmış kök dizine göreli olarak dosya adı"
 
 #: plugins/tools/readfile/readfiletoolplugin.cpp:29
 msgid "The first line to read, counted from 1. (default is 1)"
-msgstr ""
+msgstr "Okunacak ilk satır, birden itibaren (varsayılan 1)."
 
 #: plugins/tools/readfile/readfiletoolplugin.cpp:36
 msgid "The maximum number of lines to read. (default is 1000)"
-msgstr ""
+msgstr "Okunacak en çok satır sayısı (varsayılan 1000)."
 
 #: plugins/tools/readfile/readfiletoolplugin.cpp:49
-#, fuzzy, kde-format
-#| msgid "Search File"
+#, kde-format
 msgid "Read File"
-msgstr "Dosya Arama"
+msgstr "Dosyayı Oku"
 
 #: plugins/tools/readfile/readfiletoolplugin.cpp:54
-#, fuzzy, kde-format
-#| msgid "Use this tool to write text in a local file"
+#, kde-format
 msgid "Use this tool to read the content of a local text file"
-msgstr "Yerel bir dosyaya metin yazmak için bu aracı kullanın"
+msgstr "Yerel bir metin dosyasının içeriğini okumak için bu aracı kullanın"
 
 #: plugins/tools/readfile/readfiletoolpluginjob.cpp:28
-#, fuzzy, kde-format
-#| msgid "Writing file."
+#, kde-format
 msgid "Reading file."
-msgstr "Dosyaya yazılıyor…"
+msgstr "Dosya okunuyor…"
 
 #: plugins/tools/readfile/readfiletoolpluginjob.cpp:53
-#, fuzzy, kde-format
-#| msgid ""
-#| "Directory \"%1\" is not allowed: it must be an existing directory inside "
-#| "\"%2\"."
+#, kde-format
 msgid "File \"%1\" is not allowed: it must be an existing file inside \"%2\"."
 msgstr ""
-"“%1” dizinine izin verilmiyor. “%2” içinde var olan bir dizin olmalıdır."
+"“%1” dosyasına izin verilmiyor. “%2” içinde var olan bir dosya olmalıdır."
 
 #: plugins/tools/readfile/readfiletoolpluginjob.cpp:57
-#, fuzzy, kde-format
-#| msgid "File \"%1\" is not allowed: it must be inside \"%2\"."
+#, kde-format
 msgid "File \"%1\" is too big to be read."
-msgstr "“%1” dosyasına izin verilmiyor: “%2” içinde olmalıdır."
+msgstr "“%1” dosyası, okumak için pek büyük."
 
 #: plugins/tools/readfile/readfiletoolpluginjob.cpp:63
-#, fuzzy, kde-format
-#| msgid "File \"%1\" is not allowed: it must be inside \"%2\"."
+#, kde-format
 msgid "File \"%1\" is a binary file."
-msgstr "“%1” dosyasına izin verilmiyor: “%2” içinde olmalıdır."
+msgstr "“%1” dosyası, bir ikili dosyadır."
 
 #: plugins/tools/readfile/readfiletoolpluginjob.cpp:67
-#, fuzzy, kde-format
-#| msgid "Directory \"%1\" is empty."
+#, kde-format
 msgid "File \"%1\" is empty."
-msgstr "“%1” dizini boş."
+msgstr "“%1” dosyası boş."
 
 #: plugins/tools/readfile/readfiletoolpluginjob.cpp:69
 #, kde-format
 msgid "Offset %1 is past the end of \"%2\", which has %3 lines."
-msgstr ""
+msgstr "%1 ofseti, %3 satırı olan “%2” sonundan ötede."
 
 #: plugins/tools/readfile/readfiletoolpluginjob.cpp:74
 #, kde-format
 msgid "[Lines %1 to %2 of %3 shown. Use offset and limit to read other lines.]"
 msgstr ""
+"[%3 satırdan %1–%2 arası gösteriliyor. Diğer satırları okumak için ofset ve "
+"sınır kullanın.]"
 
 #: plugins/tools/readfile/readfiletoolpluginwidget.cpp:12
-#, fuzzy, kde-format
-#| msgctxt "@info:tooltip"
-#| msgid ""
-#| "The model can only list files in this directory and its subdirectories"
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "The model can only read files in this directory and its subdirectories"
-msgstr "Model yalnızca bu dizinde ve alt dizinlerinde listeleme yapabilir."
+msgstr "Model yalnızca bu dizinde ve alt dizinlerinde okuma yapabilir."
 
 #: plugins/tools/ripgrep/ripgreptoolplugin.cpp:24
 msgid "The text to search"
@@ -657,7 +626,7 @@ msgstr "Aranacak metin (varsayılan: yapılandırılmış kök dizini)"
 
 #: plugins/tools/ripgrep/ripgreptoolplugin.cpp:36
 msgid "Execute the search case sensitively. (default is true)"
-msgstr ""
+msgstr "Aramayı, BÜYÜK/küçük harf duyarlı olarak yürütün (varsayılan “doğru”)."
 
 #: plugins/tools/ripgrep/ripgreptoolplugin.cpp:49
 #, kde-format
@@ -717,17 +686,17 @@ msgstr "Dosyalar aranıyor…"
 #: plugins/tools/searchfile/searchfiletoolpluginjob.cpp:43
 #, kde-format
 msgid "No search pattern given."
-msgstr ""
+msgstr "Verilen arama dizgisi yok."
 
 #: plugins/tools/searchfile/searchfiletoolpluginjob.cpp:61
 #, kde-format
 msgid "No file matching \"%1\" found in \"%2\"."
-msgstr ""
+msgstr "“%2” içinde “%1” ile eşleşen dosya bulunamadı."
 
 #: plugins/tools/searchfile/searchfiletoolpluginjob.cpp:65
 #, kde-format
 msgid "Only the first %1 results are shown: use a more precise pattern."
-msgstr ""
+msgstr "Yalnızca ilk %1 sonuç gösteriliyor: Daha hassas bir dizgi kullanın."
 
 #: plugins/tools/writefile/writefiletoolplugin.cpp:23
 msgid "The file name, relative to the configured output directory"
@@ -755,7 +724,7 @@ msgstr "Dosyaya yazılıyor…"
 #: plugins/tools/writefile/writefiletoolpluginjob.cpp:49
 #, kde-format
 msgid "File \"%1\" already exists."
-msgstr ""
+msgstr "“%1” dosyası hâlihazırda var."
 
 #: plugins/tools/writefile/writefiletoolpluginwidget.cpp:11
 #, kde-format

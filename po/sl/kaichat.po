@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: kaichat\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-17 01:04+0000\n"
-"PO-Revision-Date: 2026-12-16 09:27+0100\n"
+"PO-Revision-Date: 2026-12-17 08:55+0100\n"
 "Last-Translator: Matjaž Jeran <matjaz.jeran@amis.net>\n"
 "Language-Team: Slovenian <lugos-slo@lugos.si>\n"
 "Language: sl\n"
@@ -369,10 +369,9 @@ msgid "The text to put in its place"
 msgstr "Besedilo, ki ga je treba vstaviti na njegovo mesto"
 
 #: plugins/tools/editfile/editfiletoolplugin.cpp:47
-#, fuzzy, kde-format
-#| msgid "Write File"
+#, kde-format
 msgid "Edit File"
-msgstr "Zapiši datoteko"
+msgstr "Uredi datoteko"
 
 #: plugins/tools/editfile/editfiletoolplugin.cpp:52
 #, kde-format
@@ -556,81 +555,70 @@ msgid "The model can only list files in this directory and its subdirectories"
 msgstr "Model lahko le izpiše datoteke v tem imeniku in njegovih podimenikih"
 
 #: plugins/tools/readfile/readfiletoolplugin.cpp:23
-#, fuzzy
-#| msgid "The file name, relative to the configured directory"
 msgid "The file name, relative to the configured root directory"
-msgstr "Ime datoteke relativno glede na konfigurirani imenik"
+msgstr "Ime datoteke relativno glede na konfigurirani korenski imenik"
 
 #: plugins/tools/readfile/readfiletoolplugin.cpp:29
 msgid "The first line to read, counted from 1. (default is 1)"
-msgstr ""
+msgstr "Prva vrstica za branje, šteto od 1 (privzeto je 1)."
 
 #: plugins/tools/readfile/readfiletoolplugin.cpp:36
 msgid "The maximum number of lines to read. (default is 1000)"
-msgstr ""
+msgstr "Največje število vrstic za branje. (privzeto je 1000)"
 
 #: plugins/tools/readfile/readfiletoolplugin.cpp:49
-#, fuzzy, kde-format
-#| msgid "Search File"
+#, kde-format
 msgid "Read File"
-msgstr "Išči datoteko"
+msgstr "Beri datoteko"
 
 #: plugins/tools/readfile/readfiletoolplugin.cpp:54
-#, fuzzy, kde-format
-#| msgid "Use this tool to replace text in a local file"
+#, kde-format
 msgid "Use this tool to read the content of a local text file"
-msgstr "Uporabite to orodje za zamenjavo besedila v lokalni datoteki"
+msgstr "Uporabi to orodje za branje vsebine lokalne besedilne datoteke"
 
 #: plugins/tools/readfile/readfiletoolpluginjob.cpp:28
-#, fuzzy, kde-format
-#| msgid "Editing file."
+#, kde-format
 msgid "Reading file."
-msgstr "Urejanje datoteke."
+msgstr "Branje datoteke."
 
 #: plugins/tools/readfile/readfiletoolpluginjob.cpp:53
-#, fuzzy, kde-format
-#| msgid ""
-#| "Directory \"%1\" is not allowed: it must be an existing directory inside "
-#| "\"%2\"."
+#, kde-format
 msgid "File \"%1\" is not allowed: it must be an existing file inside \"%2\"."
-msgstr "Imenik \"%1\" ni dovoljen: biti mora obstoječi imenik znotraj \"%2\"."
+msgstr ""
+"Datoteka \"%1\" ni dovoljena: biti mora obstoječa datoteka znotraj \"%2\"."
 
 #: plugins/tools/readfile/readfiletoolpluginjob.cpp:57
-#, fuzzy, kde-format
-#| msgid "File \"%1\" cannot be read: %2."
+#, kde-format
 msgid "File \"%1\" is too big to be read."
-msgstr "Datoteke \"%1\" ni mogoče prebrati: %2."
+msgstr "Datoteka »%1« je prevelika, da bi jo bilo mogoče prebrati."
 
 #: plugins/tools/readfile/readfiletoolpluginjob.cpp:63
-#, fuzzy, kde-format
-#| msgid "File \"%1\" is not writable: %2."
+#, kde-format
 msgid "File \"%1\" is a binary file."
-msgstr "Datoteke \"%1\" ni mogoče zapisovati: %2."
+msgstr "Datoteka \"%1\" je binarna datoteka."
 
 #: plugins/tools/readfile/readfiletoolpluginjob.cpp:67
-#, fuzzy, kde-format
-#| msgid "Directory \"%1\" is empty."
+#, kde-format
 msgid "File \"%1\" is empty."
-msgstr "Imenik \"%1\" je prazen."
+msgstr "Datoteka \"%1\" je prazna."
 
 #: plugins/tools/readfile/readfiletoolpluginjob.cpp:69
 #, kde-format
 msgid "Offset %1 is past the end of \"%2\", which has %3 lines."
-msgstr ""
+msgstr "Odmik %1 presega konec datoteke \"%2\", ki ima %3 vrstic."
 
 #: plugins/tools/readfile/readfiletoolpluginjob.cpp:74
 #, kde-format
 msgid "[Lines %1 to %2 of %3 shown. Use offset and limit to read other lines.]"
 msgstr ""
+"[Prikazane so vrstice %1 do %2 od %3. Za branje drugih vrstic uporabite "
+"odmik in omejitev.]"
 
 #: plugins/tools/readfile/readfiletoolpluginwidget.cpp:12
-#, fuzzy, kde-format
-#| msgctxt "@info:tooltip"
-#| msgid ""
-#| "The model can only edit files in this directory and its subdirectories"
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "The model can only read files in this directory and its subdirectories"
-msgstr "Model lahko ureja datoteke samo v tem imeniku in njegovih podimenikih"
+msgstr "Model lahko bere datoteke samo v tem imeniku in njegovih podimenikih"
 
 #: plugins/tools/ripgrep/ripgreptoolplugin.cpp:24
 msgid "The text to search"

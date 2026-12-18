@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: kaichat\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-17 01:04+0000\n"
-"PO-Revision-Date: 2026-12-16 16:05+0100\n"
+"PO-Revision-Date: 2026-12-17 18:13+0100\n"
 "Last-Translator: Freek de Kruijf <freekdekruijf@kde.nl>\n"
 "Language-Team: \n"
 "Language: nl\n"
@@ -15,7 +15,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Lokalize 26.08.3\n"
+"X-Generator: Lokalize 26.12.0\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -370,10 +370,9 @@ msgid "The text to put in its place"
 msgstr "De tekst die in de plaats moet komen"
 
 #: plugins/tools/editfile/editfiletoolplugin.cpp:47
-#, fuzzy, kde-format
-#| msgid "Write File"
+#, kde-format
 msgid "Edit File"
-msgstr "Schrijfbestand"
+msgstr "Bestand bewerken"
 
 #: plugins/tools/editfile/editfiletoolplugin.cpp:52
 #, kde-format
@@ -561,82 +560,73 @@ msgid "The model can only list files in this directory and its subdirectories"
 msgstr "Het model kan alleen bestanden weergeven in deze map en zijn submappen"
 
 #: plugins/tools/readfile/readfiletoolplugin.cpp:23
-#, fuzzy
-#| msgid "The file name, relative to the configured directory"
 msgid "The file name, relative to the configured root directory"
-msgstr "De bestandsnaam, relatief ten opzichte van de geconfigureerde map"
+msgstr "De bestandsnaam, relatief ten opzichte van de hoofdmap"
 
 #: plugins/tools/readfile/readfiletoolplugin.cpp:29
 msgid "The first line to read, counted from 1. (default is 1)"
 msgstr ""
+"De eerste regel die moet worden gelezen, geteld vanaf 1. (standaard is 1)"
 
 #: plugins/tools/readfile/readfiletoolplugin.cpp:36
 msgid "The maximum number of lines to read. (default is 1000)"
-msgstr ""
+msgstr "Het maximaal aantal te lezen regels. (standaard is 1000)"
 
 #: plugins/tools/readfile/readfiletoolplugin.cpp:49
-#, fuzzy, kde-format
-#| msgid "Search File"
+#, kde-format
 msgid "Read File"
-msgstr "Zoekbestand"
+msgstr "Lees bestand"
 
 #: plugins/tools/readfile/readfiletoolplugin.cpp:54
-#, fuzzy, kde-format
-#| msgid "Use this tool to replace text in a local file"
+#, kde-format
 msgid "Use this tool to read the content of a local text file"
-msgstr "Dit hulpmiddel gebruiken om tekst in een lokaal bestand te vervangen"
+msgstr "Dit hulpmiddel gebruiken om de inhoud van een lokaal bestand te lezen"
 
 #: plugins/tools/readfile/readfiletoolpluginjob.cpp:28
-#, fuzzy, kde-format
-#| msgid "Editing file."
+#, kde-format
 msgid "Reading file."
-msgstr "Bestand wordt bewerkt."
+msgstr "Bestand wordt gelezen."
 
 #: plugins/tools/readfile/readfiletoolpluginjob.cpp:53
-#, fuzzy, kde-format
-#| msgid ""
-#| "Directory \"%1\" is not allowed: it must be an existing directory inside "
-#| "\"%2\"."
+#, kde-format
 msgid "File \"%1\" is not allowed: it must be an existing file inside \"%2\"."
 msgstr ""
-"Map \"%1\" is niet toegestaan: het moet een bestaande map binnen \"%2\" zijn."
+"Bestand \"%1\" is niet toegestaan: het moet een bestaand bestand binnen "
+"\"%2\" zijn."
 
 #: plugins/tools/readfile/readfiletoolpluginjob.cpp:57
-#, fuzzy, kde-format
-#| msgid "File \"%1\" cannot be read: %2."
+#, kde-format
 msgid "File \"%1\" is too big to be read."
-msgstr "Bestand \"%1\" kan niet gelezen worden: %2"
+msgstr "Bestand \"%1\" is te groot om gelezen te worden."
 
 #: plugins/tools/readfile/readfiletoolpluginjob.cpp:63
-#, fuzzy, kde-format
-#| msgid "File \"%1\" is not writable: %2."
+#, kde-format
 msgid "File \"%1\" is a binary file."
-msgstr "Bestand \"%1\" is niet beschrijfbaar: %2"
+msgstr "Bestand \"%1\" is een binair bestand."
 
 #: plugins/tools/readfile/readfiletoolpluginjob.cpp:67
-#, fuzzy, kde-format
-#| msgid "Directory \"%1\" is empty."
+#, kde-format
 msgid "File \"%1\" is empty."
-msgstr "Map \"%1\" is leeg."
+msgstr "Bestand \"%1\" is leeg."
 
 #: plugins/tools/readfile/readfiletoolpluginjob.cpp:69
 #, kde-format
 msgid "Offset %1 is past the end of \"%2\", which has %3 lines."
 msgstr ""
+"Offset %1 bevindt zich voorbij het einde van \"%2\", dat %3 regels bevat."
 
 #: plugins/tools/readfile/readfiletoolpluginjob.cpp:74
 #, kde-format
 msgid "[Lines %1 to %2 of %3 shown. Use offset and limit to read other lines.]"
 msgstr ""
+"[Regels %1 tot en met %2 van de in totaal %3 worden weergegeven. Gebruik "
+"offset en limiet om andere regels te lezen.]"
 
 #: plugins/tools/readfile/readfiletoolpluginwidget.cpp:12
-#, fuzzy, kde-format
-#| msgctxt "@info:tooltip"
-#| msgid ""
-#| "The model can only edit files in this directory and its subdirectories"
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "The model can only read files in this directory and its subdirectories"
-msgstr "Het model kan alleen bestanden bewerken in deze map en zijn submappen"
+msgstr "Het model kan alleen bestanden lezen in deze map en zijn submappen"
 
 #: plugins/tools/ripgrep/ripgreptoolplugin.cpp:24
 msgid "The text to search"

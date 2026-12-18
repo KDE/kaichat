@@ -357,170 +357,168 @@ msgstr "当前日期时间是 %1"
 
 #: plugins/tools/editfile/editfiletoolplugin.cpp:23
 msgid "The file name, relative to the configured directory"
-msgstr ""
+msgstr "相对于配置的目录的文件名称"
 
 #: plugins/tools/editfile/editfiletoolplugin.cpp:29
 msgid "The exact text to replace, it must occur exactly once in the file"
-msgstr ""
+msgstr "要替换的确切文本，它必须在文件中只出现一次"
 
 #: plugins/tools/editfile/editfiletoolplugin.cpp:35
 msgid "The text to put in its place"
-msgstr ""
+msgstr "替代原文的文本"
 
 #: plugins/tools/editfile/editfiletoolplugin.cpp:47
 #, kde-format
 msgid "Edit File"
-msgstr ""
+msgstr "编辑文件"
 
 #: plugins/tools/editfile/editfiletoolplugin.cpp:52
-#, fuzzy, kde-format
-#| msgid "Use this tool to get current date time"
+#, kde-format
 msgid "Use this tool to replace text in a local file"
-msgstr "使用此工具获取当前日期时间"
+msgstr "使用此工具替换本地文件中的文本"
 
 #: plugins/tools/editfile/editfiletoolpluginjob.cpp:30
 #, kde-format
 msgid "Editing file."
-msgstr ""
+msgstr "正在编辑文件。"
 
 #: plugins/tools/editfile/editfiletoolpluginjob.cpp:49
 #: plugins/tools/writefile/writefiletoolpluginjob.cpp:46
 #, kde-format
 msgid "File \"%1\" is not allowed: it must be inside \"%2\"."
-msgstr ""
+msgstr "文件“%1”不允许使用，它必须位于“%2”中。"
 
 #: plugins/tools/editfile/editfiletoolpluginjob.cpp:51
 #, kde-format
 msgid "The text to replace is empty."
-msgstr ""
+msgstr "要替换的文本为空。"
 
 #: plugins/tools/editfile/editfiletoolpluginjob.cpp:55
 #: plugins/tools/readfile/readfiletoolpluginjob.cpp:59
 #, kde-format
 msgid "File \"%1\" cannot be read: %2."
-msgstr ""
+msgstr "文件“%1”无法读取：%2。"
 
 #: plugins/tools/editfile/editfiletoolpluginjob.cpp:62
 #, kde-format
 msgid "The text to replace was not found in \"%1\"."
-msgstr ""
+msgstr "要替换的文本没有在“%1”中找到。"
 
 #: plugins/tools/editfile/editfiletoolpluginjob.cpp:64
 #, kde-format
 msgid "The text to replace is not unique in \"%1\": add more context."
-msgstr ""
+msgstr "要替换的文本在“%1”中并不唯一：请添加更多上下文。"
 
 #: plugins/tools/editfile/editfiletoolpluginjob.cpp:69
 #: plugins/tools/writefile/writefiletoolpluginjob.cpp:53
 #, kde-format
 msgid "File \"%1\" is not writable: %2."
-msgstr ""
+msgstr "文件“%1”不可写入：%2。"
 
 #: plugins/tools/editfile/editfiletoolpluginjob.cpp:71
 #: plugins/tools/writefile/writefiletoolpluginjob.cpp:57
 #, kde-format
 msgid "Could not write all data to file."
-msgstr ""
+msgstr "无法将全部数据写入到文件。"
 
 #: plugins/tools/editfile/editfiletoolpluginjob.cpp:73
 #: plugins/tools/writefile/writefiletoolpluginjob.cpp:60
 #, kde-format
 msgid "Could not finalize the file."
-msgstr ""
+msgstr "无法完成该文件。"
 
 #: plugins/tools/editfile/editfiletoolpluginjob.cpp:75
 #: plugins/tools/writefile/writefiletoolpluginjob.cpp:62
-#, fuzzy, kde-format
-#| msgid "Current date is %1"
+#, kde-format
 msgid "Content saved in \"%1\"."
-msgstr "当前日期是 %1"
+msgstr "内容已保存在“%1”中。"
 
 #: plugins/tools/editfile/editfiletoolpluginwidget.cpp:11
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Directory:"
-msgstr ""
+msgstr "目录："
 
 #: plugins/tools/editfile/editfiletoolpluginwidget.cpp:12
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "The model can only edit files in this directory and its subdirectories"
-msgstr ""
+msgstr "模型只能在此目录及其子目录中编辑文件"
 
 #: plugins/tools/executeshellcommand/executeshellcommandtoolplugin.cpp:23
 msgid "The shell command to execute, run in the configured working directory"
-msgstr ""
+msgstr "要执行的 shell 命令，它将在已配置的工作目录中运行"
 
 #: plugins/tools/executeshellcommand/executeshellcommandtoolplugin.cpp:35
 #, kde-format
 msgid "Execute Shell Command"
-msgstr ""
+msgstr "执行 Shell 命令"
 
 #: plugins/tools/executeshellcommand/executeshellcommandtoolplugin.cpp:40
 #, kde-format
 msgid "Use this tool to execute a shell command and get its output"
-msgstr ""
+msgstr "使用此工具执行 shell 命令并获取其输出"
 
 #: plugins/tools/executeshellcommand/executeshellcommandtoolpluginjob.cpp:28
 #, kde-format
 msgid "Executing shell command."
-msgstr ""
+msgstr "正在执行 Shell 命令。"
 
 #: plugins/tools/executeshellcommand/executeshellcommandtoolpluginjob.cpp:47
 #: plugins/tools/ripgrep/ripgreptoolpluginjob.cpp:90
 #, kde-format
 msgid "(Result truncated)"
-msgstr ""
+msgstr "(结果已被截断)"
 
 #: plugins/tools/executeshellcommand/executeshellcommandtoolpluginjob.cpp:52
 #: plugins/tools/ripgrep/ripgreptoolpluginjob.cpp:95
 #, kde-format
 msgid "No match found."
-msgstr ""
+msgstr "未找到匹配项。"
 
 #: plugins/tools/executeshellcommand/executeshellcommandtoolpluginjob.cpp:55
 #, kde-format
 msgid "Execute command failed: %1"
-msgstr ""
+msgstr "执行命令失败：%1"
 
 #: plugins/tools/executeshellcommand/executeshellcommandtoolpluginjob.cpp:68
 #: plugins/tools/ripgrep/ripgreptoolpluginjob.cpp:111
 #, kde-format
 msgid "Impossible to start."
-msgstr ""
+msgstr "无法启动。"
 
 #: plugins/tools/executeshellcommand/executeshellcommandtoolpluginwidget.cpp:11
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Working directory:"
-msgstr ""
+msgstr "工作目录："
 
 #: plugins/tools/executeshellcommand/executeshellcommandtoolpluginwidget.cpp:12
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "The shell commands are executed in this directory"
-msgstr ""
+msgstr "shell 命令已在此目录中执行"
 
 #: plugins/tools/listdir/listdirtoolplugin.cpp:23
 msgid ""
 "The directory to list, relative to the configured root directory. Empty "
 "means the root directory"
-msgstr ""
+msgstr "要列出的目录，相对于已配置根目录的路径。空值表示根目录。"
 
 #: plugins/tools/listdir/listdirtoolplugin.cpp:33
 #, kde-format
 msgid "List Directory"
-msgstr ""
+msgstr "列出目录"
 
 #: plugins/tools/listdir/listdirtoolplugin.cpp:38
 #, kde-format
 msgid "Use this tool to list the files of a local directory"
-msgstr ""
+msgstr "使用此工具列出本地目录的文件"
 
 #: plugins/tools/listdir/listdirtoolpluginjob.cpp:27
 #, kde-format
 msgid "Listing directory."
-msgstr ""
+msgstr "正在列出目录。"
 
 #: plugins/tools/listdir/listdirtoolpluginjob.cpp:40
 #: plugins/tools/ripgrep/ripgreptoolpluginjob.cpp:63
@@ -529,12 +527,12 @@ msgstr ""
 msgid ""
 "Directory \"%1\" is not allowed: it must be an existing directory inside "
 "\"%2\"."
-msgstr ""
+msgstr "目录“%1”不允许使用：它必须是“%2”中的已有目录。"
 
 #: plugins/tools/listdir/listdirtoolpluginjob.cpp:47
 #, kde-format
 msgid "Directory \"%1\" is empty."
-msgstr ""
+msgstr "目录“%1”为空。"
 
 #: plugins/tools/listdir/listdirtoolpluginwidget.cpp:11
 #: plugins/tools/readfile/readfiletoolpluginwidget.cpp:11
@@ -543,199 +541,198 @@ msgstr ""
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Root directory:"
-msgstr ""
+msgstr "根目录："
 
 #: plugins/tools/listdir/listdirtoolpluginwidget.cpp:12
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "The model can only list files in this directory and its subdirectories"
-msgstr ""
+msgstr "模型只能在此目录及其子目录中列出文件"
 
 #: plugins/tools/readfile/readfiletoolplugin.cpp:23
 msgid "The file name, relative to the configured root directory"
-msgstr ""
+msgstr "相对于配置的根目录的文件名称"
 
 #: plugins/tools/readfile/readfiletoolplugin.cpp:29
 msgid "The first line to read, counted from 1. (default is 1)"
-msgstr ""
+msgstr "要读取的第一行，从 1 开始计数。(默认为 1)"
 
 #: plugins/tools/readfile/readfiletoolplugin.cpp:36
 msgid "The maximum number of lines to read. (default is 1000)"
-msgstr ""
+msgstr "要读取的最大行数。(默认值为 1000)"
 
 #: plugins/tools/readfile/readfiletoolplugin.cpp:49
 #, kde-format
 msgid "Read File"
-msgstr ""
+msgstr "读取文件"
 
 #: plugins/tools/readfile/readfiletoolplugin.cpp:54
-#, fuzzy, kde-format
-#| msgid "Use this tool to get current date time"
+#, kde-format
 msgid "Use this tool to read the content of a local text file"
-msgstr "使用此工具获取当前日期时间"
+msgstr "使用此工具读取本地文本文件的内容"
 
 #: plugins/tools/readfile/readfiletoolpluginjob.cpp:28
 #, kde-format
 msgid "Reading file."
-msgstr ""
+msgstr "正在读取文件。"
 
 #: plugins/tools/readfile/readfiletoolpluginjob.cpp:53
 #, kde-format
 msgid "File \"%1\" is not allowed: it must be an existing file inside \"%2\"."
-msgstr ""
+msgstr "文件“%1”不允许使用：它必须是“%2”中的已有文件。"
 
 #: plugins/tools/readfile/readfiletoolpluginjob.cpp:57
 #, kde-format
 msgid "File \"%1\" is too big to be read."
-msgstr ""
+msgstr "文件“%1”太大，无法读取。"
 
 #: plugins/tools/readfile/readfiletoolpluginjob.cpp:63
 #, kde-format
 msgid "File \"%1\" is a binary file."
-msgstr ""
+msgstr "文件“%1”是一个二进制文件。"
 
 #: plugins/tools/readfile/readfiletoolpluginjob.cpp:67
 #, kde-format
 msgid "File \"%1\" is empty."
-msgstr ""
+msgstr "文件“%1”为空。"
 
 #: plugins/tools/readfile/readfiletoolpluginjob.cpp:69
 #, kde-format
 msgid "Offset %1 is past the end of \"%2\", which has %3 lines."
-msgstr ""
+msgstr "Offset %1 已超出“%2”的末尾，该文件共有 %3 行。"
 
 #: plugins/tools/readfile/readfiletoolpluginjob.cpp:74
 #, kde-format
 msgid "[Lines %1 to %2 of %3 shown. Use offset and limit to read other lines.]"
-msgstr ""
+msgstr "[显示第 %1 至 %2 行 (共 %3 行)。使用 offset 和 limit 读取其他行。]"
 
 #: plugins/tools/readfile/readfiletoolpluginwidget.cpp:12
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "The model can only read files in this directory and its subdirectories"
-msgstr ""
+msgstr "模型只能在此目录及其子目录中读取文件"
 
 #: plugins/tools/ripgrep/ripgreptoolplugin.cpp:24
 msgid "The text to search"
-msgstr ""
+msgstr "要搜索的文本"
 
 #: plugins/tools/ripgrep/ripgreptoolplugin.cpp:30
 msgid "The directory where to search (default: configured root directory)"
-msgstr ""
+msgstr "要搜索的目录 (默认：配置的根目录)"
 
 #: plugins/tools/ripgrep/ripgreptoolplugin.cpp:36
 msgid "Execute the search case sensitively. (default is true)"
-msgstr ""
+msgstr "执行区分大小写的搜索。(默认为 true)"
 
 #: plugins/tools/ripgrep/ripgreptoolplugin.cpp:49
 #, kde-format
 msgid "Search Text"
-msgstr ""
+msgstr "搜索文本"
 
 #: plugins/tools/ripgrep/ripgreptoolplugin.cpp:54
 #, kde-format
 msgid "Use this tool to search text in local files"
-msgstr ""
+msgstr "使用此工具在本地文件中搜索文本"
 
 #: plugins/tools/ripgrep/ripgreptoolpluginjob.cpp:28
 #, kde-format
 msgid "Searching text."
-msgstr ""
+msgstr "正在搜索文本。"
 
 #: plugins/tools/ripgrep/ripgreptoolpluginjob.cpp:32
 #, kde-format
 msgid "rg executable not found."
-msgstr ""
+msgstr "找不到 rg 可执行文件。"
 
 #: plugins/tools/ripgrep/ripgreptoolpluginjob.cpp:98
 #, kde-format
 msgid "Search failed: %1"
-msgstr ""
+msgstr "搜索失败：%1"
 
 #: plugins/tools/ripgrep/ripgreptoolpluginwidget.cpp:12
 #: plugins/tools/searchfile/searchfiletoolpluginwidget.cpp:15
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "The model can only search in this directory and its subdirectories"
-msgstr ""
+msgstr "模型只能在此目录及其子目录中搜索"
 
 #: plugins/tools/searchfile/searchfiletoolplugin.cpp:23
 msgid "The file name or wildcard pattern to search (for example \"*.cpp\")"
-msgstr ""
+msgstr "要搜索的文件名或通配符模式 (例如“*.cpp”)"
 
 #: plugins/tools/searchfile/searchfiletoolplugin.cpp:29
 msgid "The directory where to search"
-msgstr ""
+msgstr "要搜索的目录"
 
 #: plugins/tools/searchfile/searchfiletoolplugin.cpp:41
 #, kde-format
 msgid "Search File"
-msgstr ""
+msgstr "搜索文件"
 
 #: plugins/tools/searchfile/searchfiletoolplugin.cpp:46
 #, kde-format
 msgid "Use this tool to search local files by name"
-msgstr ""
+msgstr "使用此工具按名称搜索本地文件"
 
 #: plugins/tools/searchfile/searchfiletoolpluginjob.cpp:27
 #, kde-format
 msgid "Searching files."
-msgstr ""
+msgstr "正在搜索文件。"
 
 #: plugins/tools/searchfile/searchfiletoolpluginjob.cpp:43
 #, kde-format
 msgid "No search pattern given."
-msgstr ""
+msgstr "没有提供搜索模式。"
 
 #: plugins/tools/searchfile/searchfiletoolpluginjob.cpp:61
 #, kde-format
 msgid "No file matching \"%1\" found in \"%2\"."
-msgstr ""
+msgstr "在“%2”中没有找到匹配“%1”的文件。"
 
 #: plugins/tools/searchfile/searchfiletoolpluginjob.cpp:65
 #, kde-format
 msgid "Only the first %1 results are shown: use a more precise pattern."
-msgstr ""
+msgstr "仅显示前 %1 个结果：请使用更精确的模式。"
 
 #: plugins/tools/writefile/writefiletoolplugin.cpp:23
 msgid "The file name, relative to the configured output directory"
-msgstr ""
+msgstr "相对于配置的输出目录的文件名称"
 
 #: plugins/tools/writefile/writefiletoolplugin.cpp:29
 msgid "The text to write in the file"
-msgstr ""
+msgstr "要写入文件的文本"
 
 #: plugins/tools/writefile/writefiletoolplugin.cpp:41
 #, kde-format
 msgid "Write File"
-msgstr ""
+msgstr "写入文件"
 
 #: plugins/tools/writefile/writefiletoolplugin.cpp:46
 #, kde-format
 msgid "Use this tool to write text in a local file"
-msgstr ""
+msgstr "使用此工具写入文本到本地文件"
 
 #: plugins/tools/writefile/writefiletoolpluginjob.cpp:30
 #, kde-format
 msgid "Writing file."
-msgstr ""
+msgstr "正在写入文件。"
 
 #: plugins/tools/writefile/writefiletoolpluginjob.cpp:49
 #, kde-format
 msgid "File \"%1\" already exists."
-msgstr ""
+msgstr "文件“%1”已经存在。"
 
 #: plugins/tools/writefile/writefiletoolpluginwidget.cpp:11
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Output directory:"
-msgstr ""
+msgstr "输出目录："
 
 #: plugins/tools/writefile/writefiletoolpluginwidget.cpp:12
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "The model can only write files in this directory and its subdirectories"
-msgstr ""
+msgstr "模型只能在此目录及其子目录中写入文件"
 
 #: runner/kaichatrunner.cpp:72
 #, kde-format
@@ -1247,18 +1244,3 @@ msgstr "账户信息"
 #, kde-format
 msgid "Returns the number of AI instances."
 msgstr "返回 AI 实例的数量。"
-
-#, fuzzy
-#~| msgid "Configure Date Time Tool"
-#~ msgid "Configure Edit File Tool"
-#~ msgstr "配置日期时间工具"
-
-#, fuzzy
-#~| msgid "Configure Date Time Tool"
-#~ msgid "Configure Execute Shell Command Tool"
-#~ msgstr "配置日期时间工具"
-
-#, fuzzy
-#~| msgid "Configure Date Time Tool"
-#~ msgid "Configure List Directory Tool"
-#~ msgstr "配置日期时间工具"

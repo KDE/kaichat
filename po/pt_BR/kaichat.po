@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: kaichat\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-17 01:04+0000\n"
-"PO-Revision-Date: 2026-12-16 07:16-0300\n"
+"PO-Revision-Date: 2026-12-17 07:22-0300\n"
 "Last-Translator: Marcus Gama <marcus.gama@kde.org>\n"
 "Language-Team: Brazilian Portuguese <kde-i18n-pt_BR@kde.org>\n"
 "Language: pt_BR\n"
@@ -370,10 +370,9 @@ msgid "The text to put in its place"
 msgstr "O texto a ser colocado em seu lugar"
 
 #: plugins/tools/editfile/editfiletoolplugin.cpp:47
-#, fuzzy, kde-format
-#| msgid "Write File"
+#, kde-format
 msgid "Edit File"
-msgstr "Escrever em arquivo"
+msgstr "Editar arquivo"
 
 #: plugins/tools/editfile/editfiletoolplugin.cpp:52
 #, kde-format
@@ -563,84 +562,71 @@ msgstr ""
 "O modelo só pode listar arquivos neste diretório e em seus subdiretórios"
 
 #: plugins/tools/readfile/readfiletoolplugin.cpp:23
-#, fuzzy
-#| msgid "The file name, relative to the configured directory"
 msgid "The file name, relative to the configured root directory"
-msgstr "O nome do arquivo, em relação ao diretório configurado"
+msgstr "O nome do arquivo, em relação ao diretório raiz configurado"
 
 #: plugins/tools/readfile/readfiletoolplugin.cpp:29
 msgid "The first line to read, counted from 1. (default is 1)"
-msgstr ""
+msgstr "A primeira linha a ser lida, contada a partir de 1. (o padrão é 1)"
 
 #: plugins/tools/readfile/readfiletoolplugin.cpp:36
 msgid "The maximum number of lines to read. (default is 1000)"
-msgstr ""
+msgstr "Número máximo de linhas a serem lidas. (o padrão é 1000)"
 
 #: plugins/tools/readfile/readfiletoolplugin.cpp:49
-#, fuzzy, kde-format
-#| msgid "Search File"
+#, kde-format
 msgid "Read File"
-msgstr "Pesquisar arquivo"
+msgstr "Ler arquivo"
 
 #: plugins/tools/readfile/readfiletoolplugin.cpp:54
-#, fuzzy, kde-format
-#| msgid "Use this tool to replace text in a local file"
+#, kde-format
 msgid "Use this tool to read the content of a local text file"
-msgstr "Use essa ferramenta para substituir texto em um arquivo local"
+msgstr "Use esta ferramenta para ler o conteúdo de um arquivo de texto local"
 
 #: plugins/tools/readfile/readfiletoolpluginjob.cpp:28
-#, fuzzy, kde-format
-#| msgid "Editing file."
+#, kde-format
 msgid "Reading file."
-msgstr "Editando arquivo."
+msgstr "Lendo arquivo."
 
 #: plugins/tools/readfile/readfiletoolpluginjob.cpp:53
-#, fuzzy, kde-format
-#| msgid ""
-#| "Directory \"%1\" is not allowed: it must be an existing directory inside "
-#| "\"%2\"."
+#, kde-format
 msgid "File \"%1\" is not allowed: it must be an existing file inside \"%2\"."
 msgstr ""
-"O diretório \"%1\" não é permitido: ele deve ser um diretório existente "
-"dentro de \"%2\"."
+"O arquivo \"%1\" não é permitido: ele deve ser um arquivo existente dentro "
+"de \"%2\"."
 
 #: plugins/tools/readfile/readfiletoolpluginjob.cpp:57
-#, fuzzy, kde-format
-#| msgid "File \"%1\" cannot be read: %2."
+#, kde-format
 msgid "File \"%1\" is too big to be read."
-msgstr "O arquivo \"%1\" não pôde ser lido: %2."
+msgstr "O arquivo \"%1\" é grande demais para ser lido."
 
 #: plugins/tools/readfile/readfiletoolpluginjob.cpp:63
-#, fuzzy, kde-format
-#| msgid "File \"%1\" is not writable: %2."
+#, kde-format
 msgid "File \"%1\" is a binary file."
-msgstr "O arquivo \"%1\" não é gravável: %2."
+msgstr "O arquivo \"%1\" é um arquivo binário."
 
 #: plugins/tools/readfile/readfiletoolpluginjob.cpp:67
-#, fuzzy, kde-format
-#| msgid "Directory \"%1\" is empty."
+#, kde-format
 msgid "File \"%1\" is empty."
-msgstr "O diretório \"%1\" está vazio."
+msgstr "O arquivo \"%1\" está vazio."
 
 #: plugins/tools/readfile/readfiletoolpluginjob.cpp:69
 #, kde-format
 msgid "Offset %1 is past the end of \"%2\", which has %3 lines."
-msgstr ""
+msgstr "O deslocamento %1 está além do fim de \"%2\", que possui %3 linhas."
 
 #: plugins/tools/readfile/readfiletoolpluginjob.cpp:74
 #, kde-format
 msgid "[Lines %1 to %2 of %3 shown. Use offset and limit to read other lines.]"
 msgstr ""
+"[Linhas %1 a %2 de %3 exibidas. Use o deslocamento e o limite para ler "
+"outras linhas.]"
 
 #: plugins/tools/readfile/readfiletoolpluginwidget.cpp:12
-#, fuzzy, kde-format
-#| msgctxt "@info:tooltip"
-#| msgid ""
-#| "The model can only edit files in this directory and its subdirectories"
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "The model can only read files in this directory and its subdirectories"
-msgstr ""
-"O modelo só pode editar arquivos neste diretório e em seus subdiretórios"
+msgstr "O modelo só pode ler arquivos neste diretório e em seus subdiretórios"
 
 #: plugins/tools/ripgrep/ripgreptoolplugin.cpp:24
 msgid "The text to search"

@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: kaichat\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-17 01:04+0000\n"
-"PO-Revision-Date: 2026-12-16 11:55+0200\n"
+"PO-Revision-Date: 2026-12-17 19:14+0200\n"
 "Last-Translator: Yuri Chornoivan <yurchor@ukr.net>\n"
 "Language-Team: Ukrainian <trans-uk@lists.fedoraproject.org>\n"
 "Language: uk\n"
@@ -367,10 +367,9 @@ msgid "The text to put in its place"
 msgstr "Текст, який слід записати на його місце"
 
 #: plugins/tools/editfile/editfiletoolplugin.cpp:47
-#, fuzzy, kde-format
-#| msgid "Write File"
+#, kde-format
 msgid "Edit File"
-msgstr "Записати файл"
+msgstr "Редагувати файл"
 
 #: plugins/tools/editfile/editfiletoolplugin.cpp:52
 #, kde-format
@@ -561,84 +560,72 @@ msgstr ""
 "підкаталогах"
 
 #: plugins/tools/readfile/readfiletoolplugin.cpp:23
-#, fuzzy
-#| msgid "The file name, relative to the configured directory"
 msgid "The file name, relative to the configured root directory"
-msgstr "Назва файла, відносно налаштованого каталогу"
+msgstr "Назва файла, відносно налаштованого кореневого каталогу"
 
 #: plugins/tools/readfile/readfiletoolplugin.cpp:29
 msgid "The first line to read, counted from 1. (default is 1)"
-msgstr ""
+msgstr "Перший рядок для читання з відліком від 1. (типове значення — 1)"
 
 #: plugins/tools/readfile/readfiletoolplugin.cpp:36
 msgid "The maximum number of lines to read. (default is 1000)"
-msgstr ""
+msgstr "Максимальна кількість рядків для читання. (типове значення — 1000)"
 
 #: plugins/tools/readfile/readfiletoolplugin.cpp:49
-#, fuzzy, kde-format
-#| msgid "Search File"
+#, kde-format
 msgid "Read File"
-msgstr "Пошук файла"
+msgstr "Читання файла"
 
 #: plugins/tools/readfile/readfiletoolplugin.cpp:54
-#, fuzzy, kde-format
-#| msgid "Use this tool to replace text in a local file"
+#, kde-format
 msgid "Use this tool to read the content of a local text file"
-msgstr "Скористайтеся цим інструментом для заміни тексту у локальному файлі"
+msgstr ""
+"Скористайтеся цим інструментом для читання вмісту локального текстового файла"
 
 #: plugins/tools/readfile/readfiletoolpluginjob.cpp:28
-#, fuzzy, kde-format
-#| msgid "Editing file."
+#, kde-format
 msgid "Reading file."
-msgstr "Редагування файла."
+msgstr "Читання файла."
 
 #: plugins/tools/readfile/readfiletoolpluginjob.cpp:53
-#, fuzzy, kde-format
-#| msgid ""
-#| "Directory \"%1\" is not allowed: it must be an existing directory inside "
-#| "\"%2\"."
+#, kde-format
 msgid "File \"%1\" is not allowed: it must be an existing file inside \"%2\"."
-msgstr ""
-"Не можна використовувати каталог «%1»: каталогом має бути наявний каталог у "
-"«%2»."
+msgstr "Не можна використовувати файл «%1»: файл має зберігатися у «%2»."
 
 #: plugins/tools/readfile/readfiletoolpluginjob.cpp:57
-#, fuzzy, kde-format
-#| msgid "File \"%1\" cannot be read: %2."
+#, kde-format
 msgid "File \"%1\" is too big to be read."
-msgstr "Не вдалося прочитати файл «%1»: %2."
+msgstr "Файл «%1» є надто великим для читання."
 
 #: plugins/tools/readfile/readfiletoolpluginjob.cpp:63
-#, fuzzy, kde-format
-#| msgid "File \"%1\" is not writable: %2."
+#, kde-format
 msgid "File \"%1\" is a binary file."
-msgstr "Файл «%1» непридатний до запису: %2."
+msgstr "Файл «%1» є двійковим файлом."
 
 #: plugins/tools/readfile/readfiletoolpluginjob.cpp:67
-#, fuzzy, kde-format
-#| msgid "Directory \"%1\" is empty."
+#, kde-format
 msgid "File \"%1\" is empty."
-msgstr "Каталог «%1» порожній."
+msgstr "Файл «%1» порожній."
 
 #: plugins/tools/readfile/readfiletoolpluginjob.cpp:69
 #, kde-format
 msgid "Offset %1 is past the end of \"%2\", which has %3 lines."
 msgstr ""
+"Зміщення %1 призводить до переходу за кінець «%2», який складається з %3 "
+"рядків."
 
 #: plugins/tools/readfile/readfiletoolpluginjob.cpp:74
 #, kde-format
 msgid "[Lines %1 to %2 of %3 shown. Use offset and limit to read other lines.]"
 msgstr ""
+"[Показано рядки з %1 до %2 з %3. Скористайтеся зміщенням і обмеженням для "
+"читання інших рядків.]"
 
 #: plugins/tools/readfile/readfiletoolpluginwidget.cpp:12
-#, fuzzy, kde-format
-#| msgctxt "@info:tooltip"
-#| msgid ""
-#| "The model can only edit files in this directory and its subdirectories"
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "The model can only read files in this directory and its subdirectories"
-msgstr ""
-"Модель може редагувати лише файли у цьому каталозі та його підкаталогах"
+msgstr "Модель може читати лише файли у цьому каталозі та його підкаталогах"
 
 #: plugins/tools/ripgrep/ripgreptoolplugin.cpp:24
 msgid "The text to search"

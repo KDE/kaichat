@@ -371,10 +371,9 @@ msgid "The text to put in its place"
 msgstr "Text, který se má zapsat do souboru"
 
 #: plugins/tools/editfile/editfiletoolplugin.cpp:47
-#, fuzzy, kde-format
-#| msgid "Write File"
+#, kde-format
 msgid "Edit File"
-msgstr "Zapsat soubor"
+msgstr "Upravit soubor"
 
 #: plugins/tools/editfile/editfiletoolplugin.cpp:52
 #, fuzzy, kde-format
@@ -443,11 +442,10 @@ msgid "Content saved in \"%1\"."
 msgstr "Aktuální datum je %1"
 
 #: plugins/tools/editfile/editfiletoolpluginwidget.cpp:11
-#, fuzzy, kde-format
-#| msgid "List Directory"
+#, kde-format
 msgctxt "@label:textbox"
 msgid "Directory:"
-msgstr "Výpis adresáře"
+msgstr "Adresář:"
 
 #: plugins/tools/editfile/editfiletoolpluginwidget.cpp:12
 #, fuzzy, kde-format
