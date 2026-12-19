@@ -2,6 +2,7 @@
     "KPlugin": {
         "Description": "This tool plugin allows to read a local file.",
         "Description[ca]": "Aquest connector d'eina permet llegir un fitxer local.",
+        "Description[cs]": "Tento nástrojový modul umožňuje načíst lokální soubor.",
         "Description[es]": "Este complemento permite leer un archivo local.",
         "Description[ka]": "ეს დამატება ლოკალური ფაილის წაკითხვის საშუალებას გაძლევთ.",
         "Description[nl]": "Deze hulpmiddelplug-in biedt u het lezen van een lokaal bestand.",
@@ -14,6 +15,7 @@
         "EnabledByDefault": false,
         "Name": "Read File",
         "Name[ca]": "Llegeix un fitxer",
+        "Name[cs]": "Načíst soubor",
         "Name[es]": "Leer archivo",
         "Name[ka]": "ფაილის წაკითხვა",
         "Name[nl]": "Lees bestand",
