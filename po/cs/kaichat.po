@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: kaichat\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-17 01:04+0000\n"
-"PO-Revision-Date: 2026-12-14 13:33+0100\n"
+"PO-Revision-Date: 2026-12-18 00:10+0100\n"
 "Last-Translator: Libor Filípek <libor.filipek@gmail.com>\n"
 "Language-Team: Czech <kde-i18n-doc@kde.org>\n"
 "Language: cs\n"
@@ -355,20 +355,18 @@ msgid "Current date time is %1"
 msgstr "Aktuální datum a čas je %1"
 
 #: plugins/tools/editfile/editfiletoolplugin.cpp:23
-#, fuzzy
-#| msgid "The file name, relative to the configured output directory"
 msgid "The file name, relative to the configured directory"
-msgstr "Název souboru vzhledem k nastavenému výstupnímu adresáři"
+msgstr "Název souboru vzhledem k nastavenému adresáři"
 
 #: plugins/tools/editfile/editfiletoolplugin.cpp:29
 msgid "The exact text to replace, it must occur exactly once in the file"
 msgstr ""
+"Přesný text, který má být nahrazen; v souboru se musí vyskytovat přesně "
+"jednou"
 
 #: plugins/tools/editfile/editfiletoolplugin.cpp:35
-#, fuzzy
-#| msgid "The text to write in the file"
 msgid "The text to put in its place"
-msgstr "Text, který se má zapsat do souboru"
+msgstr "Text, který se má vložit na toto místo"
 
 #: plugins/tools/editfile/editfiletoolplugin.cpp:47
 #, kde-format
@@ -376,16 +374,14 @@ msgid "Edit File"
 msgstr "Upravit soubor"
 
 #: plugins/tools/editfile/editfiletoolplugin.cpp:52
-#, fuzzy, kde-format
-#| msgid "Use this tool to write text in a local file"
+#, kde-format
 msgid "Use this tool to replace text in a local file"
-msgstr "Tento nástroj použijte k zápisu textu do lokálního souboru"
+msgstr "Tento nástroj použijte k nahrazení textu v místním souboru"
 
 #: plugins/tools/editfile/editfiletoolpluginjob.cpp:30
-#, fuzzy, kde-format
-#| msgid "Writing file."
+#, kde-format
 msgid "Editing file."
-msgstr "Zápis do souboru."
+msgstr "Upravuje se soubor."
 
 #: plugins/tools/editfile/editfiletoolpluginjob.cpp:49
 #: plugins/tools/writefile/writefiletoolpluginjob.cpp:46
@@ -394,52 +390,49 @@ msgid "File \"%1\" is not allowed: it must be inside \"%2\"."
 msgstr "Soubor \"%1\" není povolen: musí se nacházet uvnitř \"%2\"."
 
 #: plugins/tools/editfile/editfiletoolpluginjob.cpp:51
-#, fuzzy, kde-format
-#| msgid "The text to search"
+#, kde-format
 msgid "The text to replace is empty."
-msgstr "Text k vyhledání"
+msgstr "Text k nahrazení je prázdný."
 
 #: plugins/tools/editfile/editfiletoolpluginjob.cpp:55
 #: plugins/tools/readfile/readfiletoolpluginjob.cpp:59
 #, kde-format
 msgid "File \"%1\" cannot be read: %2."
-msgstr ""
+msgstr "Soubor \"%1\" nelze načíst: %2."
 
 #: plugins/tools/editfile/editfiletoolpluginjob.cpp:62
 #, kde-format
 msgid "The text to replace was not found in \"%1\"."
-msgstr ""
+msgstr "Text k nahrazení nebyl v souboru \"%1\" nalezen."
 
 #: plugins/tools/editfile/editfiletoolpluginjob.cpp:64
 #, kde-format
 msgid "The text to replace is not unique in \"%1\": add more context."
-msgstr ""
+msgstr "Text k nahrazení není v \"%1\" unikátní: uveďte více kontextu."
 
 #: plugins/tools/editfile/editfiletoolpluginjob.cpp:69
 #: plugins/tools/writefile/writefiletoolpluginjob.cpp:53
-#, fuzzy, kde-format
-#| msgid "File \"%1\" is not allowed: it must be inside \"%2\"."
+#, kde-format
 msgid "File \"%1\" is not writable: %2."
-msgstr "Soubor \"%1\" není povolen: musí se nacházet uvnitř \"%2\"."
+msgstr "Soubor \"%1\" není zapisovatelný: %2."
 
 #: plugins/tools/editfile/editfiletoolpluginjob.cpp:71
 #: plugins/tools/writefile/writefiletoolpluginjob.cpp:57
 #, kde-format
 msgid "Could not write all data to file."
-msgstr ""
+msgstr "Nepodařilo se zapsat všechna data do souboru."
 
 #: plugins/tools/editfile/editfiletoolpluginjob.cpp:73
 #: plugins/tools/writefile/writefiletoolpluginjob.cpp:60
 #, kde-format
 msgid "Could not finalize the file."
-msgstr ""
+msgstr "Soubor se nepodařilo dokončit."
 
 #: plugins/tools/editfile/editfiletoolpluginjob.cpp:75
 #: plugins/tools/writefile/writefiletoolpluginjob.cpp:62
-#, fuzzy, kde-format
-#| msgid "Current date is %1"
+#, kde-format
 msgid "Content saved in \"%1\"."
-msgstr "Aktuální datum je %1"
+msgstr "Obsah byl uložen do \"%1\"."
 
 #: plugins/tools/editfile/editfiletoolpluginwidget.cpp:11
 #, kde-format
@@ -448,35 +441,31 @@ msgid "Directory:"
 msgstr "Adresář:"
 
 #: plugins/tools/editfile/editfiletoolpluginwidget.cpp:12
-#, fuzzy, kde-format
-#| msgctxt "@info:tooltip"
-#| msgid ""
-#| "The model can only list files in this directory and its subdirectories"
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "The model can only edit files in this directory and its subdirectories"
 msgstr ""
-"Model může zobrazit pouze soubory v tomto adresáři a jeho podadresářích"
+"Model může upravovat pouze soubory v tomto adresáři a jeho podadresářích"
 
 #: plugins/tools/executeshellcommand/executeshellcommandtoolplugin.cpp:23
-#, fuzzy
-#| msgid "The file name, relative to the configured output directory"
 msgid "The shell command to execute, run in the configured working directory"
-msgstr "Název souboru vzhledem k nastavenému výstupnímu adresáři"
+msgstr "Příkaz shellu, který se má spustit v nastaveném pracovním adresáři"
 
 #: plugins/tools/executeshellcommand/executeshellcommandtoolplugin.cpp:35
 #, kde-format
 msgid "Execute Shell Command"
-msgstr ""
+msgstr "Spustit příkaz shellu"
 
 #: plugins/tools/executeshellcommand/executeshellcommandtoolplugin.cpp:40
 #, kde-format
 msgid "Use this tool to execute a shell command and get its output"
 msgstr ""
+"Tento nástroj slouží k provedení příkazu v shellu a získání jeho výstupu"
 
 #: plugins/tools/executeshellcommand/executeshellcommandtoolpluginjob.cpp:28
 #, kde-format
 msgid "Executing shell command."
-msgstr ""
+msgstr "Spouštění příkazu shellu."
 
 #: plugins/tools/executeshellcommand/executeshellcommandtoolpluginjob.cpp:47
 #: plugins/tools/ripgrep/ripgreptoolpluginjob.cpp:90
@@ -491,10 +480,9 @@ msgid "No match found."
 msgstr "Nebyla nalezena žádná shoda."
 
 #: plugins/tools/executeshellcommand/executeshellcommandtoolpluginjob.cpp:55
-#, fuzzy, kde-format
-#| msgid "Search failed: %1"
+#, kde-format
 msgid "Execute command failed: %1"
-msgstr "Vyhledávání selhalo: %1"
+msgstr "Spuštění příkazu selhalo: %1"
 
 #: plugins/tools/executeshellcommand/executeshellcommandtoolpluginjob.cpp:68
 #: plugins/tools/ripgrep/ripgreptoolpluginjob.cpp:111
@@ -503,18 +491,16 @@ msgid "Impossible to start."
 msgstr "Nelze spustit."
 
 #: plugins/tools/executeshellcommand/executeshellcommandtoolpluginwidget.cpp:11
-#, fuzzy, kde-format
-#| msgctxt "@label:textbox"
-#| msgid "Root directory:"
+#, kde-format
 msgctxt "@label:textbox"
 msgid "Working directory:"
-msgstr "Kořenový adresář:"
+msgstr "Pracovní adresář:"
 
 #: plugins/tools/executeshellcommand/executeshellcommandtoolpluginwidget.cpp:12
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "The shell commands are executed in this directory"
-msgstr ""
+msgstr "Příkazy v shellu se provádějí v tomto adresáři"
 
 #: plugins/tools/listdir/listdirtoolplugin.cpp:23
 msgid ""
@@ -572,84 +558,72 @@ msgstr ""
 "Model může zobrazit pouze soubory v tomto adresáři a jeho podadresářích"
 
 #: plugins/tools/readfile/readfiletoolplugin.cpp:23
-#, fuzzy
-#| msgid "The file name, relative to the configured output directory"
 msgid "The file name, relative to the configured root directory"
-msgstr "Název souboru vzhledem k nastavenému výstupnímu adresáři"
+msgstr "Název souboru vzhledem k nastavenému kořenovému adresáři"
 
 #: plugins/tools/readfile/readfiletoolplugin.cpp:29
 msgid "The first line to read, counted from 1. (default is 1)"
-msgstr ""
+msgstr "První řádek, který se má načíst, počítáno od 1. (výchozí hodnota je 1)"
 
 #: plugins/tools/readfile/readfiletoolplugin.cpp:36
 msgid "The maximum number of lines to read. (default is 1000)"
-msgstr ""
+msgstr "Maximální počet řádků, které se mají načíst. (výchozí hodnota je 1000)"
 
 #: plugins/tools/readfile/readfiletoolplugin.cpp:49
-#, fuzzy, kde-format
-#| msgid "Search File"
+#, kde-format
 msgid "Read File"
-msgstr "Hledat soubor"
+msgstr "Načíst soubor"
 
 #: plugins/tools/readfile/readfiletoolplugin.cpp:54
-#, fuzzy, kde-format
-#| msgid "Use this tool to write text in a local file"
+#, kde-format
 msgid "Use this tool to read the content of a local text file"
-msgstr "Tento nástroj použijte k zápisu textu do lokálního souboru"
+msgstr "Tento nástroj použijte k načtení obsahu lokálního textového souboru"
 
 #: plugins/tools/readfile/readfiletoolpluginjob.cpp:28
-#, fuzzy, kde-format
-#| msgid "Writing file."
+#, kde-format
 msgid "Reading file."
-msgstr "Zápis do souboru."
+msgstr "Načítání souboru."
 
 #: plugins/tools/readfile/readfiletoolpluginjob.cpp:53
-#, fuzzy, kde-format
-#| msgid ""
-#| "Directory \"%1\" is not allowed: it must be an existing directory inside "
-#| "\"%2\"."
+#, kde-format
 msgid "File \"%1\" is not allowed: it must be an existing file inside \"%2\"."
 msgstr ""
-"Adresář \"%1\" není povolen: musí se jednat o existující adresář v rámci "
-"adresáře \"%2\"."
+"Soubor \"%1\" není povolen: musí se jednat o existující soubor v adresáři "
+"\"%2\"."
 
 #: plugins/tools/readfile/readfiletoolpluginjob.cpp:57
-#, fuzzy, kde-format
-#| msgid "File \"%1\" is not allowed: it must be inside \"%2\"."
+#, kde-format
 msgid "File \"%1\" is too big to be read."
-msgstr "Soubor \"%1\" není povolen: musí se nacházet uvnitř \"%2\"."
+msgstr "Soubor \"%1\" je k načtení příliš velký."
 
 #: plugins/tools/readfile/readfiletoolpluginjob.cpp:63
-#, fuzzy, kde-format
-#| msgid "File \"%1\" is not allowed: it must be inside \"%2\"."
+#, kde-format
 msgid "File \"%1\" is a binary file."
-msgstr "Soubor \"%1\" není povolen: musí se nacházet uvnitř \"%2\"."
+msgstr "Soubor \"%1\" je binární soubor."
 
 #: plugins/tools/readfile/readfiletoolpluginjob.cpp:67
-#, fuzzy, kde-format
-#| msgid "Directory \"%1\" is empty."
+#, kde-format
 msgid "File \"%1\" is empty."
-msgstr "Adresář \"%1\" je prázdný."
+msgstr "Soubor \"%1\" je prázdný."
 
 #: plugins/tools/readfile/readfiletoolpluginjob.cpp:69
 #, kde-format
 msgid "Offset %1 is past the end of \"%2\", which has %3 lines."
-msgstr ""
+msgstr "Posun %1 přesahuje konec souboru \"%2\", který obsahuje %3 řádků."
 
 #: plugins/tools/readfile/readfiletoolpluginjob.cpp:74
 #, kde-format
 msgid "[Lines %1 to %2 of %3 shown. Use offset and limit to read other lines.]"
 msgstr ""
+"[Zobrazeny řádky %1 až %2 z %3. Chcete-li načíst další řádky, použijte posun "
+"a omezení.]"
 
 #: plugins/tools/readfile/readfiletoolpluginwidget.cpp:12
-#, fuzzy, kde-format
-#| msgctxt "@info:tooltip"
-#| msgid ""
-#| "The model can only list files in this directory and its subdirectories"
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "The model can only read files in this directory and its subdirectories"
 msgstr ""
-"Model může zobrazit pouze soubory v tomto adresáři a jeho podadresářích"
+"Model dokáže načítat pouze soubory v tomto adresáři a jeho podadresářích"
 
 #: plugins/tools/ripgrep/ripgreptoolplugin.cpp:24
 msgid "The text to search"
@@ -664,6 +638,8 @@ msgstr ""
 #: plugins/tools/ripgrep/ripgreptoolplugin.cpp:36
 msgid "Execute the search case sensitively. (default is true)"
 msgstr ""
+"Provést vyhledávání s rozlišováním velkých a malých písmen. (výchozí "
+"nastavení je true)"
 
 #: plugins/tools/ripgrep/ripgreptoolplugin.cpp:49
 #, kde-format
@@ -725,17 +701,18 @@ msgstr "Vyhledávání souborů."
 #: plugins/tools/searchfile/searchfiletoolpluginjob.cpp:43
 #, kde-format
 msgid "No search pattern given."
-msgstr ""
+msgstr "Není zadán žádný vyhledávací vzor."
 
 #: plugins/tools/searchfile/searchfiletoolpluginjob.cpp:61
 #, kde-format
 msgid "No file matching \"%1\" found in \"%2\"."
-msgstr ""
+msgstr "V \"%2\" nebyl nalezen žádný soubor odpovídající výrazu \"%1\"."
 
 #: plugins/tools/searchfile/searchfiletoolpluginjob.cpp:65
 #, kde-format
 msgid "Only the first %1 results are shown: use a more precise pattern."
 msgstr ""
+"Zobrazují se pouze první %1 výsledky: zadejte přesnější vyhledávací vzor."
 
 #: plugins/tools/writefile/writefiletoolplugin.cpp:23
 msgid "The file name, relative to the configured output directory"
@@ -763,7 +740,7 @@ msgstr "Zápis do souboru."
 #: plugins/tools/writefile/writefiletoolpluginjob.cpp:49
 #, kde-format
 msgid "File \"%1\" already exists."
-msgstr ""
+msgstr "Soubor \"%1\" již existuje."
 
 #: plugins/tools/writefile/writefiletoolpluginwidget.cpp:11
 #, kde-format
