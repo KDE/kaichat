@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: kaichat\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-17 01:04+0000\n"
-"PO-Revision-Date: 2026-12-17 10:48+0400\n"
+"PO-Revision-Date: 2026-12-19 08:20+0400\n"
 "Last-Translator: Zayed Al-Saidi <zayed.alsaidi@gmail.com>\n"
 "Language-Team: ar\n"
 "Language: ar\n"
@@ -356,33 +356,30 @@ msgstr "الوقت والتاريخ الحالي هو %1"
 
 #: plugins/tools/editfile/editfiletoolplugin.cpp:23
 msgid "The file name, relative to the configured directory"
-msgstr ""
+msgstr "اسم الملف، نسبةً إلى الدليل المضبوط"
 
 #: plugins/tools/editfile/editfiletoolplugin.cpp:29
 msgid "The exact text to replace, it must occur exactly once in the file"
-msgstr ""
+msgstr "النص الدقيق المراد استبداله، يجب أن يظهر مرة واحدة بالضبط في الملف"
 
 #: plugins/tools/editfile/editfiletoolplugin.cpp:35
-#, fuzzy
-#| msgid "Text to Speech"
 msgid "The text to put in its place"
-msgstr "تحويل النص إلى كلام"
+msgstr "النص المراد وضعه مكانه"
 
 #: plugins/tools/editfile/editfiletoolplugin.cpp:47
 #, kde-format
 msgid "Edit File"
-msgstr ""
+msgstr "تحرير الملف"
 
 #: plugins/tools/editfile/editfiletoolplugin.cpp:52
-#, fuzzy, kde-format
-#| msgid "Use this tool to get current date time"
+#, kde-format
 msgid "Use this tool to replace text in a local file"
-msgstr "اِستخدم هذه الأداة لِجلب الوقت والتاريخ الحالي"
+msgstr "استخدم هذه الأداة لاستبدال النص في ملف محلي"
 
 #: plugins/tools/editfile/editfiletoolpluginjob.cpp:30
 #, kde-format
 msgid "Editing file."
-msgstr ""
+msgstr "تحرير الملف."
 
 #: plugins/tools/editfile/editfiletoolpluginjob.cpp:49
 #: plugins/tools/writefile/writefiletoolpluginjob.cpp:46
@@ -391,82 +388,80 @@ msgid "File \"%1\" is not allowed: it must be inside \"%2\"."
 msgstr "الملف \"%1\" غير مسموح به: يجب أن يكون داخل \"%2\"."
 
 #: plugins/tools/editfile/editfiletoolpluginjob.cpp:51
-#, fuzzy, kde-format
-#| msgid "Text to Speech"
+#, kde-format
 msgid "The text to replace is empty."
-msgstr "تحويل النص إلى كلام"
+msgstr "النص المراد استبداله فارغ."
 
 #: plugins/tools/editfile/editfiletoolpluginjob.cpp:55
 #: plugins/tools/readfile/readfiletoolpluginjob.cpp:59
 #, kde-format
 msgid "File \"%1\" cannot be read: %2."
-msgstr ""
+msgstr "تعذّرت قراءة الملف \"%1\": %2."
 
 #: plugins/tools/editfile/editfiletoolpluginjob.cpp:62
 #, kde-format
 msgid "The text to replace was not found in \"%1\"."
-msgstr ""
+msgstr "لم يُعثر على النص المراد استبداله في \"%1\"."
 
 #: plugins/tools/editfile/editfiletoolpluginjob.cpp:64
 #, kde-format
 msgid "The text to replace is not unique in \"%1\": add more context."
-msgstr ""
+msgstr "النص المراد استبداله ليس فريدًا في \"%1\": أضف سياقًا أكثر."
 
 #: plugins/tools/editfile/editfiletoolpluginjob.cpp:69
 #: plugins/tools/writefile/writefiletoolpluginjob.cpp:53
 #, kde-format
 msgid "File \"%1\" is not writable: %2."
-msgstr ""
+msgstr "الملف \"%1\" غير قابل للكتابة: %2."
 
 #: plugins/tools/editfile/editfiletoolpluginjob.cpp:71
 #: plugins/tools/writefile/writefiletoolpluginjob.cpp:57
 #, kde-format
 msgid "Could not write all data to file."
-msgstr ""
+msgstr "تعذّرت كتابة كل البيانات إلى الملف."
 
 #: plugins/tools/editfile/editfiletoolpluginjob.cpp:73
 #: plugins/tools/writefile/writefiletoolpluginjob.cpp:60
 #, kde-format
 msgid "Could not finalize the file."
-msgstr ""
+msgstr "تعذّر إنهاء الملف."
 
 #: plugins/tools/editfile/editfiletoolpluginjob.cpp:75
 #: plugins/tools/writefile/writefiletoolpluginjob.cpp:62
-#, fuzzy, kde-format
-#| msgid "Current date is %1"
+#, kde-format
 msgid "Content saved in \"%1\"."
-msgstr "التاريخ الحالي هو %1"
+msgstr "حُفظ المحتوى في \"%1\"."
 
 #: plugins/tools/editfile/editfiletoolpluginwidget.cpp:11
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Directory:"
-msgstr ""
+msgstr "الدليل:"
 
 #: plugins/tools/editfile/editfiletoolpluginwidget.cpp:12
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "The model can only edit files in this directory and its subdirectories"
-msgstr ""
+msgstr "لا يستطيع النموذج تحرير الملفات إلا في هذا الدليل وأدلته الفرعية"
 
 #: plugins/tools/executeshellcommand/executeshellcommandtoolplugin.cpp:23
 msgid "The shell command to execute, run in the configured working directory"
-msgstr ""
+msgstr "أمر الصدفة المراد تنفيذه، يُشغَّل في دليل العمل المضبوط"
 
 #: plugins/tools/executeshellcommand/executeshellcommandtoolplugin.cpp:35
 #, kde-format
 msgid "Execute Shell Command"
-msgstr ""
+msgstr "تنفيذ أمر صدفة"
 
 #: plugins/tools/executeshellcommand/executeshellcommandtoolplugin.cpp:40
 #, kde-format
 msgid "Use this tool to execute a shell command and get its output"
-msgstr ""
+msgstr "استخدم هذه الأداة لتنفيذ أمر صدفة والحصول على مخرجاته"
 
 #: plugins/tools/executeshellcommand/executeshellcommandtoolpluginjob.cpp:28
 #, kde-format
 msgid "Executing shell command."
-msgstr ""
+msgstr "تنفيذ أمر الصدفة."
 
 #: plugins/tools/executeshellcommand/executeshellcommandtoolpluginjob.cpp:47
 #: plugins/tools/ripgrep/ripgreptoolpluginjob.cpp:90
@@ -483,7 +478,7 @@ msgstr "لم يُعثر على تطابق."
 #: plugins/tools/executeshellcommand/executeshellcommandtoolpluginjob.cpp:55
 #, kde-format
 msgid "Execute command failed: %1"
-msgstr ""
+msgstr "فشل تنفيذ الأمر: %1"
 
 #: plugins/tools/executeshellcommand/executeshellcommandtoolpluginjob.cpp:68
 #: plugins/tools/ripgrep/ripgreptoolpluginjob.cpp:111
@@ -495,13 +490,13 @@ msgstr "تعذّر البدء."
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Working directory:"
-msgstr ""
+msgstr "دليل العمل:"
 
 #: plugins/tools/executeshellcommand/executeshellcommandtoolpluginwidget.cpp:12
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "The shell commands are executed in this directory"
-msgstr ""
+msgstr "تُنفَّذ أوامر الصدفة في هذا الدليل"
 
 #: plugins/tools/listdir/listdirtoolplugin.cpp:23
 msgid ""
@@ -556,67 +551,67 @@ msgstr "يمكن للنموذج سرد الملفات في هذا الدليل �
 
 #: plugins/tools/readfile/readfiletoolplugin.cpp:23
 msgid "The file name, relative to the configured root directory"
-msgstr ""
+msgstr "اسم الملف، نسبةً إلى الدليل الجذر المضبوط"
 
 #: plugins/tools/readfile/readfiletoolplugin.cpp:29
 msgid "The first line to read, counted from 1. (default is 1)"
-msgstr ""
+msgstr "أول سطر يُقرأ، محسوبًا من 1. (المبدئي هو 1)"
 
 #: plugins/tools/readfile/readfiletoolplugin.cpp:36
 msgid "The maximum number of lines to read. (default is 1000)"
-msgstr ""
+msgstr "أقصى عدد من الأسطر يُقرأ. (المبدئي هو 1000)"
 
 #: plugins/tools/readfile/readfiletoolplugin.cpp:49
 #, kde-format
 msgid "Read File"
-msgstr ""
+msgstr "قراءة الملف"
 
 #: plugins/tools/readfile/readfiletoolplugin.cpp:54
-#, fuzzy, kde-format
-#| msgid "Use this tool to get current date time"
+#, kde-format
 msgid "Use this tool to read the content of a local text file"
-msgstr "اِستخدم هذه الأداة لِجلب الوقت والتاريخ الحالي"
+msgstr "استخدم هذه الأداة لقراءة محتوى ملف نصي محلي"
 
 #: plugins/tools/readfile/readfiletoolpluginjob.cpp:28
 #, kde-format
 msgid "Reading file."
-msgstr ""
+msgstr "قراءة الملف."
 
 #: plugins/tools/readfile/readfiletoolpluginjob.cpp:53
 #, kde-format
 msgid "File \"%1\" is not allowed: it must be an existing file inside \"%2\"."
-msgstr ""
+msgstr "الملف \"%1\" غير مسموح به: يجب أن يكون ملفًا موجودًا داخل \"%2\"."
 
 #: plugins/tools/readfile/readfiletoolpluginjob.cpp:57
 #, kde-format
 msgid "File \"%1\" is too big to be read."
-msgstr ""
+msgstr "الملف \"%1\" كبير جدًا بحيث لا يمكن قراءته."
 
 #: plugins/tools/readfile/readfiletoolpluginjob.cpp:63
 #, kde-format
 msgid "File \"%1\" is a binary file."
-msgstr ""
+msgstr "الملف \"%1\" ملف ثنائي."
 
 #: plugins/tools/readfile/readfiletoolpluginjob.cpp:67
 #, kde-format
 msgid "File \"%1\" is empty."
-msgstr ""
+msgstr "الملف \"%1\" فارغ."
 
 #: plugins/tools/readfile/readfiletoolpluginjob.cpp:69
 #, kde-format
 msgid "Offset %1 is past the end of \"%2\", which has %3 lines."
-msgstr ""
+msgstr "الإزاحة %1 تتجاوز نهاية \"%2\"، الذي يحتوي على %3 أسطر."
 
 #: plugins/tools/readfile/readfiletoolpluginjob.cpp:74
 #, kde-format
 msgid "[Lines %1 to %2 of %3 shown. Use offset and limit to read other lines.]"
 msgstr ""
+"[الأسطر %1 إلى %2 من %3 معروضة. استخدم الإزاحة والحد لقراءة أسطر أخرى.]"
 
 #: plugins/tools/readfile/readfiletoolpluginwidget.cpp:12
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "The model can only read files in this directory and its subdirectories"
-msgstr ""
+msgstr "يمكن للنموذج قراءة الملفات في هذا الدليل وأدلته الفرعية فقط"
 
 #: plugins/tools/ripgrep/ripgreptoolplugin.cpp:24
 msgid "The text to search"
@@ -628,7 +623,7 @@ msgstr "الدليل الذي سيُبحث فيه (المبدئي: الدليل 
 
 #: plugins/tools/ripgrep/ripgreptoolplugin.cpp:36
 msgid "Execute the search case sensitively. (default is true)"
-msgstr ""
+msgstr "نفّذ البحث مع مراعاة حالة الأحرف. (المبدئي هو true)"
 
 #: plugins/tools/ripgrep/ripgreptoolplugin.cpp:49
 #, kde-format
@@ -688,17 +683,17 @@ msgstr "البحث عن الملفات."
 #: plugins/tools/searchfile/searchfiletoolpluginjob.cpp:43
 #, kde-format
 msgid "No search pattern given."
-msgstr ""
+msgstr "لم يُعطَ نمط بحث."
 
 #: plugins/tools/searchfile/searchfiletoolpluginjob.cpp:61
 #, kde-format
 msgid "No file matching \"%1\" found in \"%2\"."
-msgstr ""
+msgstr "لم يُعثر على ملف يطابق \"%1\" في \"%2\"."
 
 #: plugins/tools/searchfile/searchfiletoolpluginjob.cpp:65
 #, kde-format
 msgid "Only the first %1 results are shown: use a more precise pattern."
-msgstr ""
+msgstr "تُعرض أول %1 نتائج فقط: استخدم نمطًا أكثر دقة."
 
 #: plugins/tools/writefile/writefiletoolplugin.cpp:23
 msgid "The file name, relative to the configured output directory"
@@ -726,7 +721,7 @@ msgstr "كتابة الملف."
 #: plugins/tools/writefile/writefiletoolpluginjob.cpp:49
 #, kde-format
 msgid "File \"%1\" already exists."
-msgstr ""
+msgstr "الملف \"%1\" موجود بالفعل."
 
 #: plugins/tools/writefile/writefiletoolpluginwidget.cpp:11
 #, kde-format
