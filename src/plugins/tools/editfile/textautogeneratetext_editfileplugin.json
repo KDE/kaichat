@@ -1,6 +1,7 @@
 {
     "KPlugin": {
         "Description": "This tool plugin allows to replace text in a local file.",
+        "Description[ar]": "يتيح ملحق الأداة هذا استبدال النص في ملف محلي.",
         "Description[ca]": "Aquest connector d'eina permet substituir text en un fitxer local.",
         "Description[cs]": "Tento nástrojový modul umožňuje nahradit text v lokálním souboru.",
         "Description[es]": "Este complemento permite sustituir texto en un archivo local.",
@@ -14,6 +15,7 @@
         "Description[zh_CN]": "此工具插件可替换本地文件中的文本。",
         "EnabledByDefault": false,
         "Name": "Edit File",
+        "Name[ar]": "تحرير ملف",
         "Name[ca]": "Edita un fitxer",
         "Name[cs]": "Upravit soubor",
         "Name[es]": "Editar archivo",

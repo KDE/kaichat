@@ -1,6 +1,7 @@
 {
     "KPlugin": {
         "Description": "This tool plugin allows to execute a shell command.",
+        "Description[ar]": "يتيح ملحق الأداة هذا تنفيذ أمر صدفة.",
         "Description[ca]": "Aquest connector d'eina permet executar una ordre de l'intèrpret d'ordres.",
         "Description[cs]": "Tento nástrojový modul umožňuje spustit příkaz v shellu.",
         "Description[es]": "Este complemento permite ejecutar órdenes del intérprete.",
@@ -14,6 +15,7 @@
         "Description[zh_CN]": "此工具插件可执行 shell 命令。",
         "EnabledByDefault": false,
         "Name": "Execute Shell Command",
+        "Name[ar]": "تنفيذ أمر صدفة",
         "Name[ca]": "Executa una ordre de l'intèrpret d'ordres",
         "Name[cs]": "Spustit příkaz shellu",
         "Name[es]": "Ejecutar orden del intérprete",
