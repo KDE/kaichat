@@ -1,0 +1,1284 @@
+# Latvian translation for kaichat.
+# This file is distributed under the same license as the kaichat package.
+# Rihards Priedītis <rprieditis@gmail.com>, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: kaichat\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-12-17 01:04+0000\n"
+"PO-Revision-Date: 2026-12-20 13:07+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
+"Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
+"Language: lv\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n != 0 ? 1 : "
+"2);\n"
+"X-Generator: Poedit 3.10\n"
+
+#, kde-format
+msgctxt "NAME OF TRANSLATORS"
+msgid "Your names"
+msgstr "Rihards Priedītis"
+
+#, kde-format
+msgctxt "EMAIL OF TRANSLATORS"
+msgid "Your emails"
+msgstr "rprieditis@gmail.com"
+
+#: apps/main.cpp:77
+#, kde-format
+msgid "Copyright © 2025-2026 Laurent Montel"
+msgstr "Autortiesības © 2025–2026 Laurent Montel"
+
+#: apps/main.cpp:81
+#, kde-format
+msgctxt "@info:credit"
+msgid "Laurent Montel"
+msgstr "Laurent Montel"
+
+#: apps/main.cpp:81
+#, kde-format
+msgid "Maintainer"
+msgstr "Uzturētājs"
+
+#: apps/main.cpp:109
+#, kde-format
+msgid "The following instances are available:"
+msgstr "Pieejamas šādas instances:"
+
+#: apps/main.cpp:123
+#, kde-format
+msgid "List of Chats:"
+msgstr "Tērzēšanu saraksts:"
+
+#: apps/main.cpp:137
+#, kde-format
+msgid "Plugins:"
+msgstr "Spraudņi:"
+
+#: core/kaichatcommandlineparser.cpp:24
+#, kde-format
+msgctxt "@info:shell"
+msgid "Return lists of instances"
+msgstr "Atgriezt instanču sarakstu"
+
+#: core/kaichatcommandlineparser.cpp:26
+#, kde-format
+msgctxt "@info:shell"
+msgid "Create new chat"
+msgstr "Izveidot jaunu tērzēšanu"
+
+#: core/kaichatcommandlineparser.cpp:26
+#, kde-format
+msgid "New Chat Title"
+msgstr "Jaunās tērzēšanas virsraksts"
+
+#: core/kaichatcommandlineparser.cpp:28
+#, kde-format
+msgctxt "@info:shell"
+msgid "Create new ephemeral chat"
+msgstr "Izveidot jaunu īslaicīgu tērzēšanu"
+
+#: core/kaichatcommandlineparser.cpp:29
+#, kde-format
+msgid "New Ephemeral Chat"
+msgstr "Jauna īslaicīga tērzēšana"
+
+#: core/kaichatcommandlineparser.cpp:30
+#, kde-format
+msgctxt "@info:shell"
+msgid "Open Quick Ask"
+msgstr "Atvērt ātro jautājumu"
+
+#: core/kaichatcommandlineparser.cpp:32
+#, kde-format
+msgctxt "@info:shell"
+msgid "Switch to Chat"
+msgstr "Pārslēgties uz tērzēšanu"
+
+#: core/kaichatcommandlineparser.cpp:32
+#, kde-format
+msgid "Chat Name"
+msgstr "Tērzēšanas nosaukums"
+
+#: core/kaichatcommandlineparser.cpp:34
+#, kde-format
+msgctxt "@info:shell"
+msgid "Switch to Chat from identifier"
+msgstr "Pārslēgties uz tērzēšanu pēc identifikatora"
+
+#: core/kaichatcommandlineparser.cpp:35
+#, kde-format
+msgid "Chat Identifier"
+msgstr "Tērzēšanas identifikators"
+
+#: core/kaichatcommandlineparser.cpp:37
+#, kde-format
+msgctxt "@info:shell"
+msgid "Ask Message"
+msgstr "Uzdot jautājumu"
+
+#: core/kaichatcommandlineparser.cpp:37
+#, kde-format
+msgid "Message"
+msgstr "Ziņa"
+
+#: core/kaichatcommandlineparser.cpp:41
+#, kde-format
+msgctxt "@info:shell"
+msgid ""
+"Ask a predefined question (summarize, explain-code, translate, fix-text). "
+"Placed before the message when one is given"
+msgstr ""
+"Uzdot iepriekš definētu jautājumu (summarize, explain-code, translate, fix-"
+"text). Ja ir dota ziņa, tiek novietots pirms tās"
+
+#: core/kaichatcommandlineparser.cpp:42
+#, kde-format
+msgid "Prompt Name"
+msgstr "Uzvednes nosaukums"
+
+#: core/kaichatcommandlineparser.cpp:46
+#, kde-format
+msgctxt "@info:shell"
+msgid "Return lists of chats"
+msgstr "Atgriezt tērzēšanu sarakstu"
+
+#: core/kaichatcommandlineparser.cpp:47
+#, kde-format
+msgctxt "@info:shell"
+msgid "Activate Debug Mode"
+msgstr "Aktivizēt atkļūdošanas režīmu"
+
+#: core/kaichatcommandlineparser.cpp:49
+#, kde-format
+msgctxt "@info:shell"
+msgid "Add an attachment. This can be repeated"
+msgstr "Pievienot pielikumu. To var atkārtot"
+
+#: core/kaichatcommandlineparser.cpp:50
+#, kde-format
+msgid "Attachment Url"
+msgstr "Pielikuma URL"
+
+#: core/kaichatcommandlineparser.cpp:52
+#, kde-format
+msgctxt "@info:shell"
+msgid "Define tool used. This can be repeated"
+msgstr "Norādīt izmantoto rīku. To var atkārtot"
+
+#: core/kaichatcommandlineparser.cpp:53
+#, kde-format
+msgid "Tool Name"
+msgstr "Rīka nosaukums"
+
+#: core/kaichatcommandlineparser.cpp:54
+#, kde-format
+msgctxt "@info:shell"
+msgid "Return plugins info"
+msgstr "Atgriezt spraudņu informāciju"
+
+#: core/kaichatcommandlineparser.cpp:56
+#, kde-format
+msgctxt "@info:shell"
+msgid "Lists the available options for user feedback"
+msgstr "Uzskaita pieejamās lietotāju atsauksmju opcijas"
+
+#: core/kaichatcommandlineparser.cpp:58
+#, kde-format
+msgctxt "@info:shell"
+msgid "Import Chat"
+msgstr "Importēt tērzēšanu"
+
+#: core/kaichatcommandlineparser.cpp:58
+#, kde-format
+msgid "Import"
+msgstr "Importēt"
+
+#: core/kaichatcommandlineparser.cpp:60
+#, kde-format
+msgctxt "@info:shell"
+msgid "Start Ollama program"
+msgstr "Palaist programmu Ollama"
+
+#: core/kaichatcommandlineparser.cpp:65
+#, kde-format
+msgctxt "@info:shell"
+msgid "Replace an existing instance."
+msgstr "Aizstāt esošu instanci."
+
+#: core/kaichatcommandlineparser.cpp:67
+#, kde-format
+msgctxt "@info:shell"
+msgid "Chat file to import"
+msgstr "Importējamā tērzēšanas datne"
+
+#: core/kaichatcommandlineparser.cpp:120
+#, kde-format
+msgctxt "@info Question sent to the AI model"
+msgid "Summarize this document."
+msgstr "Apkopo šo dokumentu."
+
+#: core/kaichatcommandlineparser.cpp:122
+#, kde-format
+msgctxt "@info Question sent to the AI model"
+msgid "Explain what this code does."
+msgstr "Paskaidro, ko dara šis kods."
+
+#: core/kaichatcommandlineparser.cpp:125
+#, kde-format
+msgctxt "@info Question sent to the AI model, %1 is a language name"
+msgid "Translate this text into %1."
+msgstr "Pārtulko šo tekstu valodā: %1."
+
+#: core/kaichatcommandlineparser.cpp:128
+#, kde-format
+msgctxt "@info Question sent to the AI model"
+msgid "Correct the spelling and grammar of this text."
+msgstr "Izlabo šī teksta pareizrakstību un gramatiku."
+
+#: core/kaichatexportchatasmarkdownjob.cpp:23
+#, kde-format
+msgid "Markdown"
+msgstr "Markdown"
+
+#: core/kaichatexportchatasmarkdownjob.cpp:37
+#: core/kaichatexportchataspdfjob.cpp:60 core/kaichatexportchatastextjob.cpp:38
+#, kde-format
+msgid "User"
+msgstr "Lietotājs"
+
+#: core/kaichatexportchatasmarkdownjob.cpp:40
+#: core/kaichatexportchataspdfjob.cpp:63 core/kaichatexportchatastextjob.cpp:41
+#, kde-format
+msgid "Assistant"
+msgstr "Asistents"
+
+#: core/kaichatexportchatasmarkdownjob.cpp:43
+#: core/kaichatexportchataspdfjob.cpp:66 core/kaichatexportchatastextjob.cpp:44
+#, kde-format
+msgid "System"
+msgstr "Sistēma"
+
+#: core/kaichatexportchatasmarkdownjob.cpp:46
+#: core/kaichatexportchataspdfjob.cpp:69 core/kaichatexportchatastextjob.cpp:47
+#, kde-format
+msgid "Tool"
+msgstr "Rīks"
+
+#: core/kaichatexportchatasmarkdownjob.cpp:60
+#: core/kaichatexportchataspdfjob.cpp:81 core/kaichatexportchatastextjob.cpp:62
+#, kde-format
+msgid "Failed to open file for writing: %1"
+msgstr "Neizdevās atvērt datni rakstīšanai: %1"
+
+#: core/kaichatexportchataspdfjob.cpp:27
+#, kde-format
+msgid "Pdf"
+msgstr "PDF"
+
+#: core/kaichatexportchatastextjob.cpp:24
+#, kde-format
+msgid "Text"
+msgstr "Teksts"
+
+#: kcm/kcmautogeneratetext.cpp:27
+#, kde-format
+msgid "Instances"
+msgstr "Instances"
+
+#: kcm/kcmautogeneratetext.cpp:32
+#, kde-format
+msgid "MCP Server"
+msgstr "MCP serveris"
+
+#: plugins/text/sharetext/purposemenuwidget.cpp:20
+#, kde-format
+msgid "Share Text…"
+msgstr "Kopīgot tekstu…"
+
+#: plugins/text/sharetext/purposemenuwidget.cpp:70
+#, kde-format
+msgid "There was a problem sharing the document: %1"
+msgstr "Kopīgojot dokumentu, radās problēma: %1"
+
+#: plugins/text/sharetext/purposemenuwidget.cpp:74
+#, kde-format
+msgid "File was shared."
+msgstr "Datne tika kopīgota."
+
+#: plugins/text/sharetext/purposemenuwidget.cpp:76
+#, kde-format
+msgid "<qt>You can find the new request at:<br /><a href='%1'>%1</a> </qt>"
+msgstr "<qt>Jauno pieprasījumu var atrast šeit:<br /><a href='%1'>%1</a> </qt>"
+
+#: plugins/tools/currentdatetime/currentdatetimetoolplugin.cpp:22
+msgid "The Current Date Time"
+msgstr "Pašreizējais datums un laiks"
+
+#: plugins/tools/currentdatetime/currentdatetimetoolplugin.cpp:36
+#, kde-format
+msgid "Get Current Date Time"
+msgstr "Iegūt pašreizējo datumu un laiku"
+
+#: plugins/tools/currentdatetime/currentdatetimetoolplugin.cpp:41
+#, kde-format
+msgid "Use this tool to get current date time"
+msgstr "Izmantojiet šo rīku, lai iegūtu pašreizējo datumu un laiku"
+
+#: plugins/tools/currentdatetime/currentdatetimetoolplugindialog.cpp:17
+#, kde-format
+msgid "Configure Date Time Tool"
+msgstr "Konfigurēt datuma un laika rīku"
+
+#: plugins/tools/currentdatetime/currentdatetimetoolpluginjob.cpp:28
+#, kde-format
+msgid "Get Current Date Time."
+msgstr "Iegūst pašreizējo datumu un laiku."
+
+#: plugins/tools/currentdatetime/currentdatetimetoolpluginjob.cpp:37
+#, kde-format
+msgid "Current time is %1"
+msgstr "Pašreizējais laiks ir %1"
+
+#: plugins/tools/currentdatetime/currentdatetimetoolpluginjob.cpp:40
+#, kde-format
+msgid "Current date is %1"
+msgstr "Pašreizējais datums ir %1"
+
+#: plugins/tools/currentdatetime/currentdatetimetoolpluginjob.cpp:43
+#, kde-format
+msgid "Current date time is %1"
+msgstr "Pašreizējais datums un laiks ir %1"
+
+#: plugins/tools/editfile/editfiletoolplugin.cpp:23
+msgid "The file name, relative to the configured directory"
+msgstr "Datnes nosaukums, relatīvi pret konfigurēto mapi"
+
+#: plugins/tools/editfile/editfiletoolplugin.cpp:29
+msgid "The exact text to replace, it must occur exactly once in the file"
+msgstr "Precīzs aizstājamais teksts; tam datnē jāparādās tieši vienu reizi"
+
+#: plugins/tools/editfile/editfiletoolplugin.cpp:35
+msgid "The text to put in its place"
+msgstr "Teksts, ko ievietot tā vietā"
+
+#: plugins/tools/editfile/editfiletoolplugin.cpp:47
+#, kde-format
+msgid "Edit File"
+msgstr "Rediģēt datni"
+
+#: plugins/tools/editfile/editfiletoolplugin.cpp:52
+#, kde-format
+msgid "Use this tool to replace text in a local file"
+msgstr "Izmantojiet šo rīku, lai aizstātu tekstu lokālā datnē"
+
+#: plugins/tools/editfile/editfiletoolpluginjob.cpp:30
+#, kde-format
+msgid "Editing file."
+msgstr "Rediģē datni."
+
+#: plugins/tools/editfile/editfiletoolpluginjob.cpp:49
+#: plugins/tools/writefile/writefiletoolpluginjob.cpp:46
+#, kde-format
+msgid "File \"%1\" is not allowed: it must be inside \"%2\"."
+msgstr "Datne „%1“ nav atļauta: tai jāatrodas mapē „%2“."
+
+#: plugins/tools/editfile/editfiletoolpluginjob.cpp:51
+#, kde-format
+msgid "The text to replace is empty."
+msgstr "Aizstājamais teksts ir tukšs."
+
+#: plugins/tools/editfile/editfiletoolpluginjob.cpp:55
+#: plugins/tools/readfile/readfiletoolpluginjob.cpp:59
+#, kde-format
+msgid "File \"%1\" cannot be read: %2."
+msgstr "Datni „%1“ nevar nolasīt: %2."
+
+#: plugins/tools/editfile/editfiletoolpluginjob.cpp:62
+#, kde-format
+msgid "The text to replace was not found in \"%1\"."
+msgstr "Aizstājamais teksts datnē „%1“ netika atrasts."
+
+#: plugins/tools/editfile/editfiletoolpluginjob.cpp:64
+#, kde-format
+msgid "The text to replace is not unique in \"%1\": add more context."
+msgstr ""
+"Aizstājamais teksts datnē „%1“ nav unikāls: pievienojiet vairāk konteksta."
+
+#: plugins/tools/editfile/editfiletoolpluginjob.cpp:69
+#: plugins/tools/writefile/writefiletoolpluginjob.cpp:53
+#, kde-format
+msgid "File \"%1\" is not writable: %2."
+msgstr "Datnē „%1“ nevar rakstīt: %2."
+
+#: plugins/tools/editfile/editfiletoolpluginjob.cpp:71
+#: plugins/tools/writefile/writefiletoolpluginjob.cpp:57
+#, kde-format
+msgid "Could not write all data to file."
+msgstr "Datnē nevarēja ierakstīt visus datus."
+
+#: plugins/tools/editfile/editfiletoolpluginjob.cpp:73
+#: plugins/tools/writefile/writefiletoolpluginjob.cpp:60
+#, kde-format
+msgid "Could not finalize the file."
+msgstr "Datni nevarēja pabeigt."
+
+#: plugins/tools/editfile/editfiletoolpluginjob.cpp:75
+#: plugins/tools/writefile/writefiletoolpluginjob.cpp:62
+#, kde-format
+msgid "Content saved in \"%1\"."
+msgstr "Saturs saglabāts datnē „%1“."
+
+#: plugins/tools/editfile/editfiletoolpluginwidget.cpp:11
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Directory:"
+msgstr "Mape:"
+
+#: plugins/tools/editfile/editfiletoolpluginwidget.cpp:12
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "The model can only edit files in this directory and its subdirectories"
+msgstr "Modelis var rediģēt datnes tikai šajā mapē un tās apakšmapēs"
+
+#: plugins/tools/executeshellcommand/executeshellcommandtoolplugin.cpp:23
+msgid "The shell command to execute, run in the configured working directory"
+msgstr "Izpildāmā čaulas komanda; tā tiek palaista konfigurētajā darba mapē"
+
+#: plugins/tools/executeshellcommand/executeshellcommandtoolplugin.cpp:35
+#, kde-format
+msgid "Execute Shell Command"
+msgstr "Izpildīt čaulas komandu"
+
+#: plugins/tools/executeshellcommand/executeshellcommandtoolplugin.cpp:40
+#, kde-format
+msgid "Use this tool to execute a shell command and get its output"
+msgstr "Izmantojiet šo rīku, lai izpildītu čaulas komandu un iegūtu tās izvadi"
+
+#: plugins/tools/executeshellcommand/executeshellcommandtoolpluginjob.cpp:28
+#, kde-format
+msgid "Executing shell command."
+msgstr "Izpilda čaulas komandu."
+
+#: plugins/tools/executeshellcommand/executeshellcommandtoolpluginjob.cpp:47
+#: plugins/tools/ripgrep/ripgreptoolpluginjob.cpp:90
+#, kde-format
+msgid "(Result truncated)"
+msgstr "(Rezultāts saīsināts)"
+
+#: plugins/tools/executeshellcommand/executeshellcommandtoolpluginjob.cpp:52
+#: plugins/tools/ripgrep/ripgreptoolpluginjob.cpp:95
+#, kde-format
+msgid "No match found."
+msgstr "Atbilstība nav atrasta."
+
+#: plugins/tools/executeshellcommand/executeshellcommandtoolpluginjob.cpp:55
+#, kde-format
+msgid "Execute command failed: %1"
+msgstr "Komandas izpilde neizdevās: %1"
+
+#: plugins/tools/executeshellcommand/executeshellcommandtoolpluginjob.cpp:68
+#: plugins/tools/ripgrep/ripgreptoolpluginjob.cpp:111
+#, kde-format
+msgid "Impossible to start."
+msgstr "Nevar palaist."
+
+#: plugins/tools/executeshellcommand/executeshellcommandtoolpluginwidget.cpp:11
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Working directory:"
+msgstr "Darba mape:"
+
+#: plugins/tools/executeshellcommand/executeshellcommandtoolpluginwidget.cpp:12
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "The shell commands are executed in this directory"
+msgstr "Čaulas komandas tiek izpildītas šajā mapē"
+
+#: plugins/tools/listdir/listdirtoolplugin.cpp:23
+msgid ""
+"The directory to list, relative to the configured root directory. Empty "
+"means the root directory"
+msgstr ""
+"Uzskaitāmā mape, relatīvi pret konfigurēto saknes mapi. Tukšs nozīmē saknes "
+"mapi"
+
+#: plugins/tools/listdir/listdirtoolplugin.cpp:33
+#, kde-format
+msgid "List Directory"
+msgstr "Uzskaitīt mapi"
+
+#: plugins/tools/listdir/listdirtoolplugin.cpp:38
+#, kde-format
+msgid "Use this tool to list the files of a local directory"
+msgstr "Izmantojiet šo rīku, lai uzskaitītu lokālas mapes datnes"
+
+#: plugins/tools/listdir/listdirtoolpluginjob.cpp:27
+#, kde-format
+msgid "Listing directory."
+msgstr "Uzskaita mapi."
+
+#: plugins/tools/listdir/listdirtoolpluginjob.cpp:40
+#: plugins/tools/ripgrep/ripgreptoolpluginjob.cpp:63
+#: plugins/tools/searchfile/searchfiletoolpluginjob.cpp:46
+#, kde-format
+msgid ""
+"Directory \"%1\" is not allowed: it must be an existing directory inside "
+"\"%2\"."
+msgstr "Mape „%1“ nav atļauta: tai jābūt esošai mapei mapē „%2“."
+
+#: plugins/tools/listdir/listdirtoolpluginjob.cpp:47
+#, kde-format
+msgid "Directory \"%1\" is empty."
+msgstr "Mape „%1“ ir tukša."
+
+#: plugins/tools/listdir/listdirtoolpluginwidget.cpp:11
+#: plugins/tools/readfile/readfiletoolpluginwidget.cpp:11
+#: plugins/tools/ripgrep/ripgreptoolpluginwidget.cpp:11
+#: plugins/tools/searchfile/searchfiletoolpluginwidget.cpp:14
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Root directory:"
+msgstr "Saknes mape:"
+
+#: plugins/tools/listdir/listdirtoolpluginwidget.cpp:12
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "The model can only list files in this directory and its subdirectories"
+msgstr "Modelis var uzskaitīt datnes tikai šajā mapē un tās apakšmapēs"
+
+#: plugins/tools/readfile/readfiletoolplugin.cpp:23
+msgid "The file name, relative to the configured root directory"
+msgstr "Datnes nosaukums, relatīvi pret konfigurēto saknes mapi"
+
+#: plugins/tools/readfile/readfiletoolplugin.cpp:29
+msgid "The first line to read, counted from 1. (default is 1)"
+msgstr "Pirmā nolasāmā rinda, skaitot no 1. (noklusējums ir 1)"
+
+#: plugins/tools/readfile/readfiletoolplugin.cpp:36
+msgid "The maximum number of lines to read. (default is 1000)"
+msgstr "Maksimālais nolasāmo rindu skaits. (noklusējums ir 1000)"
+
+#: plugins/tools/readfile/readfiletoolplugin.cpp:49
+#, kde-format
+msgid "Read File"
+msgstr "Lasīt datni"
+
+#: plugins/tools/readfile/readfiletoolplugin.cpp:54
+#, kde-format
+msgid "Use this tool to read the content of a local text file"
+msgstr "Izmantojiet šo rīku, lai nolasītu lokālas teksta datnes saturu"
+
+#: plugins/tools/readfile/readfiletoolpluginjob.cpp:28
+#, kde-format
+msgid "Reading file."
+msgstr "Lasa datni."
+
+#: plugins/tools/readfile/readfiletoolpluginjob.cpp:53
+#, kde-format
+msgid "File \"%1\" is not allowed: it must be an existing file inside \"%2\"."
+msgstr "Datne „%1“ nav atļauta: tai jābūt esošai datnei mapē „%2“."
+
+#: plugins/tools/readfile/readfiletoolpluginjob.cpp:57
+#, kde-format
+msgid "File \"%1\" is too big to be read."
+msgstr "Datne „%1“ ir pārāk liela, lai to nolasītu."
+
+#: plugins/tools/readfile/readfiletoolpluginjob.cpp:63
+#, kde-format
+msgid "File \"%1\" is a binary file."
+msgstr "Datne „%1“ ir binārā datne."
+
+#: plugins/tools/readfile/readfiletoolpluginjob.cpp:67
+#, kde-format
+msgid "File \"%1\" is empty."
+msgstr "Datne „%1“ ir tukša."
+
+#: plugins/tools/readfile/readfiletoolpluginjob.cpp:69
+#, kde-format
+msgid "Offset %1 is past the end of \"%2\", which has %3 lines."
+msgstr "Nobīde %1 ir aiz „%2“ beigām; tajā ir %3 rindas."
+
+#: plugins/tools/readfile/readfiletoolpluginjob.cpp:74
+#, kde-format
+msgid "[Lines %1 to %2 of %3 shown. Use offset and limit to read other lines.]"
+msgstr ""
+"[Parādītas rindas no %1 līdz %2 no %3. Lai lasītu citas rindas, izmantojiet "
+"nobīdi un ierobežojumu.]"
+
+#: plugins/tools/readfile/readfiletoolpluginwidget.cpp:12
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "The model can only read files in this directory and its subdirectories"
+msgstr "Modelis var lasīt datnes tikai šajā mapē un tās apakšmapēs"
+
+#: plugins/tools/ripgrep/ripgreptoolplugin.cpp:24
+msgid "The text to search"
+msgstr "Meklējamais teksts"
+
+#: plugins/tools/ripgrep/ripgreptoolplugin.cpp:30
+msgid "The directory where to search (default: configured root directory)"
+msgstr "Mape, kurā meklēt (pēc noklusējuma — konfigurētā saknes mape)"
+
+#: plugins/tools/ripgrep/ripgreptoolplugin.cpp:36
+msgid "Execute the search case sensitively. (default is true)"
+msgstr "Meklēt, ievērojot reģistru. (noklusējums ir true)"
+
+#: plugins/tools/ripgrep/ripgreptoolplugin.cpp:49
+#, kde-format
+msgid "Search Text"
+msgstr "Meklēt tekstu"
+
+#: plugins/tools/ripgrep/ripgreptoolplugin.cpp:54
+#, kde-format
+msgid "Use this tool to search text in local files"
+msgstr "Izmantojiet šo rīku, lai meklētu tekstu lokālās datnēs"
+
+#: plugins/tools/ripgrep/ripgreptoolpluginjob.cpp:28
+#, kde-format
+msgid "Searching text."
+msgstr "Meklē tekstu."
+
+#: plugins/tools/ripgrep/ripgreptoolpluginjob.cpp:32
+#, kde-format
+msgid "rg executable not found."
+msgstr "Izpildāmā datne rg nav atrasta."
+
+#: plugins/tools/ripgrep/ripgreptoolpluginjob.cpp:98
+#, kde-format
+msgid "Search failed: %1"
+msgstr "Meklēšana neizdevās: %1"
+
+#: plugins/tools/ripgrep/ripgreptoolpluginwidget.cpp:12
+#: plugins/tools/searchfile/searchfiletoolpluginwidget.cpp:15
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "The model can only search in this directory and its subdirectories"
+msgstr "Modelis var meklēt tikai šajā mapē un tās apakšmapēs"
+
+#: plugins/tools/searchfile/searchfiletoolplugin.cpp:23
+msgid "The file name or wildcard pattern to search (for example \"*.cpp\")"
+msgstr ""
+"Meklējamās datnes nosaukums vai aizstājējzīmju šablons (piemēram, „*.cpp“)"
+
+#: plugins/tools/searchfile/searchfiletoolplugin.cpp:29
+msgid "The directory where to search"
+msgstr "Mape, kurā meklēt"
+
+#: plugins/tools/searchfile/searchfiletoolplugin.cpp:41
+#, kde-format
+msgid "Search File"
+msgstr "Meklēt datni"
+
+#: plugins/tools/searchfile/searchfiletoolplugin.cpp:46
+#, kde-format
+msgid "Use this tool to search local files by name"
+msgstr "Izmantojiet šo rīku, lai meklētu lokālas datnes pēc nosaukuma"
+
+#: plugins/tools/searchfile/searchfiletoolpluginjob.cpp:27
+#, kde-format
+msgid "Searching files."
+msgstr "Meklē datnes."
+
+#: plugins/tools/searchfile/searchfiletoolpluginjob.cpp:43
+#, kde-format
+msgid "No search pattern given."
+msgstr "Nav norādīts meklēšanas šablons."
+
+#: plugins/tools/searchfile/searchfiletoolpluginjob.cpp:61
+#, kde-format
+msgid "No file matching \"%1\" found in \"%2\"."
+msgstr "Mapē „%2“ nav atrasta neviena datne, kas atbilst „%1“."
+
+#: plugins/tools/searchfile/searchfiletoolpluginjob.cpp:65
+#, kde-format
+msgid "Only the first %1 results are shown: use a more precise pattern."
+msgstr "Parādīti tikai pirmie %1 rezultāti: izmantojiet precīzāku šablonu."
+
+#: plugins/tools/writefile/writefiletoolplugin.cpp:23
+msgid "The file name, relative to the configured output directory"
+msgstr "Datnes nosaukums, relatīvi pret konfigurēto izvades mapi"
+
+#: plugins/tools/writefile/writefiletoolplugin.cpp:29
+msgid "The text to write in the file"
+msgstr "Teksts, ko ierakstīt datnē"
+
+#: plugins/tools/writefile/writefiletoolplugin.cpp:41
+#, kde-format
+msgid "Write File"
+msgstr "Rakstīt datni"
+
+#: plugins/tools/writefile/writefiletoolplugin.cpp:46
+#, kde-format
+msgid "Use this tool to write text in a local file"
+msgstr "Izmantojiet šo rīku, lai ierakstītu tekstu lokālā datnē"
+
+#: plugins/tools/writefile/writefiletoolpluginjob.cpp:30
+#, kde-format
+msgid "Writing file."
+msgstr "Raksta datni."
+
+#: plugins/tools/writefile/writefiletoolpluginjob.cpp:49
+#, kde-format
+msgid "File \"%1\" already exists."
+msgstr "Datne „%1“ jau pastāv."
+
+#: plugins/tools/writefile/writefiletoolpluginwidget.cpp:11
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Output directory:"
+msgstr "Izvades mape:"
+
+#: plugins/tools/writefile/writefiletoolpluginwidget.cpp:12
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "The model can only write files in this directory and its subdirectories"
+msgstr "Modelis var rakstīt datnes tikai šajā mapē un tās apakšmapēs"
+
+#: runner/kaichatrunner.cpp:72
+#, kde-format
+msgctxt "@info"
+msgid "Summarize: %1"
+msgstr "Apkopot: %1"
+
+#: runner/kaichatrunner.cpp:73
+#, kde-format
+msgctxt "@info"
+msgid "Summarize the text in Quick Ask"
+msgstr "Apkopot tekstu ātrajā jautājumā"
+
+#: runner/kaichatrunner.cpp:74
+#, kde-format
+msgctxt "@info Question sent to the AI model"
+msgid ""
+"Summarize this text:\n"
+"\n"
+"%1"
+msgstr ""
+"Apkopo šo tekstu:\n"
+"\n"
+"%1"
+
+#: runner/kaichatrunner.cpp:78
+#, kde-format
+msgctxt "@info"
+msgid "Explain: %1"
+msgstr "Paskaidrot: %1"
+
+#: runner/kaichatrunner.cpp:79
+#, kde-format
+msgctxt "@info"
+msgid "Explain the code in Quick Ask"
+msgstr "Paskaidrot kodu ātrajā jautājumā"
+
+#: runner/kaichatrunner.cpp:80
+#, kde-format
+msgctxt "@info Question sent to the AI model"
+msgid ""
+"Explain what this code does:\n"
+"\n"
+"%1"
+msgstr ""
+"Paskaidro, ko dara šis kods:\n"
+"\n"
+"%1"
+
+#: runner/kaichatrunner.cpp:85
+#, kde-format
+msgctxt "@info"
+msgid "Translate this text into %2: %1"
+msgstr "Pārtulkot šo tekstu valodā %2: %1"
+
+#: runner/kaichatrunner.cpp:86
+#, kde-format
+msgctxt "@info"
+msgid "Translate this text in Quick Ask"
+msgstr "Tulkot šo tekstu ātrajā jautājumā"
+
+#: runner/kaichatrunner.cpp:87
+#, kde-format
+msgctxt "@info Question sent to the AI model"
+msgid ""
+"Translate this text into %2:\n"
+"\n"
+" %1"
+msgstr ""
+"Pārtulko šo tekstu valodā %2:\n"
+"\n"
+" %1"
+
+#: runner/kaichatrunner.cpp:91
+#, kde-format
+msgctxt "@info"
+msgid "Fix: %1"
+msgstr "Labot: %1"
+
+#: runner/kaichatrunner.cpp:92
+#, kde-format
+msgctxt "@info"
+msgid "Correct the spelling and grammar of this text"
+msgstr "Labot šī teksta pareizrakstību un gramatiku"
+
+#: runner/kaichatrunner.cpp:93
+#, kde-format
+msgctxt "@info Question sent to the AI model"
+msgid ""
+"Correct the spelling and grammar of this text:\n"
+"\n"
+"%1"
+msgstr ""
+"Izlabo šī teksta pareizrakstību un gramatiku:\n"
+"\n"
+"%1"
+
+#: runner/kaichatrunner.cpp:98
+#, kde-format
+msgctxt "@info"
+msgid "Ask KAIChat: %1"
+msgstr "Jautāt KAIChat: %1"
+
+#: runner/kaichatrunner.cpp:98
+#, kde-format
+msgctxt "@info"
+msgid "Open the answer in Quick Ask"
+msgstr "Atvērt atbildi ātrajā jautājumā"
+
+#: runner/kaichatrunner.cpp:104
+#, kde-format
+msgctxt "@info"
+msgid "Ask in a new KAIChat chat: %1"
+msgstr "Jautāt jaunā KAIChat tērzēšanā: %1"
+
+#: runner/kaichatrunner.cpp:105
+#, kde-format
+msgctxt "@info"
+msgid "Open KAIChat main window"
+msgstr "Atvērt KAIChat galveno logu"
+
+#: widgets/configure/kaichatconfigureaccessibilitytabwidget.cpp:24
+#, kde-format
+msgid "Text to Speech"
+msgstr "Teksta pārvēršana runā"
+
+#: widgets/configure/kaichatconfigureaccessibilitytabwidget.cpp:27
+#, kde-format
+msgid "Speech to Text"
+msgstr "Runas pārvēršana tekstā"
+
+#: widgets/configure/kaichatconfigureaccessibilitywidget.cpp:23
+#, kde-format
+msgctxt "@option:check"
+msgid "Enable Text To Speech"
+msgstr "Ieslēgt teksta pārvēršanu runā"
+
+#: widgets/configure/kaichatconfigurefontwidget.cpp:19
+#, kde-format
+msgctxt "@option:check"
+msgid "&Use custom fonts"
+msgstr "Iz&mantot pielāgotus fontus"
+
+#: widgets/configure/kaichatconfiguregeneralwidget.cpp:19
+#, kde-format
+msgctxt "@option:check"
+msgid "Enable system tray icon"
+msgstr "Ieslēgt sistēmas teknes ikonu"
+
+#: widgets/configure/kaichatconfigureprivacywidget.cpp:28
+#, kde-format
+msgid "Database Repository:"
+msgstr "Datubāzes repozitorijs:"
+
+#: widgets/configure/kaichatconfigureprivacywidget.cpp:42
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Copy Path"
+msgstr "Kopēt ceļu"
+
+#: widgets/configure/kaichatconfigureretentionwidget.cpp:24
+#, kde-format
+msgid "Never"
+msgstr "Nekad"
+
+#: widgets/configure/kaichatconfigureretentionwidget.cpp:25
+#, kde-format
+msgctxt "Expire messages after %1"
+msgid "%v day"
+msgid_plural "%v days"
+msgstr[0] "%v diena"
+msgstr[1] "%v dienas"
+msgstr[2] "%v dienu"
+
+#: widgets/configure/kaichatconfigureretentionwidget.cpp:26
+#, kde-format
+msgid "Exclude Favorite Chats:"
+msgstr "Izņemot izlases tērzēšanas:"
+
+#: widgets/configure/kaichatconfigureretentionwidget.cpp:27
+#, kde-format
+msgid "Retention Days:"
+msgstr "Saglabāšanas dienas:"
+
+#: widgets/configure/kaichatconfiguresettingsdialog.cpp:54
+#, kde-format
+msgctxt "@title:window"
+msgid "Configure KAIChat"
+msgstr "Konfigurēt KAIChat"
+
+#: widgets/configure/kaichatconfiguresettingsdialog.cpp:57
+#, kde-format
+msgctxt "@title General page name"
+msgid "General"
+msgstr "Vispārīgi"
+
+#: widgets/configure/kaichatconfiguresettingsdialog.cpp:62
+#, kde-format
+msgctxt "@title Font page name"
+msgid "Font"
+msgstr "Fonts"
+
+#: widgets/configure/kaichatconfiguresettingsdialog.cpp:67
+#, kde-format
+msgctxt "@title Instances page name"
+msgid "Instances"
+msgstr "Instances"
+
+#: widgets/configure/kaichatconfiguresettingsdialog.cpp:72
+#, kde-format
+msgctxt "@title MCP page name"
+msgid "MCP Servers"
+msgstr "MCP serveri"
+
+#: widgets/configure/kaichatconfiguresettingsdialog.cpp:78
+#, kde-format
+msgctxt "@title Prompts and agents page name"
+msgid "Prompts & Agents"
+msgstr "Uzvednes un aģenti"
+
+#: widgets/configure/kaichatconfiguresettingsdialog.cpp:84
+#, kde-format
+msgctxt "@title Preferences page name"
+msgid "Spell Checking"
+msgstr "Pareizrakstības pārbaude"
+
+#: widgets/configure/kaichatconfiguresettingsdialog.cpp:88
+#, kde-format
+msgctxt "@title Text To Speech page name"
+msgid "Accessibility"
+msgstr "Pieejamība"
+
+#: widgets/configure/kaichatconfiguresettingsdialog.cpp:93
+#, kde-format
+msgctxt "@title Plugins page name"
+msgid "Plugins"
+msgstr "Spraudņi"
+
+#: widgets/configure/kaichatconfiguresettingsdialog.cpp:99
+#, kde-format
+msgctxt "@title Preferences other page name"
+msgid "User Feedback"
+msgstr "Lietotāju atsauksmes"
+
+#: widgets/configure/kaichatconfiguresettingsdialog.cpp:105
+#, kde-format
+msgctxt "@title Retention page name"
+msgid "Retention"
+msgstr "Saglabāšana"
+
+#: widgets/configure/kaichatconfiguresettingsdialog.cpp:110
+#, kde-format
+msgctxt "@title Privacy page name"
+msgid "Privacy"
+msgstr "Privātums"
+
+#: widgets/configure/kaichatconfigurespeechtotextwidget.cpp:21
+#, kde-format
+msgctxt "@option:check"
+msgid "Enable Speech To Text"
+msgstr "Ieslēgt runas pārvēršanu tekstā"
+
+#: widgets/databasedialog/exploredatabasebasestoragewidget.cpp:53
+#, kde-format
+msgctxt "@info:placeholder"
+msgid "Search…"
+msgstr "Meklēt…"
+
+#: widgets/databasedialog/kaichatdatabasechatwidget.cpp:47
+#, kde-format
+msgctxt "@action"
+msgid "Select Chat"
+msgstr "Izvēlēties tērzēšanu"
+
+#: widgets/databasedialog/kaichatdatabasedialog.cpp:25
+#, kde-format
+msgctxt "@title:window"
+msgid "Debug Database"
+msgstr "Atkļūdot datubāzi"
+
+#: widgets/databasedialog/kaichatdatabaseselectchatlineedit.cpp:19
+#, kde-format
+msgctxt "@info:placeholder"
+msgid "Select Chat Name"
+msgstr "Izvēlieties tērzēšanas nosaukumu"
+
+#: widgets/databasedialog/kaichatdatabasewidget.cpp:36
+#, kde-format
+msgid "Chat"
+msgstr "Tērzēšana"
+
+#: widgets/databasedialog/kaichatdatabasewidget.cpp:39
+#, kde-format
+msgid "Messages"
+msgstr "Ziņas"
+
+#: widgets/databasedialog/kaichatdatabasewidget.cpp:42
+#, kde-format
+msgid "Messages in Database"
+msgstr "Ziņas datubāzē"
+
+#: widgets/databasedialog/kaichatdatabasewidget.cpp:45
+#, kde-format
+msgid "Messages JSON"
+msgstr "Ziņu JSON"
+
+#: widgets/databasedialog/kaichatdatabasewidget.cpp:48
+#, kde-format
+msgid "Pending Typed Info"
+msgstr "Gaidošā ievadītā informācija"
+
+#: widgets/kaichatchangefontsizemenu.cpp:19
+#, kde-format
+msgid "Font Size"
+msgstr "Fonta izmērs"
+
+#: widgets/kaichatchangefontsizemenu.cpp:21
+#, kde-format
+msgctxt "@action"
+msgid "Increase Font"
+msgstr "Palielināt fontu"
+
+#: widgets/kaichatchangefontsizemenu.cpp:27
+#, kde-format
+msgctxt "@action"
+msgid "Decrease Font"
+msgstr "Samazināt fontu"
+
+#: widgets/kaichatexportmenu.cpp:18
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Export…"
+msgstr "Eksportēt…"
+
+#: widgets/kaichatexportmenu.cpp:19
+#, kde-format
+msgctxt "@action"
+msgid "Export as JSON…"
+msgstr "Eksportēt kā JSON…"
+
+#: widgets/kaichatexportmenu.cpp:22 widgets/kaichatimportmenu.cpp:19
+#, kde-format
+msgid "kaichat"
+msgstr "kaichat"
+
+#: widgets/kaichatexportmenu.cpp:27
+#, kde-format
+msgctxt "@action"
+msgid "Export as Markdown…"
+msgstr "Eksportēt kā Markdown…"
+
+#: widgets/kaichatexportmenu.cpp:35
+#, kde-format
+msgctxt "@action"
+msgid "Export as Text…"
+msgstr "Eksportēt kā tekstu…"
+
+#: widgets/kaichatexportmenu.cpp:43
+#, kde-format
+msgctxt "@action"
+msgid "Export as Pdf…"
+msgstr "Eksportēt kā PDF…"
+
+#: widgets/kaichatimportmenu.cpp:15
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Import…"
+msgstr "Importēt…"
+
+#: widgets/kaichatimportmenu.cpp:16
+#, kde-format
+msgctxt "@action"
+msgid "Import as JSON…"
+msgstr "Importēt kā JSON…"
+
+#: widgets/kaichatmainwindow.cpp:92
+#, kde-format
+msgid "%1 string found."
+msgid_plural "%1 strings found."
+msgstr[0] "Atrasta %1 virkne."
+msgstr[1] "Atrastas %1 virknes."
+msgstr[2] "Atrasts %1 virkņu."
+
+#: widgets/kaichatmainwindow.cpp:147
+#, kde-format
+msgid "What's new"
+msgstr "Kas jauns"
+
+#: widgets/kaichatmainwindow.cpp:151
+#, kde-format
+msgctxt "@action"
+msgid "Show Archive"
+msgstr "Rādīt arhīvu"
+
+#: widgets/kaichatmainwindow.cpp:161
+#, kde-format
+msgctxt "@action"
+msgid "New Chat"
+msgstr "Jauna tērzēšana"
+
+#: widgets/kaichatmainwindow.cpp:163
+#, kde-format
+msgctxt "@action"
+msgid "New Ephemeral Chat"
+msgstr "Jauna īslaicīga tērzēšana"
+
+#: widgets/kaichatmainwindow.cpp:182
+#, kde-format
+msgctxt "@action"
+msgid "Search in Database…"
+msgstr "Meklēt datubāzē…"
+
+#: widgets/kaichatmainwindow.cpp:220
+#, kde-format
+msgctxt "@action"
+msgid "Open Quick Ask…"
+msgstr "Atvērt ātro jautājumu…"
+
+#: widgets/kaichatmainwindow.cpp:258
+#, kde-format
+msgctxt "@title:window"
+msgid "Export Failed"
+msgstr "Eksportēšana neizdevās"
+
+#: widgets/kaichatmainwindow.cpp:339
+#, kde-format
+msgid ""
+"<qt>This will hide the menu bar completely. You can show it again by typing "
+"%1.</qt>"
+msgstr ""
+"<qt>Tas pilnībā paslēps izvēlņu joslu. To var atkal parādīt, ievadot %1.</qt>"
+
+#: widgets/kaichatmainwindow.cpp:342
+#, kde-format
+msgctxt "@title:window"
+msgid "Hide menu bar"
+msgstr "Slēpt izvēlņu joslu"
+
+#: widgets/kaichatmainwindow.cpp:378
+#, kde-format
+msgctxt "@title:window"
+msgid "Import Chats"
+msgstr "Importēt tērzēšanas"
+
+#: widgets/kaichatmainwindow.cpp:389
+#, kde-format
+msgctxt "@title:window"
+msgid "Export Chats"
+msgstr "Eksportēt tērzēšanas"
+
+#: widgets/kaichatmainwindow.cpp:492
+#, kde-format
+msgid "Model Download Done"
+msgstr "Modeļa lejupielāde pabeigta"
+
+#: widgets/kaichatmainwindow.cpp:493
+#, kde-format
+msgid "Model %1 was downloaded."
+msgstr "Modelis %1 tika lejupielādēts."
+
+#: widgets/kaichatmainwindow.cpp:509
+#, kde-format
+msgctxt "@title:window"
+msgid "Import Failed"
+msgstr "Importēšana neizdevās"
+
+#: widgets/kaichatnotificatifieritem.cpp:21
+#, kde-format
+msgid "KAIChat"
+msgstr "KAIChat"
+
+#. i18n: ectx: Menu (settings)
+#: widgets/kaichatui.rc:18
+#, kde-format
+msgid "&Settings"
+msgstr "Ie&statījumi"
+
+#. i18n: ectx: Menu (edit)
+#: widgets/kaichatui.rc:22
+#, kde-format
+msgid "&Edit"
+msgstr "&Rediģēt"
+
+#. i18n: ectx: Menu (view)
+#: widgets/kaichatui.rc:26
+#, kde-format
+msgid "View"
+msgstr "Skats"
+
+#. i18n: ectx: Menu (Tools)
+#: widgets/kaichatui.rc:32
+#, kde-format
+msgid "Tools"
+msgstr "Rīki"
+
+#. i18n: ectx: Menu (help)
+#: widgets/kaichatui.rc:38
+#, kde-format
+msgid "&Help"
+msgstr "&Palīdzība"
+
+#. i18n: ectx: ToolBar (mainToolBar)
+#: widgets/kaichatui.rc:45
+#, kde-format
+msgid "Main Toolbar"
+msgstr "Galvenā rīkjosla"
+
+#: widgets/userfeedback/accountinfosource.cpp:25
+#, kde-format
+msgid "Account information"
+msgstr "Konta informācija"
+
+#: widgets/userfeedback/accountinfosource.cpp:30
+#, kde-format
+msgid "Returns the number of AI instances."
+msgstr "Atgriež MI instanču skaitu."
+
+#, fuzzy
+#~ msgid "Configure List Directory Tool"
+#~ msgstr "Konfigurēt mapes uzskaitīšanas rīku"
+
+#, fuzzy
+#~ msgid "Configure Search Text Tool"
+#~ msgstr "Konfigurēt teksta meklēšanas rīku"
+
+#, fuzzy
+#~ msgid "Configure Search File Tool"
+#~ msgstr "Konfigurēt datņu meklēšanas rīku"
+
+#, fuzzy
+#~ msgid "Search file is not implemented yet."
+#~ msgstr "Datņu meklēšana vēl nav realizēta."
+
+#, fuzzy
+#~ msgid "Configure Write File Tool"
+#~ msgstr "Konfigurēt datņu rakstīšanas rīku"
+
+#, fuzzy
+#~ msgid "Write file is not implemented yet."
+#~ msgstr "Datņu rakstīšana vēl nav realizēta."
+
+#, fuzzy
+#~ msgid "List directory is not implemented yet."
+#~ msgstr "Mapes uzskaitīšana vēl nav realizēta."
