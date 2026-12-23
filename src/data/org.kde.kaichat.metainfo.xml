@@ -27,6 +27,7 @@
   <name xml:lang="it">KAIChat</name>
   <name xml:lang="ka">KAIChat</name>
   <name xml:lang="ko">KAIChat</name>
+  <name xml:lang="lv">KAIChat</name>
   <name xml:lang="nl">KAIChat</name>
   <name xml:lang="pl">KAIChat</name>
   <name xml:lang="pt-BR">KAIChat</name>
@@ -55,6 +56,7 @@
   <summary xml:lang="it">Chat IA</summary>
   <summary xml:lang="ka">ხი-სთან ჩატი</summary>
   <summary xml:lang="ko">AI 채팅</summary>
+  <summary xml:lang="lv">MI tērzēšana</summary>
   <summary xml:lang="nl">AI-chat</summary>
   <summary xml:lang="pl">Okienko AI</summary>
   <summary xml:lang="pt-BR">Chat de IA</summary>
@@ -87,6 +89,7 @@
     <p xml:lang="it">KAIChat è una chat IA.</p>
     <p xml:lang="ka">KAIChat წარმოადგენს ჩატს ხი-სთან.</p>
     <p xml:lang="ko">KAIChat은 AI 채팅입니다.</p>
+    <p xml:lang="lv">KAIChat ir MI tērzēšanas lietotne.</p>
     <p xml:lang="nl">KAIChat is een AI-chat.</p>
     <p xml:lang="pl">KAIChat program do rozmawiania z AI.</p>
     <p xml:lang="pt-BR">O KAIChat é um Chat de IA.</p>
@@ -140,6 +143,7 @@
       <caption xml:lang="it">Finestra principale di KAIChat.</caption>
       <caption xml:lang="ka">KAIChat-ის მთავარი ფანჯარა.</caption>
       <caption xml:lang="ko">KAIChat 주 창입니다.</caption>
+      <caption xml:lang="lv">KAIChat galvenais logs.</caption>
       <caption xml:lang="nl">KAIChat hoofdvenster.</caption>
       <caption xml:lang="pt-BR">Janela principal do KAIChat.</caption>
       <caption xml:lang="ru">Главное окно KAIChat.</caption>
@@ -162,7 +166,9 @@
           <li xml:lang="ca">Mostra la llista d'eines usades i el resultat</li>
           <li xml:lang="cs">Zobrazení seznamu použitých nástrojů a výsledků</li>
           <li xml:lang="es">Mostrar la lista de herramientas usadas y el resultado</li>
+          <li xml:lang="it">Mostra l'elenco degli strumenti utilizzati e il risultato</li>
           <li xml:lang="ka">გამოყენებული ხელსაწყოებისა და შედეგის ჩვენება</li>
+          <li xml:lang="lv">Rādīt izmantoto rīku sarakstu un rezultātu</li>
           <li xml:lang="nl">Toon een lijst met gebruikte hulpmiddelen en het resultaat.</li>
           <li xml:lang="pt-BR">Exibe a lista de ferramentas utilizadas e resultados</li>
           <li xml:lang="ru">Показ списка использованных инструментов и результата</li>
@@ -175,7 +181,9 @@
           <li xml:lang="ca">Afegeix un connector d'eina de text de cerca basat en l'aplicació «rg»</li>
           <li xml:lang="cs">Přidán modul pro vyhledávání textu založený na aplikaci rg</li>
           <li xml:lang="es">Añadir complemento de búsqueda de texto basado en la aplicación rg.</li>
+          <li xml:lang="it">Aggiunge l'estensione «Strumenti di ricerca del testo» basato sull'applicazione rg</li>
           <li xml:lang="ka">დაემატა rg-ზე დაფუძნებული ტექსტის ძებნის დამატება</li>
+          <li xml:lang="lv">Pievienots teksta meklēšanas rīka spraudnis, kas balstīts uz lietotni rg</li>
           <li xml:lang="nl">Voeg de Zoek-teksthulpmiddel-plug-in toe, gebaseerd op de rg-toepassing.</li>
           <li xml:lang="pt-BR">Adicionado plugin de busca de texto com base no aplicativo rg</li>
           <li xml:lang="ru">Добавлен модуль инструмента поиска текста на основе приложения rg</li>
@@ -191,6 +199,7 @@
           <li xml:lang="es">Añadir complemento para Purpose.</li>
           <li xml:lang="it">Aggiunge l'estensione Purpose</li>
           <li xml:lang="ka">დაემატა დანიშნულების დამატება</li>
+          <li xml:lang="lv">Pievienots Purpose spraudnis</li>
           <li xml:lang="nl">Doel-plug-in toevoegen</li>
           <li xml:lang="pt-BR">Adicionado o plugin de finalidade</li>
           <li xml:lang="ru">Добавление модуля Purpose</li>
@@ -206,6 +215,7 @@
           <li xml:lang="es">Añadir complemento del lanzador.</li>
           <li xml:lang="it">Aggiungi l'estensione runner</li>
           <li xml:lang="ka">დაემატა გამშვები დამატება</li>
+          <li xml:lang="lv">Pievienots izpildītāja spraudnis</li>
           <li xml:lang="nl">Runner-plug-in toevoegen</li>
           <li xml:lang="pt-BR">Adicionado plugin de execução</li>
           <li xml:lang="ru">Добавление модуля KRunner</li>
@@ -221,6 +231,7 @@
           <li xml:lang="es">Permitir definición de servidor MCP desde los paquetes instalados en el sistema</li>
           <li xml:lang="it">Consente di definire un server MCP a partire dai pacchetti installati nel sistema</li>
           <li xml:lang="ka">სისტემაში დაყენებული პაკეტებიდან MCP სერვერების გამოცხადების დაშვება</li>
+          <li xml:lang="lv">MCP serveri var definēt no sistēmā instalētajām pakotnēm</li>
           <li xml:lang="nl">Maakt het mogelijk om een ​​MCP-server te definiëren vanuit geïnstalleerde pakketten op het systeem</li>
           <li xml:lang="pt-BR">Permite definir um servidor MCP a partir de pacotes instalados no sistema</li>
           <li xml:lang="ru">Добавлена возможность задать сервер MCP из пакетов, установленных в системе</li>
@@ -237,6 +248,7 @@
           <li xml:lang="he">נוספו פעולות בתפריט של Dolphin.</li>
           <li xml:lang="it">Aggiunge azioni al menu di Dolphin.</li>
           <li xml:lang="ka">დაემატა Dolphin-ის მენიუს ქმედებები.</li>
+          <li xml:lang="lv">Pievienotas Dolphin izvēlnes darbības.</li>
           <li xml:lang="nl">Voeg acties toe aan het Dolphin-menu.</li>
           <li xml:lang="pt-BR">Adicionadas ações ao menu do Dolphin.</li>
           <li xml:lang="ru">Добавлены действия в меню Dolphin.</li>
@@ -262,6 +274,7 @@
           <li xml:lang="it">Consente di definire un server MCP da registry.modelcontextprotocol.io</li>
           <li xml:lang="ka">MCP სერვერის აღწერის დაშვება registry.modelcontextprotocol.io-დან</li>
           <li xml:lang="ko">registry.modelcontextprotocol.io에서 MCP 서버 정의를 활성화</li>
+          <li xml:lang="lv">MCP serveri var definēt no registry.modelcontextprotocol.io</li>
           <li xml:lang="nl">Maakt het mogelijk om een ​​MCP-server te definiëren vanuit registry.modelcontextprotocol.io</li>
           <li xml:lang="pt-BR">Permite definir um servidor MCP a partir de registry.modelcontextprotocol.io</li>
           <li xml:lang="ru">Добавлена возможность задать сервер MCP из реестра registry.modelcontextprotocol.io</li>
@@ -281,6 +294,7 @@
           <li xml:lang="it">Consente di definire un elenco di modelli quando l'istanza non li fornisce.</li>
           <li xml:lang="ka">დაშვება, განისაზღვროს მოდელების სია, როცა მას გაშვებული ასლი არ გაწვდით.</li>
           <li xml:lang="ko">인스턴스에서 제공하지 않을 때 모델 목록 정의를 허용합니다.</li>
+          <li xml:lang="lv">Modeļu sarakstu var definēt, ja instance tos nenodrošina.</li>
           <li xml:lang="nl">Maakt het mogelijk om een ​​lijst met modellen te definiëren wanneer een exemplaar deze niet zelf aanlevert.</li>
           <li xml:lang="pt-BR">Permite definir uma lista de modelos quando a instância não os fornece.</li>
           <li xml:lang="ru">Добавлена возможность задать список моделей, если сервер их не предоставляет.</li>
@@ -300,6 +314,7 @@
           <li xml:lang="it">Aggiunge il supporto per il server MCP</li>
           <li xml:lang="ka">დაემატა MCP სერვერის მხარდაჭერა</li>
           <li xml:lang="ko">MCP 서버 지원 추가</li>
+          <li xml:lang="lv">Pievienots MCP servera atbalsts</li>
           <li xml:lang="nl">Ondersteuning voor MCP-server toevoegen.</li>
           <li xml:lang="pt-BR">Adicionado suporte ao servidor MCP</li>
           <li xml:lang="ru">Добавлена поддержка серверов MCP</li>
@@ -319,6 +334,7 @@
           <li xml:lang="it">Aggiunge il supporto per il riconoscimento vocale</li>
           <li xml:lang="ka">დაემატა საუბრის ტექსტში გადაყვანის მხარდაჭერა</li>
           <li xml:lang="ko">음성 텍스트 변환 추가</li>
+          <li xml:lang="lv">Pievienots runas pārvēršanas tekstā atbalsts</li>
           <li xml:lang="nl">Ondersteuning voor Spraak naar tekst toevoegen</li>
           <li xml:lang="pt-BR">Adicionado suporte a fala para texto</li>
           <li xml:lang="ru">Добавлена поддержка распознавания речи</li>
@@ -344,6 +360,7 @@
           <li xml:lang="it">Aggiunge la discussione effimera</li>
           <li xml:lang="ka">დაემატა ეფემერული დისკუსიები</li>
           <li xml:lang="ko">휘발성 대화 추가</li>
+          <li xml:lang="lv">Pievienota īslaicīga diskusija</li>
           <li xml:lang="nl">Tijdelijke discussie toevoegen</li>
           <li xml:lang="pt-BR">Adicionado discussão efêmera</li>
           <li xml:lang="ru">Добавлены временные обсуждения</li>
@@ -365,6 +382,7 @@
           <li xml:lang="it">Aggiunge il supporto dei progetti</li>
           <li xml:lang="ka">დაემატა პროექტის მხარდაჭერა</li>
           <li xml:lang="ko">프로젝트 지원 추가</li>
+          <li xml:lang="lv">Pievienots projektu atbalsts</li>
           <li xml:lang="nl">Ondersteuning voor project toevoegen</li>
           <li xml:lang="pt-BR">Adicionado suporte a projeto</li>
           <li xml:lang="ru">Добавлена поддержка проектов</li>
@@ -386,6 +404,7 @@
           <li xml:lang="it">Aggiunge il supporto per le etichette</li>
           <li xml:lang="ka">დაემატა ჭდეების მხარდაჭერა</li>
           <li xml:lang="ko">태그 지원 추가</li>
+          <li xml:lang="lv">Pievienots birku atbalsts</li>
           <li xml:lang="nl">Ondersteuning voor tags toevoegen</li>
           <li xml:lang="pt-BR">Adicionado suporte a etiquetas</li>
           <li xml:lang="ru">Добавлена поддержка меток</li>
@@ -407,6 +426,7 @@
           <li xml:lang="it">Aggiunge il tipo MIME di KAIChat</li>
           <li xml:lang="ka">დაემატა KAIChat-ის mime ტიპი</li>
           <li xml:lang="ko">KAIChat MIME 형식 추가</li>
+          <li xml:lang="lv">Pievienots KAIChat MIME tips</li>
           <li xml:lang="nl">Mimetype van KAIChat toevoegen</li>
           <li xml:lang="pt-BR">Adicionado tipo MIME KAIChat</li>
           <li xml:lang="ru">Добавлен тип MIME для KAIChat</li>
@@ -428,6 +448,7 @@
           <li xml:lang="it">Consenti di avviare una chat rapida con una scorciatoia globale</li>
           <li xml:lang="ka">გლობალური მალსახმობით ჩატის სწრაფად დაწყება</li>
           <li xml:lang="ko">전역 단축키로 빠른 대화 시작</li>
+          <li xml:lang="lv">Ātru tērzēšanu var sākt ar globālu saīsni</li>
           <li xml:lang="nl">Een snelle chat starten met een wereldwijde sneltoets mogelijk maken</li>
           <li xml:lang="pt-BR">Permitir iniciar um chat rápido com um atalho global</li>
           <li xml:lang="ru">Добавлен запуск быстрого чата глобальной комбинацией клавиш</li>
@@ -450,6 +471,7 @@
           <li xml:lang="it">Aggiungi OrcaRouter</li>
           <li xml:lang="ka">დაემატა OrcaRouter</li>
           <li xml:lang="ko">OrcaRouter 추가</li>
+          <li xml:lang="lv">Pievienots OrcaRouter</li>
           <li xml:lang="nl">OrcaRouter toevoegen</li>
           <li xml:lang="pt-BR">Adicionar OrcaRouter</li>
           <li xml:lang="ru">Добавлен OrcaRouter</li>
@@ -478,6 +500,7 @@
           <li xml:lang="it">Aggiunge il supporto per il fork delle discussioni</li>
           <li xml:lang="ka">დაემატა დისკუსიის ფორკის მხარდაჭერა</li>
           <li xml:lang="ko">포크 대화 지원 추가</li>
+          <li xml:lang="lv">Pievienots diskusiju atzarošanas atbalsts</li>
           <li xml:lang="nl">Ondersteuning voor fork-discussie toevoegen.</li>
           <li xml:lang="pt-BR">Adicionar suporte para discussão sobre forks</li>
           <li xml:lang="ru">Добавлена поддержка ответвления обсуждений</li>
@@ -500,6 +523,7 @@
           <li xml:lang="it">Aggiunge istanza llamacpp</li>
           <li xml:lang="ka">დაემატა llamacpp-ის გაშვებული ასლების მხარდაჭერა</li>
           <li xml:lang="ko">llamacpp 인스턴스 추가</li>
+          <li xml:lang="lv">Pievienota llamacpp instance</li>
           <li xml:lang="nl">llamacpp-exemplaar toevoegen</li>
           <li xml:lang="pt-BR">Adiciona instância do llamacpp</li>
           <li xml:lang="ru">Добавлен экземпляр llamacpp</li>
@@ -522,6 +546,7 @@
           <li xml:lang="it">Aggiunge il supporto per ChatGPT, Novita AI, DeepInfra, Qwen.</li>
           <li xml:lang="ka">დაემატა ChatGPT-ის, Novita AI-ის, DeepInfra-ის და Qwen-ის მხარდაჭერა.</li>
           <li xml:lang="ko">ChatGPT, Novita AI, DeepInfra, Qwen 지원을 추가했습니다.</li>
+          <li xml:lang="lv">Pievienots ChatGPT, Novita AI, DeepInfra, Qwen atbalsts.</li>
           <li xml:lang="nl">Ondersteuning voor ChatGPT, Novita AI, DeepInfra, Qwen toevoegen.</li>
           <li xml:lang="pt-BR">Adicionado suporte à ChatGPT, Novita AI, DeepInfra e Qwen.</li>
           <li xml:lang="ru">Добавлена поддержка ChatGPT, Novita AI, DeepInfra и Qwen.</li>
@@ -544,6 +569,7 @@
           <li xml:lang="it">Aggiunge l'opzione da riga di comando per avviare Ollama locale.</li>
           <li xml:lang="ka">დაემატა CLI-ის პარამეტრი ლოკალური Ollama-ის გასაშვებად.</li>
           <li xml:lang="ko">로컬 Ollama를 시작하는 CLI 옵션을 추가했습니다.</li>
+          <li xml:lang="lv">Pievienota komandrindas opcija lokālās Ollama palaišanai.</li>
           <li xml:lang="nl">CLI-optie toevoegen voor het starten van lokaal Ollama.</li>
           <li xml:lang="pt-BR">Adiciona opção de CLI para iniciar o Ollama localmente.</li>
           <li xml:lang="ru">Добавлен параметр командной строки для запуска локального Ollama.</li>
@@ -566,6 +592,7 @@
           <li xml:lang="it">Aggiunge il supporto DBus.</li>
           <li xml:lang="ka">დაემატა DBus-ის მხარდაჭერა.</li>
           <li xml:lang="ko">DBus 지원을 추가했습니다.</li>
+          <li xml:lang="lv">Pievienots DBus atbalsts.</li>
           <li xml:lang="nl">Ondersteuning voor DBus toevoegen.</li>
           <li xml:lang="pt-BR">Adiciona suporte ao DBus.</li>
           <li xml:lang="ru">Добавлена поддержка DBus.</li>
@@ -588,6 +615,7 @@
           <li xml:lang="it">Aggiunge il supporto per le estensioni interne.</li>
           <li xml:lang="ka">დაემატა შიდა დამატების მხარდაჭერა.</li>
           <li xml:lang="ko">내부 플러그인 지원을 추가했습니다.</li>
+          <li xml:lang="lv">Pievienots iekšējo spraudņu atbalsts.</li>
           <li xml:lang="nl">Ondersteuning voor interne plug-in toevoegen.</li>
           <li xml:lang="pt-BR">Adiciona suporte à plugin interno.</li>
           <li xml:lang="ru">Добавлена поддержка внутренних модулей.</li>
@@ -610,6 +638,7 @@
           <li xml:lang="it">Aggiunge il supporto Server MCP.</li>
           <li xml:lang="ka">დაემატა MCP სერვერის მხარდაჭერა.</li>
           <li xml:lang="ko">MCP 서버 지원을 추가했습니다.</li>
+          <li xml:lang="lv">Pievienots MCP servera atbalsts.</li>
           <li xml:lang="nl">Ondersteuning voor MCP-server toevoegen.</li>
           <li xml:lang="pt-BR">Adiciona suporte ao servidor MCP.</li>
           <li xml:lang="ru">Добавлена поддержка серверов MCP.</li>
@@ -632,6 +661,7 @@
           <li xml:lang="it">Mostra i metadati degli strumenti interni.</li>
           <li xml:lang="ka">შიდა ხელსაწყოების მეტამონაცემთა ჩვენება.</li>
           <li xml:lang="ko">내부 도구 메타데이터를 표시합니다.</li>
+          <li xml:lang="lv">Rāda iekšējo rīku metadatus.</li>
           <li xml:lang="nl">Toon metagegevens van interne hulpmiddelen.</li>
           <li xml:lang="pt-BR">Mostrar metadados das ferramentas internas.</li>
           <li xml:lang="ru">Показываются метаданные внутренних инструментов.</li>
@@ -654,6 +684,7 @@
           <li xml:lang="it">Aggiunge il supporto KCM.</li>
           <li xml:lang="ka">დაემატა KCM-ის მხარდაჭერა.</li>
           <li xml:lang="ko">KCM 지원을 추가했습니다.</li>
+          <li xml:lang="lv">Pievienots KCM atbalsts.</li>
           <li xml:lang="nl">KCM-ondersteuning toevoegen.</li>
           <li xml:lang="pt-BR">Adiciona suporte ao KCM.</li>
           <li xml:lang="ru">Добавлена поддержка модуля настройки (KCM).</li>
@@ -676,6 +707,7 @@
           <li xml:lang="it">Aggiunge il supporto dell'istanza Sarvam.</li>
           <li xml:lang="ka">დაემატა Sarvam-ის გაშვებული ასლების მხარდაჭერა.</li>
           <li xml:lang="ko">Sarvam 인스턴스 지원을 추가했습니다.</li>
+          <li xml:lang="lv">Pievienots Sarvam instances atbalsts.</li>
           <li xml:lang="nl">Ondersteuning voor Sarvam-exemplaar toevoegen.</li>
           <li xml:lang="pt-BR">Adiciona suporte à instância do Sarvam.</li>
           <li xml:lang="ru">Добавлена поддержка экземпляров Sarvam.</li>
@@ -698,6 +730,7 @@
           <li xml:lang="it">Aggiunge la finestra di debug del database.</li>
           <li xml:lang="ka">დაემატა მონაცემთა ბაზის გამართვის დიალოგური ფანჯარა.</li>
           <li xml:lang="ko">데이터베이스 디버그 대화 상자를 추가했습니다.</li>
+          <li xml:lang="lv">Pievienots datubāzes atkļūdošanas dialoglodziņš.</li>
           <li xml:lang="nl">Voeg een dialoogvenster voor databasefoutopsporing toe.</li>
           <li xml:lang="pt-BR">Adicionada caixa de diálogo de depuração do banco de dados.</li>
           <li xml:lang="ru">Добавлено диалоговое окно отладки базы данных.</li>
@@ -720,6 +753,7 @@
           <li xml:lang="it">Visualizza le informazioni di risposta relative alla durata, al numero di token, ecc.</li>
           <li xml:lang="ka">პასუხის ინფორმაციის ჩვენება ხანგრძლივობის, ტოკენების რაოდენობის და ა.შ. ჩვენება.</li>
           <li xml:lang="ko">답장에 걸린 시간, 토큰 개수 등 정보를 표시합니다.</li>
+          <li xml:lang="lv">Rāda informāciju par atbildi: ilgumu, marķieru skaitu u. c.</li>
           <li xml:lang="nl">Toon antwoordinformatie over de duur, het aantal tokens, enz.</li>
           <li xml:lang="pt-BR">Exibir informações da resposta sobre a duração, número de tokens, etc.</li>
           <li xml:lang="ru">Показываются сведения об ответе: длительность, число токенов и т.д.</li>
@@ -742,6 +776,7 @@
           <li xml:lang="it">Consente l'esportazione in formato PDF.</li>
           <li xml:lang="ka">PDF-ში გატანის დაშვება.</li>
           <li xml:lang="ko">PDF 내보내기를 할 수 있습니다.</li>
+          <li xml:lang="lv">Var eksportēt kā PDF.</li>
           <li xml:lang="nl">Sta exporteren als PDF toe.</li>
           <li xml:lang="pt-BR">Permite exportar como PDF.</li>
           <li xml:lang="ru">Добавлена возможность экспорта в PDF.</li>
@@ -764,6 +799,7 @@
           <li xml:lang="it">Aggiunge il supporto per LMStudio.</li>
           <li xml:lang="ka">დაემატა LMStudio-ის მხარდაჭერა.</li>
           <li xml:lang="ko">LMStudio 지원을 추가했습니다.</li>
+          <li xml:lang="lv">Pievienots LMStudio atbalsts.</li>
           <li xml:lang="nl">Ondersteuning voor hulpmiddelen toevoegen.</li>
           <li xml:lang="pt-BR">Adiciona suporte ao LMStudio.</li>
           <li xml:lang="ru">Добавлена поддержка LMStudio.</li>
@@ -792,6 +828,7 @@
           <li xml:lang="it">Aggiunge il supporto per l'istanza Grok.</li>
           <li xml:lang="ka">დაემატა Grok-ის გაშვებული ასლების მხარდაჭერა.</li>
           <li xml:lang="ko">그록 인스턴스 지원을 추가했습니다.</li>
+          <li xml:lang="lv">Pievienots Grok instances atbalsts.</li>
           <li xml:lang="nl">Ondersteuning voor Grok-exemplaar toevoegen.</li>
           <li xml:lang="pt-BR">Adiciona suporte à instância do Grok.</li>
           <li xml:lang="ru">Добавлена поддержка экземпляров Grok.</li>
@@ -814,6 +851,7 @@
           <li xml:lang="it">Aggiunge il supporto per le segnalazioni degli utenti.</li>
           <li xml:lang="ka">დაემატა მომხმარებლის უკუკავშირის მხარდაჭერა.</li>
           <li xml:lang="ko">사용자 피드백 지원을 추가했습니다.</li>
+          <li xml:lang="lv">Pievienots lietotāju atsauksmju atbalsts.</li>
           <li xml:lang="nl">Ondersteuning terugkoppeling van gebruiker toevoegen.</li>
           <li xml:lang="pt-BR">Adiciona suporte a feedback do usuário.</li>
           <li xml:lang="ru">Добавлена поддержка обратной связи.</li>
@@ -836,6 +874,7 @@
           <li xml:lang="it">Consente di mostrare le informazioni sul modello.</li>
           <li xml:lang="ka">მოდელის ინფორმაციის ჩვენების დაშვება.</li>
           <li xml:lang="ko">모델 정보를 볼 수 있습니다.</li>
+          <li xml:lang="lv">Var parādīt modeļa informāciju.</li>
           <li xml:lang="nl">Sta tonen van modelinformatie toe.</li>
           <li xml:lang="pt-BR">Permite mostrar informações do modelo.</li>
           <li xml:lang="ru">Добавлен показ сведений о модели.</li>
@@ -858,6 +897,7 @@
           <li xml:lang="it">Aggiungere il supporto per l'importazione delle chat.</li>
           <li xml:lang="ka">დაემატა ჩატის შემოტანის მხარდაჭერა.</li>
           <li xml:lang="ko">대화 가져오기 지원을 추가했습니다.</li>
+          <li xml:lang="lv">Pievienots tērzēšanu importēšanas atbalsts.</li>
           <li xml:lang="nl">Ondersteuning voor chat importeren toevoegen.</li>
           <li xml:lang="pt-BR">Adiciona suporte a importação de bate-papo.</li>
           <li xml:lang="ru">Добавлена поддержка импорта чатов.</li>
@@ -880,6 +920,7 @@
           <li xml:lang="it">Aggiunge il supporto per Ollama in linea.</li>
           <li xml:lang="ka">დაემატა Ollama Online-ის მხარდაჭერა.</li>
           <li xml:lang="ko">Ollama 온라인 지원을 추가했습니다.</li>
+          <li xml:lang="lv">Pievienots Ollama Online atbalsts.</li>
           <li xml:lang="nl">Ondersteuning voor Ollama online toevoegen.</li>
           <li xml:lang="pt-BR">Adiciona suporte ao Ollama Online.</li>
           <li xml:lang="ru">Добавлена поддержка Ollama Online.</li>
@@ -902,6 +943,7 @@
           <li xml:lang="it">Aggiunge il supporto per Ollama Cloud.</li>
           <li xml:lang="ka">დაემატა Ollama Cloud-ის მხარდაჭერა.</li>
           <li xml:lang="ko">Ollama 클라우드 지원을 추가했습니다.</li>
+          <li xml:lang="lv">Pievienots Ollama Cloud atbalsts.</li>
           <li xml:lang="nl">Ondersteuning voor Ollama Cloud toevoegen.</li>
           <li xml:lang="pt-BR">Adiciona suporte ao Ollama Cloud.</li>
           <li xml:lang="ru">Добавлена поддержка Ollama Cloud.</li>
@@ -924,6 +966,7 @@
           <li xml:lang="it">Consente di duplicare la chat.</li>
           <li xml:lang="ka">ჩატის დუბლირების დაშვება.</li>
           <li xml:lang="ko">대화를 복제하는 것을 허용합니다.</li>
+          <li xml:lang="lv">Tērzēšanu var dublēt.</li>
           <li xml:lang="nl">Sta dupliceren van chat toe.</li>
           <li xml:lang="pt-BR">Permite duplicar o bate-papo.</li>
           <li xml:lang="ru">Добавлено создание копии чата.</li>
@@ -946,6 +989,7 @@
           <li xml:lang="it">Aggiunge il supporto per l'impostazione Keep Alive di Ollama.</li>
           <li xml:lang="ka">დაემატა Ollama Keep Alive-ის მხარდაჭერა.</li>
           <li xml:lang="ko">Ollama Keep Alive 설정 지원을 추가했습니다.</li>
+          <li xml:lang="lv">Pievienots Ollama iestatījuma Keep Alive atbalsts.</li>
           <li xml:lang="nl">Ondersteuning voor instelling Ollama levend houden toevoegen.</li>
           <li xml:lang="pt-BR">Adicionada a opção "Manter vivo" para o Ollama.</li>
           <li xml:lang="ru">Добавлена поддержка параметра Keep Alive для Ollama.</li>
@@ -968,6 +1012,7 @@
           <li xml:lang="it">Mostra il registro di Ollama.</li>
           <li xml:lang="ka">Ollama-ის ჟურნალის ჩვენება.</li>
           <li xml:lang="ko">Ollama 로그를 표시합니다.</li>
+          <li xml:lang="lv">Rāda Ollama žurnālu.</li>
           <li xml:lang="nl">Ollama-log tonen.</li>
           <li xml:lang="pt-BR">Mostra registro do Ollama.</li>
           <li xml:lang="ru">Добавлен показ журнала Ollama.</li>
@@ -990,6 +1035,7 @@
           <li xml:lang="it">Consente di esporre Ollama alla rete locale.</li>
           <li xml:lang="ka">Ollama-ის ლოკალურ ქსელში გამოჩენის დაშვება.</li>
           <li xml:lang="ko">Ollama를 로컬 네트워크에서 탐색할 수 있도록 허용합니다.</li>
+          <li xml:lang="lv">Ollama var padarīt pieejamu lokālajā tīklā.</li>
           <li xml:lang="nl">Sta toe dat Ollama blootgesteld wordt in het lokale netwerk.</li>
           <li xml:lang="pt-BR">Permitir que o Ollama seja exposto à rede local.</li>
           <li xml:lang="ru">Добавлена возможность сделать Ollama доступным в локальной сети.</li>
@@ -1012,6 +1058,7 @@
           <li xml:lang="it">Aggiunge supporto al pensiero.</li>
           <li xml:lang="ka">დაემატა ფიქრის მხარდაჭერა.</li>
           <li xml:lang="ko">생각 지원을 추가했습니다.</li>
+          <li xml:lang="lv">Pievienots domāšanas atbalsts.</li>
           <li xml:lang="nl">Ondersteuning voor denken toevoegen.</li>
           <li xml:lang="pt-BR">Adiciona suporte ao raciocínio.</li>
           <li xml:lang="ru">Добавлена поддержка режима размышления.</li>
@@ -1040,6 +1087,7 @@
           <li xml:lang="it">Consenti di copiare il codice del blocco negli appunti.</li>
           <li xml:lang="ka">ბლოკის კოდის ბუფერში კოპირების დაშვება.</li>
           <li xml:lang="ko">블록 코드를 클립보드에 복사할 수 있습니다.</li>
+          <li xml:lang="lv">Koda bloku var kopēt starpliktuvē.</li>
           <li xml:lang="nl">Toestaan blokcode naar klembord te kopiëren.</li>
           <li xml:lang="pt-BR">Permite copiar código de bloco para a área de transferência.</li>
           <li xml:lang="ru">Добавлена возможность копировать блок кода в буфер обмена.</li>
@@ -1062,6 +1110,7 @@
           <li xml:lang="it">Mostra il numero di stringhe trovate nella barra di stato.</li>
           <li xml:lang="ka">ნაპოვნი სტრიქონების რაოდენობის ჩვენება სტატუსის ზოლში.</li>
           <li xml:lang="ko">상태 표시줄에 찾은 문자열 개수를 표시합니다.</li>
+          <li xml:lang="lv">Statusa joslā rāda atrasto virkņu skaitu.</li>
           <li xml:lang="nl">Toon het aantal gevonden tekenreeksen in de statusbalk.</li>
           <li xml:lang="pt-BR">Mostra o número de strings encontrados na barra de status.</li>
           <li xml:lang="ru">Число найденных строк показывается в строке состояния.</li>
@@ -1084,6 +1133,7 @@
           <li xml:lang="it">Implementa la ricerca rapida.</li>
           <li xml:lang="ka">განხორციელდა სწრაფი ძებნა.</li>
           <li xml:lang="ko">빠른 검색을 구현했습니다.</li>
+          <li xml:lang="lv">Realizēta ātrā meklēšana.</li>
           <li xml:lang="nl">Snelle zoekactie implementeren.</li>
           <li xml:lang="pt-BR">Implementa a pesquisa rápida.</li>
           <li xml:lang="ru">Реализован быстрый поиск.</li>
@@ -1106,6 +1156,7 @@
           <li xml:lang="it">Aggiunge una barra di ricerca rapida nella finestra di richiesta rapida.</li>
           <li xml:lang="ka">დაემატა სწრაფი ძებნის პანელი სწრაფი კითხვის დიალოგში.</li>
           <li xml:lang="ko">빠른 질문 대화 상자에 빠른 검색 표시줄을 추가했습니다.</li>
+          <li xml:lang="lv">Ātrā jautājuma dialogā pievienota ātrās meklēšanas josla.</li>
           <li xml:lang="nl">Voeg een snelle zoekbalk toe in de dialoog snelle vraag.</li>
           <li xml:lang="pt-BR">Adiciona uma barra de pesquisa rápida na janela de perguntas rápidas.</li>
           <li xml:lang="ru">Добавлена панель быстрого поиска в диалог «Быстрый запрос».</li>
@@ -1128,6 +1179,7 @@
           <li xml:lang="it">Aggiunge il valore di configurazione delle impostazioni di ripristino.</li>
           <li xml:lang="ka">დაემატა პარამეტრების კონფიგურაციის მნიშვნელობის აღდგენა.</li>
           <li xml:lang="ko">설정 값 복원을 추가했습니다.</li>
+          <li xml:lang="lv">Pievienota konfigurēto iestatījumu vērtību atjaunošana.</li>
           <li xml:lang="nl">Voeg waarde van instellingen van herstelconfiguratie.</li>
           <li xml:lang="pt-BR">Adiciona o valor de restauração das configurações.</li>
           <li xml:lang="ru">Добавлено восстановление значений параметров.</li>
@@ -1150,6 +1202,7 @@
           <li xml:lang="it">Consenti di configurare la conversione da testo a voce.</li>
           <li xml:lang="ka">ტექსტის წარმოთქმის მორგების დაშვება.</li>
           <li xml:lang="ko">텍스트 읽어주기 옵션을 설정할 수 있습니다.</li>
+          <li xml:lang="lv">Var konfigurēt teksta pārvēršanu runā.</li>
           <li xml:lang="nl">Sta configureren van tekst-naar-spraak toe.</li>
           <li xml:lang="pt-BR">Permite configurar texto para fala.</li>
           <li xml:lang="ru">Добавлена возможность настройки синтеза речи.</li>
@@ -1172,6 +1225,7 @@
           <li xml:lang="it">Aggiungi il nome dell'icona dell'estensione.</li>
           <li xml:lang="ka">დაემატა ხელსაწყოს დამატების ხატულას სახელი.</li>
           <li xml:lang="ko">도구 플러그인 아이콘 이름을 추가했습니다.</li>
+          <li xml:lang="lv">Pievienots rīka spraudņa ikonas nosaukums.</li>
           <li xml:lang="nl">Pictogramnaam van hulpmiddelplug-in toevoegen</li>
           <li xml:lang="pt-BR">Adiciona nome do ícone do plugin de ferramenta.</li>
           <li xml:lang="ru">Добавлено имя значка модуля инструмента.</li>
@@ -1194,6 +1248,7 @@
           <li xml:lang="it">Aggiunge il supporto degli allegati.</li>
           <li xml:lang="ka">დაემატა ფაილების მიმაგრების მხარდაჭერა.</li>
           <li xml:lang="ko">첨부 지원을 추가했습니다.</li>
+          <li xml:lang="lv">Pievienots pielikumu atbalsts.</li>
           <li xml:lang="nl">Ondersteuning voor bijlage toevoegen.</li>
           <li xml:lang="pt-BR">Adiciona suporte a anexos.</li>
           <li xml:lang="ru">Добавлена поддержка вложений.</li>
@@ -1216,6 +1271,7 @@
           <li xml:lang="it">Aggiunge una nuova icona.</li>
           <li xml:lang="ka">დაემატა ახალი ხატულა.</li>
           <li xml:lang="ko">새 아이콘을 추가했습니다.</li>
+          <li xml:lang="lv">Pievienota jauna ikona.</li>
           <li xml:lang="nl">Nieuw pictogram toevoegen.</li>
           <li xml:lang="pt-BR">Adiciona novo ícone.</li>
           <li xml:lang="ru">Добавлен новый значок.</li>
@@ -1238,6 +1294,7 @@
           <li xml:lang="it">Aggiunge la riga di comando per il debug.</li>
           <li xml:lang="ka">დაემატა გამართვის ბრძანების სტრიქონი.</li>
           <li xml:lang="ko">디버그 명령행을 추가했습니다.</li>
+          <li xml:lang="lv">Pievienota atkļūdošanas komandrinda.</li>
           <li xml:lang="nl">Opdrachtregel voor debuggen toevoegen.</li>
           <li xml:lang="pt-BR">Adiciona depuração da linha de comando.</li>
           <li xml:lang="ru">Добавлен параметр командной строки для отладки.</li>
@@ -1260,6 +1317,7 @@
           <li xml:lang="it">Aggiunge le estensioni per gli strumenti wikipedia, meteo (forniti da kaichat-addons).</li>
           <li xml:lang="ka">დაემატა ვიკიპედიის და ამინდის დამატებები (მოგაწოდებთ kaichat-addons).</li>
           <li xml:lang="ko">위키백과, 날씨 도구 플러그인(kaichat-addons에서 제공)을 추가했습니다.</li>
+          <li xml:lang="lv">Pievienoti Wikipedia un laikapstākļu rīku spraudņi (nodrošina kaichat-addons).</li>
           <li xml:lang="nl">Voeg wikipedia toe, hulpmiddelplug-ins voor weer (geleverd door kaichat-addons).</li>
           <li xml:lang="pt-BR">Adicionada wikipedia, plug-ins de ferramentas meteorológicas (fornecidos por kaichat-addons).</li>
           <li xml:lang="ru">Добавлены модули инструментов «Википедия» и «Погода» (из kaichat-addons).</li>
@@ -1282,6 +1340,7 @@
           <li xml:lang="it">Memorizza le informazioni digitate in sospeso nella banca dati.</li>
           <li xml:lang="ka">დარჩენილი აკრეფილი ინფორმაციის შენახვა მონაცემთა ბაზაში.</li>
           <li xml:lang="ko">대기 중인 형식 정보를 데이터베이스에 저장합니다.</li>
+          <li xml:lang="lv">Gaidošā ievadītā informācija tiek glabāta datubāzē.</li>
           <li xml:lang="nl">Sla wachtende getypte informatie op in de database.</li>
           <li xml:lang="pt-BR">Armazenar informações digitadas pendentes no banco de dados.</li>
           <li xml:lang="ru">Набранный, но не отправленный текст сохраняется в базе данных.</li>
@@ -1304,6 +1363,7 @@
           <li xml:lang="it">Consente di aggiungere allegati dalla riga di comando.</li>
           <li xml:lang="ka">ბრძანების სტრიქონიდან მიმაგრებული ფაილების დამატების დაშვება.</li>
           <li xml:lang="ko">명령행에서 첨부 파일을 추가할 수 있습니다.</li>
+          <li xml:lang="lv">Pielikumu datnes var pievienot no komandrindas.</li>
           <li xml:lang="nl">Sta het toevoegen van bestanden als bijlage toe vanaf de opdrachtregel.</li>
           <li xml:lang="pt-BR">Permitir adicionar arquivos anexos a partir da linha de comando.</li>
           <li xml:lang="ru">Добавлена возможность прикреплять файлы из командной строки.</li>
@@ -1326,6 +1386,7 @@
           <li xml:lang="it">Aggiunge l'icona nella configurazione dei modelli ollama.</li>
           <li xml:lang="ka">დაემატა ხატულა ollama-ის მოდელების მოსარგებად.</li>
           <li xml:lang="ko">Ollama 모델 설정 아이콘을 추가했습니다.</li>
+          <li xml:lang="lv">Pievienota ikona Ollama modeļu konfigurēšanā.</li>
           <li xml:lang="nl">Pictogram toevoegen in configureren van ollama-modellen.</li>
           <li xml:lang="pt-BR">Adicionado ícone na configuração dos modelos ollama.</li>
           <li xml:lang="ru">Добавлен значок в окне настройки моделей Ollama.</li>
@@ -1348,6 +1409,7 @@
           <li xml:lang="it">Consentire l'uso di variabili d'ambiente specifiche di Ollama.</li>
           <li xml:lang="ka">Ollama-ის მითითებული გარემოს ცვლადების გამოყენების დაშვება.</li>
           <li xml:lang="ko">특정한 Ollama 환경 변수를 지정할 수 있습니다.</li>
+          <li xml:lang="lv">Var izmantot konkrētus Ollama vides mainīgos.</li>
           <li xml:lang="nl">Sta het gebruik van specifieke Ollama omgevingsvariabelen toe.</li>
           <li xml:lang="pt-BR">Permite o uso de variáveis ​​de ambiente específicas do Ollama.</li>
           <li xml:lang="ru">Добавлена возможность использовать определённые переменные окружения Ollama.</li>
@@ -1370,6 +1432,7 @@
           <li xml:lang="it">Corregge l'invocazione delle estensioni multi-strumento.</li>
           <li xml:lang="ka">გასწორდა ერთზე მეტი ხელსაწყოს დამატების გამოძახება.</li>
           <li xml:lang="ko">다중 도구 플러그인 호출을 수정했습니다.</li>
+          <li xml:lang="lv">Labota vairāku rīku spraudņu izsaukšana.</li>
           <li xml:lang="nl">Aanroepen van plug-ins van multi-hulpmiddelen repareren</li>
           <li xml:lang="pt-BR">Corrige a chamada de plugins de ferramentas múltiplas.</li>
           <li xml:lang="ru">Исправлен вызов нескольких модулей инструментов.</li>
@@ -1398,6 +1461,7 @@
           <li xml:lang="it">Aggiunge finestra Domanda rapida.</li>
           <li xml:lang="ka">სწრაფი კითხვის დიალოგის დამატება.</li>
           <li xml:lang="ko">빠른 질문 대화 상자를 추가했습니다.</li>
+          <li xml:lang="lv">Pievienots ātrā jautājuma dialogs.</li>
           <li xml:lang="nl">Dialoog van Snel vragen toevoegen.</li>
           <li xml:lang="pt-BR">Adiciona diálogo de pergunta rápida.</li>
           <li xml:lang="ru">Добавлен диалог «Быстрый запрос».</li>
@@ -1420,6 +1484,7 @@
           <li xml:lang="it">Consente di scaricare Ollama su Windows/MacOs.</li>
           <li xml:lang="ka">Ollama-ის გადმოწერის დაშვება Windows/macOS-ზე.</li>
           <li xml:lang="ko">Windows/macOS에서 Ollama를 다운로드할 수 있습니다.</li>
+          <li xml:lang="lv">Ollama var lejupielādēt Windows/macOS sistēmā.</li>
           <li xml:lang="nl">Toestaan Ollama te downloaden op Windows/MacOs.</li>
           <li xml:lang="pt-BR">Permitir o download do Ollama no Windows/MacOs.</li>
           <li xml:lang="ru">Добавлена возможность загрузки Ollama в Windows и macOS.</li>
@@ -1442,6 +1507,7 @@
           <li xml:lang="it">Utilizzo del prompt durante la chat.</li>
           <li xml:lang="ka">მოთხოვნის ზოლის გამოყენება ჩატისას.</li>
           <li xml:lang="ko">대화 중에 프롬프트를 사용할 수 있습니다.</li>
+          <li xml:lang="lv">Tērzēšanas laikā izmanto uzvedni.</li>
           <li xml:lang="nl">Gebruik prompt tijdens chating.</li>
           <li xml:lang="pt-BR">Uso do prompt durante o bate-papo.</li>
           <li xml:lang="ru">Системная подсказка используется во время общения.</li>
@@ -1464,6 +1530,7 @@
           <li xml:lang="it">Aggiunge testo condiviso e l'estensione di collegamento web.</li>
           <li xml:lang="ka">დაემატა გაზიარებული ტექსტის და ვებ-მალსახმობის დამატება.</li>
           <li xml:lang="ko">공유된 텍스트와 웹 바로 가기 플러그인을 추가했습니다.</li>
+          <li xml:lang="lv">Pievienoti teksta kopīgošanas un tīmekļa saīsnes spraudņi.</li>
           <li xml:lang="nl">Plug-in voor gedeelde tekst en websneltoets toevoegen.</li>
           <li xml:lang="pt-BR">Adição dos plugins de texto compartilhado e de atalho da web.</li>
           <li xml:lang="ru">Добавлены модули «Поделиться текстом» и «Веб-сокращение».</li>
@@ -1486,6 +1553,7 @@
           <li xml:lang="it">Consente di configurare le estensioni.</li>
           <li xml:lang="ka">დამატებების მორგების დაშვება.</li>
           <li xml:lang="ko">플러그인을 설정할 수 있습니다.</li>
+          <li xml:lang="lv">Spraudņus var konfigurēt.</li>
           <li xml:lang="nl">Sta configureren van plug-ins toe.</li>
           <li xml:lang="pt-BR">Permite configurar plugins.</li>
           <li xml:lang="ru">Добавлена возможность настройки модулей.</li>
@@ -1508,6 +1576,7 @@
           <li xml:lang="it">Aggiunge un nuovo oggetto di aggiornamento.</li>
           <li xml:lang="ka">ახალი განახლების ვიჯეტის დამატება.</li>
           <li xml:lang="ko">새 업데이트 위젯을 추가했습니다.</li>
+          <li xml:lang="lv">Pievienots jauns atjaunināšanas logrīks.</li>
           <li xml:lang="nl">Nieuw widget voor bijwerken toevoegen.</li>
           <li xml:lang="pt-BR">Adiciona novo widget atualizado.</li>
           <li xml:lang="ru">Добавлен новый виджет обновления.</li>
@@ -1530,6 +1599,7 @@
           <li xml:lang="it">Aggiunge un indicatore di avanzamento nell'elenco delle chat.</li>
           <li xml:lang="ka">მიმდინარეობის მაჩვენების დამატება ჩატების სიასი.</li>
           <li xml:lang="ko">대화 목록에 진행 표시기를 추가했습니다.</li>
+          <li xml:lang="lv">Tērzēšanu sarakstā pievienots progresa indikators.</li>
           <li xml:lang="nl">Voortgangsindicatie in chatlijst toevoegen.</li>
           <li xml:lang="pt-BR">Adiciona indicador de progresso na lista de bate-papos.</li>
           <li xml:lang="ru">Добавлен индикатор выполнения в списке чатов.</li>
@@ -1552,6 +1622,7 @@
           <li xml:lang="it">Consente di configurare la dimensione del carattere.</li>
           <li xml:lang="ka">ფონტის ზომის შეცვლის დაშვება.</li>
           <li xml:lang="ko">글꼴 크기를 변경할 수 있습니다.</li>
+          <li xml:lang="lv">Var mainīt fonta izmēru.</li>
           <li xml:lang="nl">Sta wijzigen van tekengrootte toe.</li>
           <li xml:lang="pt-BR">Permite alterar o tamanho da fonte.</li>
           <li xml:lang="ru">Добавлена возможность изменять размер шрифта.</li>
@@ -1574,6 +1645,7 @@
           <li xml:lang="it">Aggiunge la riga di comando per aggiungere una nuova stanza di chat, visualizzando l'elenco delle istanze.</li>
           <li xml:lang="ka">დაემატა ბრძანებების სტრიქონი ახალი ჩატის ოთახების დასამატებლად და გაშვებული ასლების სიის გამოსატანად.</li>
           <li xml:lang="ko">새 대화방을 추가하고 인스턴스 목록을 표시하는 명령행 옵션을 추가했습니다.</li>
+          <li xml:lang="lv">Pievienota komandrinda jaunas tērzēšanas istabas pievienošanai un instanču saraksta parādīšanai.</li>
           <li xml:lang="nl">Opdrachtregel toevoegen voor toevoegen van nieuwe chatroom, die lijst met exemplaren toont.</li>
           <li xml:lang="pt-BR">Adiciona item de linha de comando para adicionar nova sala de bate-papo, exibindo lista de instâncias.</li>
           <li xml:lang="ru">Добавлены параметры командной строки для создания нового чата и вывода списка экземпляров.</li>
@@ -1596,6 +1668,7 @@
           <li xml:lang="it">Aggiunge il supporto per il controllo ortografico.</li>
           <li xml:lang="ka">დაემატა მართლწერის შემოწმების მხარდაჭერა.</li>
           <li xml:lang="ko">맞춤법 검사 지원을 추가했습니다.</li>
+          <li xml:lang="lv">Pievienots pareizrakstības pārbaudes atbalsts.</li>
           <li xml:lang="nl">Ondersteuning voor spellingcontrole toevoegen.</li>
           <li xml:lang="pt-BR">Adiciona suporte à verificação ortográfica.</li>
           <li xml:lang="ru">Добавлена поддержка проверки орфографии.</li>
@@ -1618,6 +1691,7 @@
           <li xml:lang="it">Aggiunge una finestra a comparsa di notifica al termine dello scaricamento del modello.</li>
           <li xml:lang="ka">გაფრთხილების მხტუნარას დამატება მოდელის გადმოწერის დასრულებსიას.</li>
           <li xml:lang="ko">모델 다운로드가 완료되었을 때 알림 팝업을 추가했습니다.</li>
+          <li xml:lang="lv">Pievienots uznirstošs paziņojums, kad modeļa lejupielāde pabeigta.</li>
           <li xml:lang="nl">Voeg opkomende melding toe wanneer downloaden van het model is gedaan.</li>
           <li xml:lang="pt-BR">Adicionar pop-up de notificação quando o download do modelo for concluído.</li>
           <li xml:lang="ru">Добавлено всплывающее уведомление о завершении загрузки модели.</li>
@@ -1640,6 +1714,7 @@
           <li xml:lang="it">Consente di salvare e ripristinare il testo e la posizione della barra di scorrimento.</li>
           <li xml:lang="ka">ტექსტისა და ჩოჩიას მდებარეობის შენახვისა და აღდგენის დაშვება.</li>
           <li xml:lang="ko">텍스트와 스크롤바 위치 저장과 복원을 지원합니다.</li>
+          <li xml:lang="lv">Var saglabāt un atjaunot tekstu un ritjoslas pozīciju.</li>
           <li xml:lang="nl">Sta het opslaan en herstellen van tekst en schuifbalkpositie toe.</li>
           <li xml:lang="pt-BR">Permite salvar e restaurar texto e posição da barra de rolagem.</li>
           <li xml:lang="ru">Добавлена возможность сохранения и восстановления положения текста и полосы прокрутки.</li>
@@ -1662,6 +1737,7 @@
           <li xml:lang="it">Consente di salvare e ripristinare la chat attuale.</li>
           <li xml:lang="ka">მიმდინარე ჩატის შენახვისა და აღდგენის დაშვება.</li>
           <li xml:lang="ko">현재 대화를 저장하고 복원할 수 있습니다.</li>
+          <li xml:lang="lv">Var saglabāt un atjaunot pašreizējo tērzēšanu.</li>
           <li xml:lang="nl">Sta het opslaan en herstellen van huidige chat toe.</li>
           <li xml:lang="pt-BR">Permite salvar e restaurar o bate-papo atual.</li>
           <li xml:lang="ru">Добавлена возможность сохранения и восстановления текущего чата.</li>
@@ -1684,6 +1760,7 @@
           <li xml:lang="it">Aggiunge l'opzione per mostrare delle chat dei titoli.</li>
           <li xml:lang="ka">დაემატა არჩევანი ჩატების სათაურების სიის საჩვენებლად.</li>
           <li xml:lang="ko">전체 대화의 제목 목록을 가져오는 옵션을 추가했습니다.</li>
+          <li xml:lang="lv">Pievienota opcija tērzēšanu virsrakstu saraksta rādīšanai.</li>
           <li xml:lang="nl">Optie toevoegen voor het tonen van de lijst met titels van chats.</li>
           <li xml:lang="pt-BR">Adicionar opção para mostrar lista de títulos de bate-papos.</li>
           <li xml:lang="ru">Добавлен параметр для вывода списка названий чатов.</li>
@@ -1706,6 +1783,7 @@
           <li xml:lang="it">Aggiunge il supporto per gli strumenti.</li>
           <li xml:lang="ka">დაემატა ხელსაწყოების მხარდაჭერა.</li>
           <li xml:lang="ko">도구 지원을 추가했습니다.</li>
+          <li xml:lang="lv">Pievienots rīku atbalsts.</li>
           <li xml:lang="nl">Ondersteuning voor hulpmiddelen toevoegen.</li>
           <li xml:lang="pt-BR">Adiciona suporte à ferramentas.</li>
           <li xml:lang="ru">Добавлена поддержка инструментов.</li>
@@ -1728,6 +1806,7 @@
           <li xml:lang="it">Consente di passare dall'identificatore di chat.</li>
           <li xml:lang="ka">ჩატის იდენტიფიკატორიდან გადართვის დაშვება.</li>
           <li xml:lang="ko">대화 식별자를 사용하여 전환을 추가했습니다.</li>
+          <li xml:lang="lv">Var pārslēgties pēc tērzēšanas identifikatora.</li>
           <li xml:lang="nl">Sta toe om te schakelen van identifier van chat.</li>
           <li xml:lang="pt-BR">Permite alternar entre identificador de bate-papo.</li>
           <li xml:lang="ru">Добавлено переключение на чат по идентификатору.</li>
@@ -1750,6 +1829,7 @@
           <li xml:lang="it">Aggiungi lo strumento Data e ora attuali.</li>
           <li xml:lang="ka">დაემატა მიმდინარე თარიღისა და დროის ხელსაწყო.</li>
           <li xml:lang="ko">현재 날짜와 시간 도구를 추가했습니다.</li>
+          <li xml:lang="lv">Pievienots pašreizējā datuma un laika rīks.</li>
           <li xml:lang="nl">Voeg hulpmiddel datum tijd toe.</li>
           <li xml:lang="pt-BR">Adiciona ferramenta de data e hora atual</li>
           <li xml:lang="ru">Добавлен инструмент «Текущие дата и время».</li>
@@ -1772,6 +1852,7 @@
           <li xml:lang="it">Aggiungi informazioni sul messaggio dello strumento di avanzamento.</li>
           <li xml:lang="ka">დაემატა მიმდინარეობის ხელსაწყოს შეტყობინების ინფორმაცია.</li>
           <li xml:lang="ko">진행 도구 메시지 정보를 추가했습니다.</li>
+          <li xml:lang="lv">Pievienota rīka progresa ziņas informācija.</li>
           <li xml:lang="nl">Hulpmiddel voor voortgangsbericht toevoegen.</li>
           <li xml:lang="pt-BR">Adiciona mensagem informativa do progresso de ferramenta</li>
           <li xml:lang="ru">Добавлены сведения о ходе работы инструмента в сообщении.</li>
@@ -1794,6 +1875,7 @@
           <li xml:lang="it">Corregge l'icona sulle finestre.</li>
           <li xml:lang="ka">* გასწორდა ხატულა Windows-ზე.</li>
           <li xml:lang="ko">Windows에서의 아이콘을 수정했습니다.</li>
+          <li xml:lang="lv">"Labota ikona Windows sistēmā.</li>
           <li xml:lang="nl">"Pictogram op vensters repareren.</li>
           <li xml:lang="pt-BR">"Correção do ícone no Windows.</li>
           <li xml:lang="ru">Исправлен значок в Windows.</li>
@@ -1823,6 +1905,7 @@
           <li xml:lang="it">Aggiungi il supporto per le novità.</li>
           <li xml:lang="ka">დაემატა მენიუ 'რა არის ახალი'.</li>
           <li xml:lang="ko">새로운 기능 지원을 추가했습니다.</li>
+          <li xml:lang="lv">Pievienots „Kas jauns“ atbalsts.</li>
           <li xml:lang="nl">Ondersteuning voor Wat is nieuw toevoegen.</li>
           <li xml:lang="pt-BR">Adiciona suporte a 'O que há de novo'.</li>
           <li xml:lang="ru">Добавлена поддержка «Что нового».</li>
@@ -1845,6 +1928,7 @@
           <li xml:lang="it">Aggiunge il supporto delle istanze.</li>
           <li xml:lang="ka">დაემატა გაშვებული ასლების მხარდაჭერა.</li>
           <li xml:lang="ko">인스턴스 지원을 추가했습니다.</li>
+          <li xml:lang="lv">Pievienots instanču atbalsts.</li>
           <li xml:lang="nl">Ondersteuning voor exemplaar toevoegen.</li>
           <li xml:lang="pt-BR">Adiciona suporte à instância.</li>
           <li xml:lang="ru">Добавлена поддержка экземпляров.</li>
@@ -1867,6 +1951,7 @@
           <li xml:lang="it">Aggiunge il supporto Markdown.</li>
           <li xml:lang="ka">დაემატა Markdown-ის მხარდაჭერა.</li>
           <li xml:lang="ko">마크다운 지원을 추가했습니다.</li>
+          <li xml:lang="lv">Pievienots Markdown atbalsts.</li>
           <li xml:lang="nl">Ondersteuning voor Markdown toevoegen.</li>
           <li xml:lang="pt-BR">Adiciona suporte ao Markdown.</li>
           <li xml:lang="ru">Добавлена поддержка Markdown.</li>
@@ -1889,6 +1974,7 @@
           <li xml:lang="it">Aggiunge il supporto per l'evidenziazione.</li>
           <li xml:lang="ka">დაემატა ტექსტის გამოკვეთის მხარდაჭერა.</li>
           <li xml:lang="ko">구문 강조 지원을 추가했습니다.</li>
+          <li xml:lang="lv">Pievienots iekrāsošanas atbalsts.</li>
           <li xml:lang="nl">Ondersteuning voor accentuering.</li>
           <li xml:lang="pt-BR">Adiciona suporte ao realce.</li>
           <li xml:lang="ru">Добавлена поддержка подсветки.</li>
