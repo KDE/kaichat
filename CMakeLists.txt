@@ -134,7 +134,7 @@ if(KAICHAT_KRUNNER_RUNNER)
     )
 endif()
 
-set(KTEXTADDONS_MIN_VERSION "2.3.0")
+set(KTEXTADDONS_MIN_VERSION "2.3.1")
 find_package(
     Qt6
     ${QT_REQUIRED_VERSION}
