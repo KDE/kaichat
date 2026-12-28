@@ -6,6 +6,9 @@ set(icons
     24-apps-kaichat.png
     32-apps-kaichat.png
     48-apps-kaichat.png
+    64-apps-kaichat.png
+    128-apps-kaichat.png
+    256-apps-kaichat.png
     sc-apps-kaichat.svg
     16-mimetypes-application-vnd.kde.kaichat.png
     22-mimetypes-application-vnd.kde.kaichat.png
