@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: kaichat\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-24 03:46+0000\n"
-"PO-Revision-Date: 2026-12-05 20:34+0300\n"
+"PO-Revision-Date: 2026-12-29 21:02+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -15,7 +15,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
-"X-Generator: Lokalize 26.08.2\n"
+"X-Generator: Lokalize 26.12.0\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -90,7 +90,7 @@ msgstr "Yeni Geçici Sohbet"
 #, kde-format
 msgctxt "@info:shell"
 msgid "Open Quick Ask"
-msgstr "Tez sorguyu aç"
+msgstr "Tez Sor’u aç"
 
 #: core/kaichatcommandlineparser.cpp:30
 #, kde-format
@@ -589,7 +589,7 @@ msgstr "Veri Tabanında Ara…"
 #, kde-format
 msgctxt "@action"
 msgid "Open Quick Ask…"
-msgstr "Tez Sorguyu Aç…"
+msgstr "Tez Sor’u Aç…"
 
 #: widgets/kaichatmainwindow.cpp:334
 #, kde-format
@@ -676,9 +676,8 @@ msgstr "Hesap Bilgisi"
 
 #: widgets/userfeedback/accountinfosource.cpp:29
 #, fuzzy, kde-format
-#| msgid "Returns the number of AI instances."
 msgid "Return the number of account."
-msgstr "Yapay zekâ örneklerinin sayısını döndürür."
+msgstr "Hesap sayısını döndürür."
 
 #~| msgctxt "@info:shell"
 #~| msgid ""
