@@ -171,6 +171,7 @@
           <li xml:lang="ru">Добавлена возможность задать сервер MCP из реестра registry.modelcontextprotocol.io</li>
           <li xml:lang="sk">Umožňuje definovať server MCP z registry.modelcontextprotocol.io</li>
           <li xml:lang="sl">Omogoči določanje strežnika MCP iz registry.modelcontextprotocol.io</li>
+          <li xml:lang="sv">Tillåt att definiera MCP-server från registry.modelcontextprotocol.io</li>
           <li xml:lang="tr">registry.modelcontextprotocol.io ile MCP sunucusu tanımlama desteği</li>
           <li xml:lang="uk">Уможливлено визначення сервера MCP з registry.modelcontextprotocol.io</li>
           <li xml:lang="zh-CN">允许从 registry.modelcontextprotocol.io 定义 MCP 服务器</li>
@@ -188,6 +189,7 @@
           <li xml:lang="ru">Добавлена возможность задать список моделей, если сервер их не предоставляет.</li>
           <li xml:lang="sk">Umožňuje definovať zoznam modelov, keď ich inštancia neposkytuje.</li>
           <li xml:lang="sl">Omogoči določitev seznama modelov, kadar jih pojavek ne zagotavlja.</li>
+          <li xml:lang="sv">Tillåt att lista över modeller definieras när instansen inte tillhandahåller dem.</li>
           <li xml:lang="tr">Örnek bir model listesi sağlamıyorsa model listesini tanımlamaya izin ver</li>
           <li xml:lang="uk">Дозволити визначати список моделей, якщо екземпляр не надає його.</li>
           <li xml:lang="zh-CN">允许在实例未提供模型时定义模型列表。</li>
@@ -205,6 +207,7 @@
           <li xml:lang="ru">Добавлена поддержка серверов MCP</li>
           <li xml:lang="sk">Pridaná podpora serverov MCP</li>
           <li xml:lang="sl">Doda podporo za strežnik MCP</li>
+          <li xml:lang="sv">Tillägg av stöd för MCP-server</li>
           <li xml:lang="tr">MCP sunucusu desteği ekle</li>
           <li xml:lang="uk">Додано підтримку сервера MCP</li>
           <li xml:lang="zh-CN">添加 MCP 服务器支持</li>
@@ -222,6 +225,7 @@
           <li xml:lang="ru">Добавлена поддержка распознавания речи</li>
           <li xml:lang="sk">Pridaná podpora prevodu reči na text</li>
           <li xml:lang="sl">Doda podporo za pretvorbo govora v besedilo</li>
+          <li xml:lang="sv">Tillägg av stöd för tal till text</li>
           <li xml:lang="tr">Dikte desteği ekle</li>
           <li xml:lang="uk">Додано підтримку перетворення звуку на текст</li>
           <li xml:lang="zh-CN">添加语音转文本支持</li>
@@ -1252,7 +1256,6 @@
           <li xml:lang="sk">Umožnenie použitia konkrétnych premenných prostredia Ollamy.</li>
           <li xml:lang="sl">Dovoli uporabo določenih okoljskih spremenljivk Ollama.</li>
           <li xml:lang="sv">Tillåt användning av specifika Ollama-miljövariabler.</li>
-          <li xml:lang="tr">Belirli Ollama çevre değişkenlerini kullanma desteği</li>
           <li xml:lang="uk">Надає змогу скористатися специфічними змінними середовища Ollama.</li>
           <li xml:lang="zh-CN">允许使用特定的 Ollama 环境变量。</li>
           <li xml:lang="zh-TW">允許使用指定 Ollama 環境變數。</li>
