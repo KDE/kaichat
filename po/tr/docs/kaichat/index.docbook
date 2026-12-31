@@ -1,0 +1,1631 @@
+<?xml version="1.0" ?>
+<!--
+  SPDX-FileCopyrightText: 2026 Laurent Montel <montel@kde.org>
+  SPDX-License-Identifier: CC-BY-SA-4.0
+-->
+<!DOCTYPE book PUBLIC "-//KDE//DTD DocBook XML V4.5-Based Variant V1.1//EN"
+"dtd/kdedbx45.dtd" [
+  <!-- Define an entity for your application if it is not part of KDE
+       CVS -->
+  <!ENTITY i18n-kapplication "<application
+>KAIChat</application
+>">
+  <!ENTITY kappname "&i18n-kapplication;">
+  <!ENTITY % addindex "IGNORE">
+  <!ENTITY % Turkish "INCLUDE">
+]>
+
+<book id="kaichat" lang="&language;">
+
+<bookinfo id="kaichatinfo">
+
+<title
+>&i18n-kapplication; El Kitabı</title>
+
+<authorgroup>
+<author
+><personname
+> <firstname
+>Laurent</firstname
+> <surname
+>Montel</surname
+> </personname
+> <email
+>montel@kde.org</email
+> </author>
+<othercredit role="translator"
+><firstname
+>Emir</firstname
+><surname
+>SARI</surname
+><affiliation
+><address
+><email
+>emir_sari@icloud.com</email
+></address
+></affiliation
+><contrib
+>Çeviri</contrib
+></othercredit
+> 
+</authorgroup>
+
+<copyright>
+<year
+>2025</year>
+<year
+>2026</year>
+<holder
+>Laurent Montel</holder>
+</copyright>
+
+<legalnotice
+>&FDLNotice;</legalnotice>
+
+<date
+>2026‒12‒04</date>
+<releaseinfo
+></releaseinfo>
+
+<abstract>
+<para
+>&i18n-kapplication;, yapay zekâ dil modelleri için bir sohbet istemcisidir. </para>
+</abstract>
+
+<keywordset>
+<keyword
+>KDE</keyword>
+<keyword
+>YZ</keyword>
+<keyword
+>sohbet</keyword>
+<keyword
+>Ollama</keyword>
+<keyword
+>LLM</keyword>
+<keyword
+>MCP</keyword>
+<keyword
+>gizlilik</keyword>
+<keyword
+>K Çalıştır</keyword>
+</keywordset>
+</bookinfo>
+
+<chapter id="introduction">
+<title
+>Giriş</title>
+
+<para
+>&i18n-kapplication;, Ollama ile yerel olarak çalışan veya çevrim içi bir yapay zekâ hizmetinin sağladığı yapay zekâ dil modelleriyle konuşmanızı sağlayan bir sohbet uygulamasıdır.</para>
+
+<para
+>Sohbetler bilgisayarınızdaki yerel bir veri tabanında saklanır, bu nedenle uygulamayı bir sonraki başlatışınızda hâlâ yerlerindedirler. Onlara göz atabilir, içlerinde arama yapabilir, onları projelerde ve künyelerle düzenleyebilir, artık gereksinim duymadıklarınızı arşivleyebilir ve bir dosyaya dışa aktarabilirsiniz. Bir sohbetin hiç saklanmasını istemiyorsanız onun yerine geçici bir tartışma kullanabilirsiniz.</para>
+
+<para
+>&i18n-kapplication; kendine ait bir model sağlamaz: yapılandırdığınız bir model sağlayıcısıyla konuşur. Böyle bir sağlayıcı kurup bir soru sorana kadar hiçbir yere hiçbir şey gönderilmez.</para>
+
+</chapter>
+
+<chapter id="getting-started">
+<title
+>Başlangıç</title>
+
+<para
+>Bir şey sorabilmeniz için &i18n-kapplication; uygulamasının en az bir <emphasis
+>örneğe</emphasis
+> gereksinimi vardır. Örnek, bir model sağlayıcısına yapılandırılmış bir bağlantıdır: kendi makinenizde çalışan yerel bir sunucu veya çevrim içi bir hizmet.</para>
+
+<para
+>Uygulamayı hiç örnek olmadan ilk kez başlattığınızda bir tane oluşturmayı önerir. <menuchoice
+><guimenu
+>Ayarlar</guimenu
+><guimenuitem
+>&i18n-kapplication; Uygulamasını Yapılandır…</guimenuitem
+></menuchoice
+> ögesini açıp <guilabel
+>Örnekler</guilabel
+> sayfasına da gidebilirsiniz.</para>
+
+<sect1 id="local-model">
+<title
+>Yerel Bir Model Kullanma</title>
+
+<para
+>Modeli kendi bilgisayarınızda çalıştırmak, sorularınızı makinenizde tutar. &i18n-kapplication;; <application
+>Ollama</application
+>, <application
+>llama.cpp</application
+> veya <application
+>LM Studio</application
+> gibi yerel sunucuları kullanabilir.</para>
+
+<para
+>Önce sunucuyu kurup başlatın, ardından eşleşen türde bir örnek ekleyin. Yerel bir <application
+>Ollama</application
+> sunucusunun varsayılan adresi zaten doldurulmuştur. <application
+>Ollama</application
+> kurulu ama çalışmıyorsa &i18n-kapplication; onu sizin için başlatmayı önerir; bunu komut satırından <userinput
+><command
+>kaichat</command
+> <option
+>--start-ollama</option
+></userinput
+> ile de yapabilirsiniz.</para>
+
+<para
+>Örnek bağlandıktan sonra hâlâ bir modele gereksiniminiz vardır. Modeller örnek yapılandırmasından indirilebilir ve &i18n-kapplication;, bir indirme bittiğinde size bildirir.</para>
+
+</sect1>
+
+<sect1 id="online-service">
+<title
+>Çevrim İçi Bir Hizmet Kullanma</title>
+
+<para
+>&i18n-kapplication; barındırılan hizmetlerle de konuşabilir; bunlar arasında Ollama Cloud, OpenAI, Anthropic, Mistral AI, Groq, Grok, Qwen, OpenRouter, DeepInfra, Novita AI, Cerebras ve OpenAI uyumlu arayüzü olan diğer sağlayıcılar vardır. Kesin liste, sisteminizde kurulu eklentilere bağlıdır; görmek için <userinput
+><command
+>kaichat</command
+> <option
+>--plugin-info</option
+></userinput
+> komutunu çalıştırın.</para>
+
+<para
+>Eşleşen türde bir örnek oluşturun ve hizmetin size verdiği API anahtarını yapıştırın. Çevrim içi bir hizmet kullandığınızda sorularınızın ve iliştirdiğiniz tüm dosyaların o sağlayıcıya gönderildiğini ve onun gizlilik ilkesine tabi olduğunu unutmayın.</para>
+
+<para
+>Bazı sunucular, özellikle bir <guilabel
+>Özel URL</guilabel
+> aracılığıyla ulaşılan OpenAI uyumlu sunucular, hangi modelleri sunduklarını bildirmez. Bu durumda örneğin <guilabel
+>Modeller</guilabel
+> alanına, kullanmak istediğiniz modellerin adlarını virgülle ayırarak girin. Bu liste yalnızca sunucu kendi listesini sağlamadığında kullanılır.</para>
+
+</sect1>
+
+</chapter>
+
+<chapter id="using-kapp">
+<title
+>&i18n-kapplication; Kullanımı</title>
+
+<sect1 id="main-window">
+<title
+>Ana Pencere</title>
+
+<para
+>Pencere üç bölüme ayrılmıştır:</para>
+
+<itemizedlist>
+<listitem
+><para
+>solda sohbetlerinizin listesi. Ayırıcının üzerindeki düğmeyle daraltılabilir;</para
+></listitem>
+<listitem
+><para
+>sağda, sorularınızın ve modelin yanıtlarının gösterildiği sohbetin kendisi;</para
+></listitem>
+<listitem
+><para
+>altta, sorunuzu yazdığınız girdi alanı.</para
+></listitem>
+</itemizedlist>
+
+<para
+>Bunların üzerindeki bir üst bilgi çubuğu, yeni bir sohbet veya geçici bir tartışma başlatmanızı, geçerli sohbeti sık kullanılan olarak imlemenizi ve geçerli sohbette arama yapmanızı sağlar. Alttaki durum çubuğu, modelin o anda ne yaptığını, örneğin hangi aracı çağırdığını gösterir.</para>
+
+</sect1>
+
+<sect1 id="chatting">
+<title
+>Soru Sorma</title>
+
+<para
+>Sorunuzu girdi alanına yazıp onaylayın. Yanıt, üretildikçe sohbet görünümünde belirir ve uzun bir yanıt bittiğinde bir bildirim gösterilir.</para>
+
+<para
+>Bir soruya dosya iliştirebilir ve modelin soruyu yanıtlarken çağırmasına izin verilen araçları, MCP sunucularınızın sağladıkları dâhil, etkinleştirebilirsiniz (<xref linkend="mcp-servers"/> bölümüne bakın). Her sohbetin kendi geçmişi vardır; modelin bağlamı bilmesi için bu geçmiş, yeni sorunuzla birlikte gönderilir.</para>
+
+<para
+>Dikte etkinse sorunuzu yazmak yerine sesli olarak söyleyebilirsiniz (<xref linkend="speech-to-text"/> bölümüne bakın): bu durumda girdi alanının yanında bir mikrofon düğmesi gösterilir ve tanınan metin, göndermeden önce gözden geçirebilmeniz için bu alana eklenir.</para>
+
+</sect1>
+
+<sect1 id="managing-chats">
+<title
+>Sohbetleri Yönetme</title>
+
+<para
+>Sohbetler üst bilgi çubuğundan veya <userinput
+><command
+>kaichat</command
+> <option
+>--new-chat</option
+> <replaceable
+>başlık</replaceable
+></userinput
+> komutuyla oluşturulur.</para>
+
+<para
+>Üzerinde işlem yapmak için listedeki bir sohbete sağ tıklayın:</para>
+
+<variablelist>
+<varlistentry>
+<term
+><guimenuitem
+>Değişiklik Yap…</guimenuitem
+></term>
+<listitem
+><para
+>Sohbetin başlığını değiştirir.</para
+></listitem>
+</varlistentry>
+<varlistentry>
+<term
+><guimenuitem
+>Çoğalt…</guimenuitem
+></term>
+<listitem
+><para
+>Örneğin özgün sohbeti yitirmeden başka bir yönü denemek için sohbetin bir kopyasını oluşturur.</para
+></listitem>
+</varlistentry>
+<varlistentry>
+<term
+><guimenuitem
+>Sık Kullanılan Yap</guimenuitem
+></term>
+<listitem
+><para
+>Sohbeti listenin üstündeki <guilabel
+>Sık Kullanılanlar</guilabel
+> bölümünde gösterir. Aynısı, üst bilgi çubuğundaki <guibutton
+>Sık Kullanılanlara Ekle</guibutton
+> düğmesiyle de yapılabilir.</para
+></listitem>
+</varlistentry>
+<varlistentry>
+<term
+><guisubmenu
+>Proje</guisubmenu
+></term>
+<listitem
+><para
+>Sohbeti bir projeye taşır veya <guimenuitem
+>Proje yok</guimenuitem
+> ile projeden çıkarır.</para
+></listitem>
+</varlistentry>
+<varlistentry>
+<term
+><guisubmenu
+>Künyeler</guisubmenu
+></term>
+<listitem
+><para
+>Sohbete künye ekler veya sohbetten künye kaldırır.</para
+></listitem>
+</varlistentry>
+<varlistentry>
+<term
+><guimenuitem
+>Arşiv</guimenuitem
+></term>
+<listitem
+><para
+>Sohbeti silmeden listeden gizler.</para
+></listitem>
+</varlistentry>
+<varlistentry>
+<term
+><guimenuitem
+>Kaldır…</guimenuitem
+></term>
+<listitem
+><para
+>Sohbeti ve iletilerini kalıcı olarak siler.</para
+></listitem>
+</varlistentry>
+</variablelist>
+
+<para
+>Diğer sohbetler yaşlarına göre gruplanır: bugün, son yedi gün, son otuz gün ve daha eskiler.</para>
+
+<para
+>Bir sohbet, iletilerinden birinin yanında gösterilen <guibutton
+>Çatalla</guibutton
+> düğmesiyle o iletiden çatallanabilir. Bu, o iletiye kadar olan sohbeti içeren yeni bir sohbet başlatır ve özgün sohbete dokunmaz.</para>
+
+<para
+>Artık gereksinim duymadığınız bir sohbet, silinmek yerine arşivlenebilir. Arşivlenen sohbetler listede gizlenir; onları <menuchoice
+><guimenu
+>Görünüm</guimenu
+><guimenuitem
+>Arşivi Göster</guimenuitem
+></menuchoice
+> ile yeniden gösterebilirsiniz.</para>
+
+<para
+>Bir süre önce sorduğunuz veya okuduğunuz bir şeyi aramak için <menuchoice
+><shortcut
+><keycombo action="simul"
+>&Ctrl;<keycap
+>F</keycap
+></keycombo
+></shortcut
+> <guimenu
+>Düzen</guimenu
+><guimenuitem
+>Veri Tabanında Ara…</guimenuitem
+></menuchoice
+> ögesini kullanın. Bu, yalnızca baktığınız sohbette değil, saklanan tüm geçmişte arama yapar. Eşleşme sayısı durum çubuğunda gösterilir.</para>
+
+</sect1>
+
+<sect1 id="projects-tags">
+<title
+>Projeler ve Künyeler</title>
+
+<para
+>Projeler ve künyeler, sohbetlerinizi düzenlemenin iki yoludur. Bir sohbet en çok bir projeye ait olabilir; bu, aynı işle ilgili sohbetleri bir arada tutmak için yararlıdır. Bir sohbetin istenen sayıda künyesi olabilir.</para>
+
+<para
+>Her ikisi de sohbet listesinin bağlam menüsündeki <guisubmenu
+>Proje</guisubmenu
+> ve <guisubmenu
+>Künyeler</guisubmenu
+> alt menülerinde <guimenuitem
+>Projeleri Yönet…</guimenuitem
+> ve <guimenuitem
+>Künyeleri Yönet…</guimenuitem
+> ile oluşturulur, yeniden adlandırılır ve kaldırılır. Bir projeyi kaldırmak sohbetlerini kaldırmaz: hiçbir projeye ait olmadan tutulurlar.</para>
+
+<para
+>Sohbet listesinin üzerindeki künye seçicisi, yalnızca seçili künyelerden birini taşıyan sohbetleri gösterir. Tümünü yeniden görmek için hiçbir künye seçmeyin.</para>
+
+</sect1>
+
+<sect1 id="ephemeral-chats">
+<title
+>Geçici Tartışmalar</title>
+
+<para
+>Geçici tartışma, veri tabanına hiç yazılmayan bir sohbettir. Saklamak istemediğiniz bir soru için kullanın: &i18n-kapplication; uygulamasını kapattığınızda yok olur. Üst bilgi çubuğundaki <guibutton
+>Geçici tartışma</guibutton
+> düğmesiyle veya <userinput
+><command
+>kaichat</command
+> <option
+>--ephemeral-chat</option
+> <replaceable
+>başlık</replaceable
+></userinput
+> komutuyla bir tane başlatın. Geçici tartışmalar, sohbet listesinin üstünde kendi bölümlerinde gösterilir.</para>
+
+<para
+>Fikrinizi değiştirirseniz üst bilgi çubuğundaki <guibutton
+>Tartışmayı Veri Tabanına Kaydet</guibutton
+> düğmesi onu olağan bir sohbete dönüştürür.</para>
+
+<para
+>Bunun yalnızca bilgisayarınızda saklananlarla ilgili olduğunu unutmayın: çevrim içi bir hizmet kullanıyorsanız sorularınız yine o sağlayıcıya gönderilir.</para>
+
+</sect1>
+
+<sect1 id="quick-ask">
+<title
+>Tez Sor</title>
+
+<para
+>Tez Sor, ana pencereyi açmadan tek bir soru sormaya yarayan küçük bir iletişim kutusudur. <menuchoice
+><guimenu
+>Araçlar</guimenu
+><guimenuitem
+>Tez Sor’u Aç…</guimenuitem
+></menuchoice
+> ögesiyle, <keycombo action="simul"
+>&Meta;<keycap
+>Boşluk</keycap
+></keycombo
+> genel kısayoluyla, sistem tepsisi simgesinin bağlam menüsünden veya <userinput
+><command
+>kaichat</command
+> <option
+>--quick-ask</option
+></userinput
+> komutuyla açabilirsiniz. Bu yolla sorulan sorular, tartışmayı <guibutton
+>Tartışmayı Veri Tabanına Kaydet</guibutton
+> düğmesiyle saklamadığınız sürece sohbetlerinize eklenmez.</para>
+
+<para
+>Olağan bir sohbette olduğu gibi Tez Sor’da da dosya iliştirilebilir ve araçlar etkinleştirilebilir. Bir dosyayla ama sorusuz açıldığında, örneğin dosya yöneticisinden (<xref linkend="desktop-integration"/> bölümüne bakın), dosya iliştirilir ve sorunuzu göndermeden önce yazabilirsiniz.</para>
+
+</sect1>
+
+<sect1 id="desktop-integration">
+<title
+>Diğer Uygulamalardan Sorma</title>
+
+<para
+>&i18n-kapplication; uygulamasına yalnızca kendi penceresinden ulaşılmaz. Nasıl derlenip kurulduğuna bağlı olarak aşağıdaki giriş noktaları, Tez Sor’u veya yeni bir sohbeti sorunuz zaten doldurulmuş olarak açar.</para>
+
+<sect2 id="krunner">
+<title
+>&krunner;</title>
+
+<para
+>&krunner; içinde veya &plasma; aramasında <userinput
+>ai</userinput
+> veya <userinput
+>ask</userinput
+>, ardından da sorunuzu yazın; örneğin <userinput
+>ask Peru’nun başkenti neresidir</userinput
+>. İki sonuç sunulur: <guilabel
+>KAIChat’e Sor</guilabel
+> yanıtı Tez Sor’da gösterir, <guilabel
+>Yeni bir KAIChat sohbetinde sor</guilabel
+> ise ana pencereyi açar ve soru için, başlığı sorunun başından alınan bir sohbet oluşturur.</para>
+
+<para
+><userinput
+>ai</userinput
+> veya <userinput
+>ask</userinput
+> sözcüğünün hemen ardından yazılan birkaç anahtar sözcük, sorgunun kalanını Tez Sor’da yanıtlanan önceden tanımlı bir isteğe dönüştürür:</para>
+
+<variablelist>
+<varlistentry>
+<term
+><userinput
+>summarize</userinput
+> <replaceable
+>metin</replaceable
+></term>
+<listitem
+><para
+>Metni özetler.</para
+></listitem>
+</varlistentry>
+<varlistentry>
+<term
+><userinput
+>explain</userinput
+> <replaceable
+>kod</replaceable
+></term>
+<listitem
+><para
+>Kodun ne yaptığını açıklar.</para
+></listitem>
+</varlistentry>
+<varlistentry>
+<term
+><userinput
+>çevir</userinput
+> <replaceable
+>metin</replaceable
+></term>
+<listitem
+><para
+>Metni masaüstünüzün diline çevirir.</para
+></listitem>
+</varlistentry>
+<varlistentry>
+<term
+><userinput
+>düzelt</userinput
+> <replaceable
+>metin</replaceable
+></term>
+<listitem
+><para
+>Metnin yazımını ve dil bilgisini düzeltir.</para
+></listitem>
+</varlistentry>
+</variablelist>
+
+<para
+>Eklenti, diğer arama eklentileri gibi &krunner; ayarlarında devre dışı bırakılabilir.</para>
+
+</sect2>
+
+<sect2 id="file-manager">
+<title
+>Dosya Yöneticisi</title>
+
+<para
+>&dolphin; ve diğer &kde; dosya yöneticilerinin bağlam menüsünde, tek bir seçili dosya için <guisubmenu
+>KAIChat</guisubmenu
+> alt menüsü bulunur:</para>
+
+<variablelist>
+<varlistentry>
+<term
+><guimenuitem
+>KAIChat’e Sor…</guimenuitem
+></term>
+<listitem
+><para
+>Metin dosyaları ve görseller için: dosya hakkındaki sorunuzu yazabilmeniz için Tez Sor’u dosya iliştirilmiş olarak açar.</para
+></listitem>
+</varlistentry>
+<varlistentry>
+<term
+><guimenuitem
+>Belgeyi Özetle</guimenuitem
+></term>
+<listitem
+><para
+>Metin dosyaları için: Dosyanın bir özetini ister.</para
+></listitem>
+</varlistentry>
+<varlistentry>
+<term
+><guimenuitem
+>Kodu Açıkla</guimenuitem
+></term>
+<listitem
+><para
+>Kaynak dosyalar (C, C++, Python, Rust, &Java;, QML, kabuk betikleri ve diğerleri) için: kodun ne yaptığını sorar.</para
+></listitem>
+</varlistentry>
+</variablelist>
+
+</sect2>
+
+<sect2 id="share-menu">
+<title
+>Paylaş Menüsü</title>
+
+<para
+>&kate;, &spectacle; veya &dolphin; gibi <guimenu
+>Paylaş</guimenu
+> menüsü sunan uygulamalar, &i18n-kapplication; uygulamasını eylemleri arasında listeler:</para>
+
+<variablelist>
+<varlistentry>
+<term
+><guimenuitem
+>KAIChat’e Sor…</guimenuitem
+></term>
+<listitem
+><para
+>Tez Sor’u paylaşılan içerikle açar.</para
+></listitem>
+</varlistentry>
+<varlistentry>
+<term
+><guimenuitem
+>KAIChat ile Özetle</guimenuitem
+></term>
+<listitem
+><para
+>Bir özet ister.</para
+></listitem>
+</varlistentry>
+<varlistentry>
+<term
+><guimenuitem
+>KAIChat ile Kodu Açıkla</guimenuitem
+></term>
+<listitem
+><para
+>Kodun ne yaptığını sorar. Yalnızca metin için sunulur.</para
+></listitem>
+</varlistentry>
+<varlistentry>
+<term
+><guimenuitem
+>KAIChat ile Çevir</guimenuitem
+></term>
+<listitem
+><para
+>Masaüstünüzün diline çevirir. Yalnızca metin için sunulur.</para
+></listitem>
+</varlistentry>
+<varlistentry>
+<term
+><guimenuitem
+>KAIChat ile Metni Düzelt</guimenuitem
+></term>
+<listitem
+><para
+>Yazımı ve dil bilgisini düzeltir. Yalnızca metin için sunulur.</para
+></listitem>
+</varlistentry>
+</variablelist>
+
+<para
+>Küçük bir metin dosyası doğrudan sorunun içine konur; daha büyük bir dosya veya metin olmayan bir dosya ise soruya iliştirilir. Yerel bir dosyayı göstermeyen bir bağlantı soruya olduğu gibi eklenir.</para>
+
+</sect2>
+
+</sect1>
+
+<sect1 id="import-export">
+<title
+>Sohbetleri İçe ve Dışa Aktarma</title>
+
+<para
+>Geçerli sohbet, <menuchoice
+><guimenu
+>Dosya</guimenu
+><guimenuitem
+>Dışa Aktar…</guimenuitem
+></menuchoice
+> ile şu dört biçimden birinde bir dosyaya kaydedilebilir:</para>
+
+<variablelist>
+<varlistentry>
+<term
+><guimenuitem
+>JSON Olarak Dışa Aktar…</guimenuitem
+></term>
+<listitem
+><para
+>Bir <filename class="extension"
+>.kaichat</filename
+> dosyası. &i18n-kapplication; uygulamasının geri okuyabildiği tek biçim budur.</para
+></listitem>
+</varlistentry>
+<varlistentry>
+<term
+><guimenuitem
+>Markdown Olarak Dışa Aktar…</guimenuitem
+></term>
+<listitem
+><para
+>Yanıtların biçimlendirmesini koruyan bir metin dosyası.</para
+></listitem>
+</varlistentry>
+<varlistentry>
+<term
+><guimenuitem
+>Metin Olarak Dışa Aktar…</guimenuitem
+></term>
+<listitem
+><para
+>Düz metin.</para
+></listitem>
+</varlistentry>
+<varlistentry>
+<term
+><guimenuitem
+>PDF Olarak Dışa Aktar…</guimenuitem
+></term>
+<listitem
+><para
+>Yazdırılabilir bir belge.</para
+></listitem>
+</varlistentry>
+</variablelist>
+
+<para
+>Önceden dışa aktarılmış bir <filename class="extension"
+>.kaichat</filename
+> dosyası <menuchoice
+><guimenu
+>Dosya</guimenu
+><guimenuitem
+>İçe Aktar…</guimenuitem
+></menuchoice
+> ile geri okunur. Böyle bir dosyayı dosya yöneticinizden de açabilir veya komut satırında belirtebilirsiniz.</para>
+
+</sect1>
+
+<sect1 id="appearance">
+<title
+>Görünümü Ayarlama</title>
+
+<para
+>Tüm uygulamanın metni <menuchoice
+><guimenu
+>Görünüm</guimenu
+><guisubmenu
+>Yazı Tipi Puntosu</guisubmenu
+></menuchoice
+> ile veya <keycombo action="simul"
+>&Ctrl;<keycap
+>+</keycap
+></keycombo
+> ve <keycombo action="simul"
+>&Ctrl;<keycap
+>-</keycap
+></keycombo
+> ile büyütülüp küçültülebilir. Bunun yerine yapılandırma iletişim kutusunda sabit bir yazı tipi seçilebilir.</para>
+
+<para
+><menuchoice
+><guimenu
+>Ayarlar</guimenu
+><guisubmenu
+>Renk Şeması</guisubmenu
+></menuchoice
+>, masaüstü ayarlarınızı değiştirmeden pencerenin renklerini değiştirir; <keycap
+>F11</keycap
+> ise tam ekrana geçirir.</para>
+
+<para
+>Menü çubuğu <menuchoice
+><guimenu
+>Ayarlar</guimenu
+><guimenuitem
+>Menü Çubuğunu Göster</guimenuitem
+></menuchoice
+> ile gizlenebilir; eylemler, araç çubuğunun hamburger düğmesiyle kullanılabilir kalır.</para>
+
+</sect1>
+
+</chapter>
+
+<chapter id="configuring">
+<title
+>&i18n-kapplication; Uygulamasını Yapılandırma</title>
+
+<para
+>Yapılandırma iletişim kutusu <menuchoice
+><guimenu
+>Ayarlar</guimenu
+><guimenuitem
+>&i18n-kapplication; Uygulamasını Yapılandır…</guimenuitem
+></menuchoice
+> ile açılır. Uygulamanın nasıl derlendiğine bağlı olarak şu sayfaları içerir.</para>
+
+<variablelist>
+<varlistentry>
+<term
+><guilabel
+>Genel</guilabel
+></term>
+<listitem
+><para
+>Sistem tepsisi simgesinin gösterilip gösterilmeyeceği ve her sohbetin başında modele gönderilen sistem istemi.</para
+></listitem>
+</varlistentry>
+<varlistentry>
+<term
+><guilabel
+>Yazı tipi</guilabel
+></term>
+<listitem
+><para
+>Sistem yazı tipi yerine seçtiğiniz bir yazı tipini kullanır.</para
+></listitem>
+</varlistentry>
+<varlistentry>
+<term
+><guilabel
+>Örnekler</guilabel
+></term>
+<listitem
+><para
+>Model sağlayıcılarınıza olan bağlantıları ekler, kaldırır ve yapılandırır; bunlardaki modelleri yönetir.</para
+></listitem>
+</varlistentry>
+<varlistentry>
+<term
+><guilabel
+>MCP Sunucuları</guilabel
+></term>
+<listitem
+><para
+>Modele dış verilere ve eylemlere erişim sağlayan Model Bağlam Protokolü sunucuları. <xref linkend="mcp-servers"/> bölümüne bakın.</para
+></listitem>
+</varlistentry>
+<varlistentry>
+<term
+><guilabel
+>İstemler ve Aracılar</guilabel
+></term>
+<listitem
+><para
+>Yeniden kullanılabilir istemlerinizin, yeteneklerinizin ve aracılarınızın kitaplığı. <xref linkend="prompts-agents"/> bölümüne bakın.</para
+></listitem>
+</varlistentry>
+<varlistentry>
+<term
+><guilabel
+>Yazım Denetimi</guilabel
+></term>
+<listitem
+><para
+>Yazdıklarınızın yazım denetimi.</para
+></listitem>
+</varlistentry>
+<varlistentry>
+<term
+><guilabel
+>Erişilebilirlik</guilabel
+></term>
+<listitem
+><para
+>Uygulama ilgili destekle derlendiyse metin okuma ve dikte ayarları. <xref linkend="speech-to-text"/> bölümüne bakın.</para
+></listitem>
+</varlistentry>
+<varlistentry>
+<term
+><guilabel
+>Eklentiler</guilabel
+></term>
+<listitem
+><para
+>Kurulu eklentileri etkinleştirir veya devre dışı bırakır ve modelin kullanabileceği araçları yapılandırır. <xref linkend="tool-plugins"/> bölümüne bakın.</para
+></listitem>
+</varlistentry>
+<varlistentry>
+<term
+><guilabel
+>Kullanıcı Geri Bildirimi</guilabel
+></term>
+<listitem
+><para
+>Geliştiricilere, göndermek isterseniz ne kadar bilgi göndermek istediğiniz. Burada istemediğiniz sürece hiçbir şey gönderilmez.</para
+></listitem>
+</varlistentry>
+
+<varlistentry>
+<term
+><guilabel
+>Tutma</guilabel
+></term>
+<listitem
+><para
+>Sohbetlerinizin ne kadar süre tutulacağı. <guilabel
+>Tutma süresi</guilabel
+>, eski sohbetlerin kaç gün sonra kaldırılacağını belirler; varsayılan 0 değeriyle sonsuza kadar tutulurlar. Varsayılan olarak etkin olan <guilabel
+>Sık kullanılan sohbetleri dışla</guilabel
+> seçeneği, yaşları ne olursa olsun sık kullanılan sohbetlerinizi korur.</para
+></listitem>
+</varlistentry>
+<varlistentry>
+<term
+><guilabel
+>Gizlilik</guilabel
+></term>
+<listitem
+><para
+>Sohbetlerinizin diskte nerede saklandığını gösterir. Yol, örneğin veri tabanını yedeklemek veya silmek için yanındaki düğmeyle panoya kopyalanabilir.</para
+></listitem>
+</varlistentry>
+</variablelist>
+
+<para
+>Bildirimler <menuchoice
+><guimenu
+>Ayarlar</guimenu
+><guimenuitem
+>Bildirimleri Yapılandır…</guimenuitem
+></menuchoice
+> ile yapılandırılır.</para>
+
+<para
+>Örnekler ve MCP sunucuları, uygulamanın dışından, &systemsettings; uygulamasının <guilabel
+>Yapay Zekâ</guilabel
+> modülünden de yapılandırılabilir.</para>
+
+<sect1 id="tool-plugins">
+<title
+>Yerleşik Araçlar</title>
+
+<para
+>&i18n-kapplication;, MCP sunucularınızın araçlarının yanı sıra kendi araç eklentileriyle gelir. Bunlar yapılandırma iletişim kutusunun <guilabel
+>Eklentiler</guilabel
+> sayfasında listelenir ve orada her biri etkinleştirilip yapılandırılabilir. Etkin bir araç, MCP sunucuları gibi girdi alanının altında bir düğme olarak gösterilir: modelin sonraki sorularınızı yanıtlarken onu çağırmasına izin vermek için düğmeyi işaretleyin. Dosyalarınızı okuyan araçlar varsayılan olarak devre dışıdır.</para>
+
+<variablelist>
+<varlistentry>
+<term
+><guilabel
+>Geçerli Tarih/Zaman</guilabel
+></term>
+<listitem
+><para
+>Modele, yerelinize göre biçimlendirilmiş geçerli tarihi, saati veya her ikisini birden verir. Modeller geçerli tarihi kendiliğinden bilmez; sorunuz buna bağlı olduğunda bu aracı etkinleştirin.</para
+></listitem>
+</varlistentry>
+<varlistentry>
+<term
+><guilabel
+>Metin Ara (ripgrep)</guilabel
+></term>
+<listitem
+><para
+>Modelin, <command
+>rg</command
+> programıyla (ripgrep) yerel dosyalarınızda bir metin aramasını sağlar; bu programın kurulu olması gerekir: yoksa araç sunulmaz. Model, eşleşen satırları dosya adları ve satır numaralarıyla birlikte alır. Yanıtı kısa tutmak için dosya başına en çok 20 eşleşme döndürülür, uzun satırlar kesilir ve sonucun tümü yaklaşık 16.000 karakterden sonra kırpılır.</para
+></listitem>
+</varlistentry>
+<varlistentry>
+<term
+><guilabel
+>Dizini Listele</guilabel
+></term>
+<listitem
+><para
+>Modelin, yerel bir klasördeki dosyaları ve alt klasörleri listelemesini sağlar. Simgesel bağlantılar listelenmez.</para
+></listitem>
+</varlistentry>
+</variablelist>
+
+<para
+>Dosyalarınıza erişen araçlar tek bir klasörle sınırlıdır. <guilabel
+>Eklentiler</guilabel
+> sayfasından açılan yapılandırma iletişim kutusunda bir <guilabel
+>Kök dizini</guilabel
+> alanı vardır: model yalnızca bu klasörde ve alt klasörlerinde arama yapabilir veya bunları listeleyebilir. Varsayılan olarak ana klasörünüzdür. Modelin bunun dışında istediği bir klasör, simgesel bağlantılar veya <filename
+>‥</filename
+> aracılığıyla istendiğinde de reddedilir ve bu modele bildirilir.</para>
+
+<para
+>Bu araçların döndürdüklerini model okur ve çevrim içi bir hizmet kullanıyorsanız bunlar sohbetinizle birlikte sağlayıcısına gönderilir. Kök dizini buna göre seçin.</para>
+
+</sect1>
+
+<sect1 id="mcp-servers">
+<title
+>MCP Sunucuları</title>
+
+<para
+>Model Bağlam Protokolü (MCP), bir modelin MCP sunucuları denilen dış programların sağladığı araçları kullanmasına izin veren açık bir standarttır: dosyalarınızı okuma, bir veri tabanını sorgulama, bir belgelendirmede arama yapma gibi. &i18n-kapplication; bir MCP istemcisi olarak davranır: yapılandırdığınız sunuculara bağlanır ve araçlarını modele sunar.</para>
+
+<sect2 id="mcp-adding-server">
+<title
+>Sunucu Ekleme</title>
+
+<para
+>Sunucular, yapılandırma iletişim kutusunun <guilabel
+>MCP Sunucuları</guilabel
+> sayfasında yönetilir. Bir tane eklemek için <guibutton
+>Sunucu Ekle…</guibutton
+> düğmesini veya listenin bağlam menüsünü kullanın: ayarlarını kendiniz girmek için <guimenuitem
+>Sunucu</guimenuitem
+>, herkese açık kayıt defterinden seçmek için <guimenuitem
+>MCP Kayıt Defterinden…</guimenuitem
+> ögesini seçin (<xref linkend="mcp-registry"/> bölümüne bakın). Bir sunucuyu değiştirmek için ona çift tıklayın veya <guimenuitem
+>Düzen…</guimenuitem
+> ögesini, silmek için <guimenuitem
+>Sunucuyu Kaldır</guimenuitem
+> ögesini kullanın. Her sunucunun önündeki onay kutusu, yapılandırmasını yitirmeden onu etkinleştirir veya devre dışı bırakır.</para>
+
+<para
+>Her sunucunun bir <guilabel
+>Ad</guilabel
+> alanı, isteğe bağlı bir <guilabel
+>Simge</guilabel
+> alanı ve &i18n-kapplication; uygulamasının onunla nasıl konuşacağını belirten bir <guilabel
+>Tür</guilabel
+> alanı vardır:</para>
+
+<variablelist>
+<varlistentry>
+<term
+><guilabel
+>Standard Girdi–Çıktı</guilabel
+></term>
+<listitem
+><para
+>Sunucu, &i18n-kapplication; tarafından bilgisayarınızda başlatılan bir programdır. Sunucunun belgelerinde verildiği gibi, çalıştırılacak <guilabel
+>Komut</guilabel
+> ve <guilabel
+>Argümanlar</guilabel
+> alanlarını girin.</para
+></listitem>
+</varlistentry>
+<varlistentry>
+<term
+><guilabel
+>Aktarılabilir HTTP</guilabel
+></term>
+<listitem
+><para
+>Sunucuya, ağ üzerinden verilen <guilabel
+>URL</guilabel
+> ile ulaşılır. Ek <guilabel
+>Üst bilgiler</guilabel
+>, örneğin bir erişim jetonu tutan <literal
+>Authorization</literal
+> üst bilgisi, <quote
+>Ad: Değer</quote
+> biçiminde eklenebilir.</para
+></listitem>
+</varlistentry>
+<varlistentry>
+<term
+><guilabel
+>SSE</guilabel
+></term>
+<listitem
+><para
+>Bazı sunucuların hâlâ kullandığı, Sunucu Tarafından Gönderilen Olaylar’ı temel alan eski HTTP taşıması. <guilabel
+>URL</guilabel
+> alanını girin.</para
+></listitem>
+</varlistentry>
+</variablelist>
+
+<para
+><guilabel
+>İzin verilen klasörler</guilabel
+>, sunucunun çalışabileceği klasörleri listeler. Liste sunucuya iletilir ve sunucunun kendini bu klasörlerle sınırlaması beklenir; dosyalara erişen bir sunucu genellikle en az bir klasöre gereksinim duyar.</para>
+
+<para
+>Değişiklikler, yapılandırma iletişim kutusunu <guibutton
+>Tamam</guibutton
+> veya <guibutton
+>Uygula</guibutton
+> ile kapattığınızda uygulanır. MCP sunucuları, &systemsettings; uygulamasının <guilabel
+>Yapay Zekâ</guilabel
+> modülünden de yapılandırılabilir; liste, onu kullanan diğer uygulamalarla paylaşılır.</para>
+
+</sect2>
+
+<sect2 id="mcp-registry">
+<title
+>MCP Kayıt Defterinden Sunucu Ekleme</title>
+
+<para
+><ulink url="https://registry.modelcontextprotocol.io"
+>MCP kayıt defteri</ulink
+>, MCP sunucularının herkese açık bir kataloğudur. <guimenuitem
+>MCP Kayıt Defterinden…</guimenuitem
+>, bunları listeleyen <guilabel
+>MCP Kayıt Defterinden Sunucu Ekle</guilabel
+> iletişim kutusunu açar. Bir sunucu bulmak için arama alanına yazın ve sonraki sonuçları getirmek için <guibutton
+>Daha Fazla Yükle</guibutton
+> düğmesini kullanın.</para>
+
+<para
+>Bir sunucuyu seçmek; açıklamasını, sürümünü, deposunu ve web sitesini, ona ulaşılabilecek uzak adresleri ve kurulabileceği paketleri, kullandıkları ortam değişkenleriyle birlikte gösterir. Sunucunun çalışması için gerekli olarak imlenen değişkenlerin ayarlanması gerekir.</para>
+
+<para
+>İletişim kutusunu onayladığınızda sunucu, ayarları zaten doldurulmuş olarak listeye eklenir: uzak bir sunucuya HTTP üzerinden ulaşılır, bir paket ise <guilabel
+>Standard Girdi–Çıktı</guilabel
+> sunucusu olarak başlatılır. Ortam değişkenleri değersiz eklenir; örneğin bir API anahtarıyla doldurmak için sunucuyu düzenleyin. Ne uzak bir adres ne de desteklenen bir paket sunan bir sunucu eklenemez.</para>
+
+<para
+>Kayıt defterinde bulunan bir sunucu &i18n-kapplication; tarafından denetlenmez: etkinleştirmeden önce belgelerini okuyun.</para>
+
+</sect2>
+
+<sect2 id="mcp-using-tools">
+<title
+>Bir Sohbette MCP Araçlarını Kullanma</title>
+
+<para
+>Etkin her sunucu, girdi alanının altındaki kullanılabilir araçlar arasında bir düğme olarak gösterilir. Modelin sonraki sorularınızda bu sunucunun araçlarını kullanmasına izin vermek için düğmeyi işaretleyin. Yanındaki ok, bu araçları listeleyen ve yalnızca bazılarını seçebileceğiniz bir menü açar; &i18n-kapplication;, araçlarını öğrenmek için bu menü ilk açıldığında sunucuya bağlanır.</para>
+
+<para
+>Model bir aracı çağırırken aracın adı durum çubuğunda gösterilir ve sonuç, yanıtını tamamlaması için modele geri gönderilir.</para>
+
+</sect2>
+
+<sect2 id="mcp-confirmation">
+<title
+>Onaylar ve İstekler</title>
+
+<para
+>Bir araç veri okumaktan çoğunu yapabilir, bu nedenle &i18n-kapplication; bir aracı çalıştırmadan önce sorar. <guilabel
+>Aracı Çalıştır</guilabel
+> iletişim kutusu; sunucuyu, aracı ve modelin ona iletmek istediği argümanları gösterir:</para>
+
+<variablelist>
+<varlistentry>
+<term
+><guibutton
+>İzin Ver</guibutton
+></term>
+<listitem
+><para
+>Aracı bu kez çalıştırır.</para
+></listitem>
+</varlistentry>
+<varlistentry>
+<term
+><guibutton
+>Bu Sunucuya Daima İzin Ver</guibutton
+></term>
+<listitem
+><para
+>Aracı çalıştırır ve bu sunucunun hiçbir aracı için artık sormaz.</para
+></listitem>
+</varlistentry>
+<varlistentry>
+<term
+><guibutton
+>Reddet</guibutton
+></term>
+<listitem
+><para
+>Aracı çalıştırmaz.</para
+></listitem>
+</varlistentry>
+</variablelist>
+
+<para
+>Araçları onay olmadan çalışan sunucular, <guilabel
+>MCP Sunucuları</guilabel
+> sayfasının <guilabel
+>Araçları onay olmadan çalıştır</guilabel
+> listesinde işaretlidir; işaretlerini orada kaldırabilirsiniz.</para>
+
+<para
+>Bir sunucu, çalışırken sizden veya modelden de bir şey isteyebilir:</para>
+
+<itemizedlist>
+<listitem
+><para
+>gereksinim duyduğu alanları gösteren bir <guilabel
+>Şuradan istek:</guilabel
+> iletişim kutusunda bazı bilgileri doldurmanızı isteyebilir. <guibutton
+>Kabul Et</guibutton
+> yanıtınızı gönderir, <guibutton
+>Reddet</guibutton
+> ise yanıt vermeyi reddeder;</para
+></listitem>
+<listitem
+><para
+>modelden kendisi için metin üretmesini isteyebilir. <guilabel
+>MCP Sunucusundan Örnekleme İsteği</guilabel
+> iletişim kutusu, modele ne gönderileceğini gösterir; <guibutton
+>Büyük Dil Modeline Gönder</guibutton
+> ögesini seçmediğiniz sürece hiçbir şey gönderilmez.</para
+></listitem>
+</itemizedlist>
+
+<para
+>Yalnızca güvendiğiniz sunucuları ekleyin. <guilabel
+>Standard Girdi–Çıktı</guilabel
+> sunucusu, sizin haklarınızla çalışan bir programdır; bir aracın döndürdüklerini model okur ve çevrim içi bir hizmet kullanıyorsanız bunlar sohbetinizle birlikte sağlayıcısına gönderilir.</para>
+
+</sect2>
+
+</sect1>
+
+<sect1 id="prompts-agents">
+<title
+>İstemler, Yetenekler ve Aracılar</title>
+
+<para
+>Yapılandırma iletişim kutusunun <guilabel
+>İstemler ve Aracılar</guilabel
+> sayfası, modelle yeniden kullanmak istediğiniz metinlerin bir kitaplığını tutar. <guilabel
+>İstemler</guilabel
+>, <guilabel
+>Yetenekler</guilabel
+> ve <guilabel
+>Aracılar</guilabel
+> olmak üzere üç sekmesi vardır; her birinde listeyi süzmek için bir arama alanı bulunur. Girdi eklemek, düzenlemek (çift tıklama da aynısını yapar) veya kaldırmak için listenin bağlam menüsünü kullanın.</para>
+
+<variablelist>
+<varlistentry>
+<term
+><guilabel
+>İstemler</guilabel
+></term>
+<listitem
+><para
+>İstem, hazır bir sorudur. <guilabel
+>Ad</guilabel
+>, <guilabel
+>Simge</guilabel
+> ve <guilabel
+>Açıklama</guilabel
+> alanlarının yanı sıra bir <guilabel
+>Kategori</guilabel
+> (örneğin <guilabel
+>Kod</guilabel
+> veya <guilabel
+>Yolculuk</guilabel
+>), istemin kendi metnini içeren <guilabel
+>İstem</guilabel
+> ve onu çağırmak için kullanılan kısa komut olan <guilabel
+>Komut tamamlama</guilabel
+> alanı vardır.</para
+></listitem>
+</varlistentry>
+<varlistentry>
+<term
+><guilabel
+>Yetenekler</guilabel
+></term>
+<listitem
+><para
+>Bir yetenek, modele belirli türde bir görevi nasıl yerine getireceğini anlatan <guilabel
+>Yönergeler</guilabel
+> içerir.</para
+></listitem>
+</varlistentry>
+<varlistentry>
+<term
+><guilabel
+>Aracılar</guilabel
+></term>
+<listitem
+><para
+>Bir aracı; <guilabel
+>Ad</guilabel
+>, <guilabel
+>Simge</guilabel
+> ve <guilabel
+>Açıklama</guilabel
+> alanlarıyla tanımlanır.</para
+></listitem>
+</varlistentry>
+</variablelist>
+
+<para
+>Bu sayfa yalnızca &i18n-kapplication;, KTextAddons kitaplığının yeterince yeni bir sürümüyle derlendiyse bulunur.</para>
+
+</sect1>
+
+<sect1 id="speech-to-text">
+<title
+>Dikte</title>
+
+<para
+>Dikte, sorularınızı yazmak yerine sesli söylemenizi sağlar. <guilabel
+>Erişilebilirlik</guilabel
+> sayfasının <guilabel
+>Dikte</guilabel
+> sekmesinde yapılandırılır; bu sayfa yalnızca &i18n-kapplication; dikte desteğiyle derlendiyse bulunur.</para>
+
+<para
+>Girdi alanının yanında mikrofon düğmesini göstermek için <guilabel
+>Dikteyi etkinleştir</guilabel
+> seçeneğini işaretleyin, ardından şunları seçin:</para>
+
+<variablelist>
+<varlistentry>
+<term
+><guilabel
+>İşletke</guilabel
+></term>
+<listitem
+><para
+>Sesinizi tanıyan program. Kurulu eklentilere bağlı olarak <application
+>Vosk</application
+> ve <application
+>Whisper</application
+> bilgisayarınızda çalışır, <application
+>Google</application
+> ise kaydı çevrim içi bir hizmete gönderir. İşletkenin, <application
+>Vosk</application
+> için indirilecek dil modelleri veya &i18n-kapplication; uygulamasının sizin için yapmayı önerebileceği <application
+>Whisper</application
+> paketinin kurulumu gibi kendine ait ayarları olabilir.</para
+></listitem>
+</varlistentry>
+<varlistentry>
+<term
+><guilabel
+>Girdi</guilabel
+></term>
+<listitem
+><para
+>Kayıt yapılacak mikrofon.</para
+></listitem>
+</varlistentry>
+<varlistentry>
+<term
+><guilabel
+>Sına</guilabel
+></term>
+<listitem
+><para
+>Ayarları bir sohbette kullanmadan önce dener.</para
+></listitem>
+</varlistentry>
+</variablelist>
+
+</sect1>
+
+<sect1 id="files">
+<title
+>Kullanılan Dosyalar</title>
+
+<variablelist>
+<varlistentry>
+<term
+><filename
+>~/.config/kaichatrc</filename
+></term>
+<listitem
+><para
+>Uygulamanın ayarları.</para
+></listitem>
+</varlistentry>
+<varlistentry>
+<term
+><filename class="directory"
+>~/.local/share/kaichat/ai-database/</filename
+></term>
+<listitem
+><para
+>Sohbetlerinizi ve iletilerini tutan veri tabanları. Kesin konum, yapılandırma iletişim kutusunun <guilabel
+>Gizlilik</guilabel
+> sayfasında gösterilir.</para
+></listitem>
+</varlistentry>
+</variablelist>
+
+<para
+>Örneklerinizin yapılandırması, kullandığınız çevrim içi hizmetlerin API anahtarlarını içerir. Bu dosyalara bir parolaya davrandığınız gibi davranın.</para>
+
+</sect1>
+
+</chapter>
+
+<chapter id="command-line">
+<title
+>Komut Satırı Seçenekleri</title>
+
+<para
+>&i18n-kapplication; tek bir örnek olarak çalışır: zaten çalışırken yeniden başlatmak, ikinci bir pencere açmak yerine seçenekleri zaten açık olan pencereye iletir.</para>
+
+<variablelist>
+<varlistentry>
+<term
+><option
+>--list-instances</option
+></term>
+<listitem
+><para
+>Yapılandırılmış örnekleri yazdırır ve çıkar.</para
+></listitem>
+</varlistentry>
+<varlistentry>
+<term
+><option
+>--list-chats</option
+></term>
+<listitem
+><para
+>Saklanan sohbetlerin başlıklarını yazdırır ve çıkar.</para
+></listitem>
+</varlistentry>
+<varlistentry>
+<term
+><option
+>--plugin-info</option
+></term>
+<listitem
+><para
+>Kullanılabilir metin ve araç eklentilerini yazdırır ve çıkar.</para
+></listitem>
+</varlistentry>
+<varlistentry>
+<term
+><option
+>--new-chat</option
+> <replaceable
+>başlık</replaceable
+></term>
+<listitem
+><para
+>Bu başlıkla yeni bir sohbet oluşturur.</para
+></listitem>
+</varlistentry>
+<varlistentry>
+<term
+><option
+>--ephemeral-chat</option
+> <replaceable
+>başlık</replaceable
+></term>
+<listitem
+><para
+>Bu başlıkla yeni bir geçici tartışma oluşturur. Veri tabanında saklanmaz.</para
+></listitem>
+</varlistentry>
+<varlistentry>
+<term
+><option
+>--switch-to-chat</option
+> <replaceable
+>ad</replaceable
+></term>
+<listitem
+><para
+>Başlığına göre var olan bir sohbete geçer.</para
+></listitem>
+</varlistentry>
+<varlistentry>
+<term
+><option
+>--switch-to-chat-from-id</option
+> <replaceable
+>kimlik</replaceable
+></term>
+<listitem
+><para
+>Tanımlayıcısına göre var olan bir sohbete geçer.</para
+></listitem>
+</varlistentry>
+<varlistentry>
+<term
+><option
+>--ask-message</option
+> <replaceable
+>ileti</replaceable
+></term>
+<listitem
+><para
+>Bu soruyu hemen sorar.</para
+></listitem>
+</varlistentry>
+<varlistentry>
+<term
+><option
+>--attach</option
+> <replaceable
+>url</replaceable
+></term>
+<listitem
+><para
+>Soruya bir dosya iliştirir. Yinelenebilir.</para
+></listitem>
+</varlistentry>
+<varlistentry>
+<term
+><option
+>--tool</option
+> <replaceable
+>ad</replaceable
+></term>
+<listitem
+><para
+>Modelin bu aracı kullanmasına izin verir. Yinelenebilir.</para
+></listitem>
+</varlistentry>
+<varlistentry>
+<term
+><option
+>--quick-ask</option
+></term>
+<listitem
+><para
+>Tez Sor iletişim kutusunu açar. <option
+>--ask-message</option
+>, <option
+>--attach</option
+> veya <option
+>--tool</option
+> ile birlikte kullanıldığında soru, ana pencere yerine Tez Sor’da sorulur; yalnızca <option
+>--attach</option
+> ile kullanıldığında dosyalar iliştirilir ve soruyu siz yazarsınız.</para
+></listitem>
+</varlistentry>
+<varlistentry>
+<term
+><option
+>--prompt</option
+> <replaceable
+>ad</replaceable
+></term>
+<listitem
+><para
+>Önceden tanımlı bir soru sorar: <literal
+>summarize</literal
+> (özetle), <literal
+>explain-code</literal
+> (kodu açıkla), <literal
+>translate</literal
+> (masaüstünüzün diline çevir) veya <literal
+>fix-text</literal
+> (yazımı ve dil bilgisini düzelt). <option
+>--ask-message</option
+> de verildiğinde önceden tanımlı soru, iletiden önce konur. Bu seçeneği dosya yöneticisi ve paylaş menüsü eylemleri kullanır; <option
+>--help</option
+> tarafından listelenmez.</para
+></listitem>
+</varlistentry>
+<varlistentry>
+<term
+><option
+>--import</option
+> <replaceable
+>dosya</replaceable
+></term>
+<listitem
+><para
+>Bir JSON dosyasından sohbet içe aktarır.</para
+></listitem>
+</varlistentry>
+<varlistentry>
+<term
+><option
+>--start-ollama</option
+></term>
+<listitem
+><para
+>Yerel <application
+>Ollama</application
+> programını başlatır.</para
+></listitem>
+</varlistentry>
+<varlistentry>
+<term
+><option
+>--replace</option
+></term>
+<listitem
+><para
+>Seçenekleri iletmek yerine, çalışan &i18n-kapplication; örneğinin yerini alır. Yalnızca &DBus; olan sistemlerde kullanılabilir.</para
+></listitem>
+</varlistentry>
+<varlistentry>
+<term
+><option
+>--debug</option
+></term>
+<listitem
+><para
+>Veri tabanının içeriğini gösteren bir <guimenu
+>Hata Ayıkla</guimenu
+> menüsü ekleyen hata ayıklama kipini etkinleştirir.</para
+></listitem>
+</varlistentry>
+<varlistentry>
+<term
+><option
+>--feedback</option
+></term>
+<listitem
+><para
+>Kullanıcı geri bildirimi olarak gönderilebilecek bilgileri listeler.</para
+></listitem>
+</varlistentry>
+<varlistentry>
+<term
+><replaceable
+>dosya…</replaceable
+></term>
+<listitem
+><para
+>İçe aktarılacak sohbet dosyaları.</para
+></listitem>
+</varlistentry>
+</variablelist>
+
+<para
+>&DBus; olan sistemlerde çalışan bir &i18n-kapplication; ayrıca, yukarıdaki seçeneklerle aynı işlemleri sunan <interfacename
+>org.kde.kaichat.Application</interfacename
+> arayüzünü sağlar: sohbetleri listeleme, sohbet oluşturma, bir sohbete geçme, arşivlenen sohbetleri gösterme ve soru sorma. Ayrıca tanımlayıcısı verilen bir sohbeti arşivleyebilir ve bir <filename class="extension"
+>.kaichat</filename
+> dosyasından sohbet içe aktarabilir.</para>
+
+</chapter>
+
+<chapter id="credits">
+
+<title
+>Emeği Geçenler ve Lisans</title>
+
+<para
+>&i18n-kapplication;</para>
+<para
+>Program telif hakkı 2025–2026 &Laurent.Montel; &Laurent.Montel.mail; </para>
+<para
+>Belgelendirme telif hakkı &copy; &Laurent.Montel; &Laurent.Montel.mail; </para>
+
+<para
+>Çeviri: Emir SARI <email
+>emir_sari@icloud.com</email
+></para
+> &underFDL; &underGPL; </chapter>
+
+&documentation.index;
+</book>
+
+<!--
+Local Variables:
+mode: xml
+sgml-minimize-attributes:nil
+sgml-general-insert-case:lower
+sgml-indent-step:0
+sgml-indent-data:nil
+End:
+
+vim:tabstop=2:shiftwidth=2:expandtab
+kate: space-indent on; indent-width 2; tab-width 2; indent-mode none;
+-->
