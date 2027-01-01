@@ -1,5 +1,5 @@
 /*
- * SPDX-FileCopyrightText: 2025-2026 Laurent Montel <montel@kde.org>
+ * SPDX-FileCopyrightText: 2025-2027 Laurent Montel <montel@kde.org>
  *
  * SPDX-License-Identifier: LGPL-2.0-or-later
  */
@@ -74,7 +74,7 @@ int main(int argc, char *argv[])
     KLocalizedString::setApplicationDomain("kaichat"_ba);
 
     KAboutData aboutData = KAboutData::fromAppStreamForApplication();
-    aboutData.setCopyrightStatement(i18n("Copyright © 2025-2026 Laurent Montel"));
+    aboutData.setCopyrightStatement(i18n("Copyright © 2025-2027 Laurent Montel"));
     aboutData.setVersion(KAICHAT_VERSION);
     aboutData.setComponentName(u"kaichat"_s);
 

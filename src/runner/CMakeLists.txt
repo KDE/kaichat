@@ -1,4 +1,4 @@
-# SPDX-FileCopyrightText: 2026 Laurent Montel <montel@kde.org>
+# SPDX-FileCopyrightText: 2026-2027 Laurent Montel <montel@kde.org>
 # SPDX-License-Identifier: BSD-3-Clause
 
 kcoreaddons_add_plugin(krunner_kaichat INSTALL_NAMESPACE "kf6/krunner")
