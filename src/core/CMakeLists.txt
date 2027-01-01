@@ -50,6 +50,17 @@ target_link_libraries(
         Qt6::Core
         KF6::I18n
 )
+
+if(ENABLE_PCH)
+    target_precompile_headers(
+        libkaichatcore
+        PRIVATE
+            <TextAutoGenerateText/TextAutoGenerateMessage>
+            <QLoggingCategory>
+            <KLocalizedString>
+    )
+endif()
+
 set_target_properties(
     libkaichatcore
     PROPERTIES

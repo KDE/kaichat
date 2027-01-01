@@ -28,6 +28,16 @@ target_link_libraries(
         KF6::ConfigCore
 )
 
+if(ENABLE_PCH)
+    target_precompile_headers(
+        kaichattoolplugincommon
+        PRIVATE
+            <QWidget>
+            <QDir>
+            <QVBoxLayout>
+    )
+endif()
+
 if(BUILD_TESTING)
     add_subdirectory(autotests)
 endif()

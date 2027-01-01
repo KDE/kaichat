@@ -24,3 +24,11 @@ target_link_libraries(
     KF6::TextAutoGenerateText
     kaichattoolplugincommon
 )
+
+if(ENABLE_PCH)
+    target_precompile_headers(
+        textautogeneratetext_listdirplugin
+        PRIVATE
+            <TextAutoGenerateText/TextAutoGenerateTextToolPlugin>
+    )
+endif()

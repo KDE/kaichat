@@ -22,3 +22,11 @@ target_sources(
         currentdatetimetoolpluginutils.cpp
 )
 target_link_libraries(textautogeneratetext_currentdatetimeplugin KF6::TextAutoGenerateText)
+
+if(ENABLE_PCH)
+    target_precompile_headers(
+        textautogeneratetext_currentdatetimeplugin
+        PRIVATE
+            <TextAutoGenerateText/TextAutoGenerateTextToolPlugin>
+    )
+endif()

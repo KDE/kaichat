@@ -123,6 +123,17 @@ target_link_libraries(
     libkaichatcore
 )
 
+if(ENABLE_PCH)
+    target_precompile_headers(
+        libkaichatwidgets
+        PRIVATE
+            <QWidget>
+            <TextAutoGenerateText/TextAutoGenerateManager>
+            <KLocalizedString>
+            <QtCore/qtmochelpers.h>
+    )
+endif()
+
 if(TARGET KF6::GlobalAccel)
     target_link_libraries(libkaichatwidgets KF6::GlobalAccel)
 endif()

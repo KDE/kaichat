@@ -25,6 +25,14 @@ target_link_libraries(
     kaichattoolplugincommon
 )
 
+if(ENABLE_PCH)
+    target_precompile_headers(
+        textautogeneratetext_readfileplugin
+        PRIVATE
+            <TextAutoGenerateText/TextAutoGenerateTextToolPlugin>
+    )
+endif()
+
 if(BUILD_TESTING)
     add_subdirectory(autotests)
 endif()

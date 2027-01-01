@@ -326,6 +326,8 @@ if(USE_UNITY_CMAKE_SUPPORT)
     set(COMPILE_WITH_UNITY_CMAKE_SUPPORT ON)
 endif()
 
+option(ENABLE_PCH "Enable Precompiled Headers support" ON)
+
 option(WARNINGS_AS_ERRORS "Warnings are errors -Werror" OFF)
 if(WARNINGS_AS_ERRORS)
     if(MSVC)
