@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kaichat\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-17 01:04+0000\n"
+"POT-Creation-Date: 2027-01-02 01:03+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: Irish Gaelic <kde-i18n-doc@kde.org>\n"
@@ -30,7 +30,7 @@ msgstr ""
 
 #: apps/main.cpp:77
 #, kde-format
-msgid "Copyright © 2025-2026 Laurent Montel"
+msgid "Copyright © 2025-2027 Laurent Montel"
 msgstr ""
 
 #: apps/main.cpp:81

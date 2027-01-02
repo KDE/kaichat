@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kaichat\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-17 01:04+0000\n"
+"POT-Creation-Date: 2027-01-02 01:03+0000\n"
 "PO-Revision-Date: 2026-12-17 07:47+0200\n"
 "Last-Translator: Alexander Yavorsky <kekcuha@gmail.com>\n"
 "Language-Team: Russian <kde-russian@lists.kde.ru>\n"
@@ -28,8 +28,9 @@ msgid "Your emails"
 msgstr "kekcuha@gmail.com"
 
 #: apps/main.cpp:77
-#, kde-format
-msgid "Copyright © 2025-2026 Laurent Montel"
+#, fuzzy, kde-format
+#| msgid "Copyright © 2025-2026 Laurent Montel"
+msgid "Copyright © 2025-2027 Laurent Montel"
 msgstr "© Laurent Montel, 2025–2026"
 
 #: apps/main.cpp:81
